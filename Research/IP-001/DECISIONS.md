@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 02.12.2026 по D151: COL Stage 0–3 закреплён; 1TH Stage 0–2 ACCEPT, полный Stage 3 назначен 1TH-D011 по D132, сдача 1TH-D012 ожидается. 2TH на собственном readiness. Прежние паузы и D127 сохранены. Решения ниже append-only.
+**Состояние:** Сверено 02.12.2026 по D152: COL Stage 0–3 закреплён; 1TH Stage 0–3 ACCEPT, следующий gate — immutable snapshot/смысловой паспорт Lead. 2TH на собственном readiness и ещё не запущено. Прежние паузы и D127 сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2535,4 +2535,11 @@ Lead проверил полный 1TH source 1–5 (commit `18ba831006c491d8538
 ## IP-001-D151 — Lead: полный Stage 3 1TH назначен Researcher
 
 **02.12.2026 (Europe/Tallinn).** Owner D132 и ACCEPT 1TH-D010; опубликовано [полное адресное 1TH-D011](./Research/1TH/DECISIONS.md#1th-d011--lead-полный-stage-3-назначен-researcher), Output Contract **1TH-S3-OC-v0.1**. **STAGE 3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Researcher v0.1 / Package C → `rr-003_1TH_Preliminary_Research_Groups.md`: предварительные внутрикнижные группы без заранее заданного состава, диспозиция всех 20 записей Stage 2 и матрица 31 U / 20 C / 12 OPEN Q, сохранение субъектов, времени, речевых форм, judgments и границ R/S/NB/NM; обязательная очередь будущей проверки. Затем 1TH-D012 **SUBMITTED / NOT ACCEPTED** → Lead ACCEPT/RETURN. Не Stage 4/Verification/MV/межкнижный синтез/NT-T/книжное закрытие. 2TH этим решением не запущено и требует собственных gates. **Одна ссылка Researcher — 1TH-D011.**
+
+
+---
+
+## IP-001-D152 — Lead: ACCEPT полного Stage 3 1TH
+
+**02.12.2026 (Europe/Tallinn).** После Researcher 1TH-D012 принято [1TH-D013](./Research/1TH/DECISIONS.md#1th-d013--lead-accept-полного-stage-3-1-фессалоникийцам): [rr-003](https://github.com/inprofundo777-wq/research_lab/blob/f76dc0cc45072d0475e1285a09ff5ade118c752e/Research/IP-001/Research/1TH/rr-003_1TH_Preliminary_Research_Groups.md), commit `f76dc0cc45072d0475e1285a09ff5ade118c752e`, blob `fb14684f65f4bc6b9fd2f249bb9c8784220a9ab3`. **STAGE 3 ACCEPT:** 6 PRELIMINARY / NOT VERIFIED групп; полная диспозиция 20 записей Stage 2, матрица 31 U / 20 C / 12 OPEN Q, judgments **2 INCLUDE / 8 BORDERLINE / 19 CONTEXTUAL / 2 EXCLUDE** сохранены. Очередь — 10 P1 / 2 условных P2; L-RES OPEN. Это не Verification, Stage 4 или книжный вывод. **Следующий gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 1TH; 2TH ещё не запущено.**
 
