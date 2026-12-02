@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 02.12.2026 по D152: COL Stage 0–3 закреплён; 1TH Stage 0–3 ACCEPT, следующий gate — immutable snapshot/смысловой паспорт Lead. 2TH на собственном readiness и ещё не запущено. Прежние паузы и D127 сохранены. Решения ниже append-only.
+**Состояние:** Сверено 02.12.2026 по D153: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. Следующий пакетный gate — собственный readiness 2TH; 2TH ещё не запущено. Прежние паузы и D127 сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2542,4 +2542,11 @@ Lead проверил полный 1TH source 1–5 (commit `18ba831006c491d8538
 ## IP-001-D152 — Lead: ACCEPT полного Stage 3 1TH
 
 **02.12.2026 (Europe/Tallinn).** После Researcher 1TH-D012 принято [1TH-D013](./Research/1TH/DECISIONS.md#1th-d013--lead-accept-полного-stage-3-1-фессалоникийцам): [rr-003](https://github.com/inprofundo777-wq/research_lab/blob/f76dc0cc45072d0475e1285a09ff5ade118c752e/Research/IP-001/Research/1TH/rr-003_1TH_Preliminary_Research_Groups.md), commit `f76dc0cc45072d0475e1285a09ff5ade118c752e`, blob `fb14684f65f4bc6b9fd2f249bb9c8784220a9ab3`. **STAGE 3 ACCEPT:** 6 PRELIMINARY / NOT VERIFIED групп; полная диспозиция 20 записей Stage 2, матрица 31 U / 20 C / 12 OPEN Q, judgments **2 INCLUDE / 8 BORDERLINE / 19 CONTEXTUAL / 2 EXCLUDE** сохранены. Очередь — 10 P1 / 2 условных P2; L-RES OPEN. Это не Verification, Stage 4 или книжный вывод. **Следующий gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 1TH; 2TH ещё не запущено.**
+
+
+---
+
+## IP-001-D153 — Lead: immutable snapshot и смысловой паспорт 1TH закреплены
+
+**02.12.2026 (Europe/Tallinn).** После ACCEPT 1TH-D013 закреплены [snapshot и смысловой паспорт 1TH](https://github.com/inprofundo777-wq/research_lab/blob/be69f9b73e5552600f2c4975d426ba400245b7c8/Research/IP-001/Research/1TH/1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md), commit `be69f9b73e5552600f2c4975d426ba400245b7c8`, blob `7e69911a3f6be5c454a09b441503118c67d06669`; полная запись — [1TH-D014](./Research/1TH/DECISIONS.md#1th-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены). **1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED.** Researcher 1TH остановлен. Следующий пакетный gate по D132 — собственный evidence-only readiness 2TH; Stage 4/Verification/межкнижный синтез не разрешены.
 
