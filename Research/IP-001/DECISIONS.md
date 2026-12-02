@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 02.12.2026 по D153: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. Следующий пакетный gate — собственный readiness 2TH; 2TH ещё не запущено. Прежние паузы и D127 сохранены. Решения ниже append-only.
+**Состояние:** Сверено 02.12.2026 по D154: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. Researcher назначен только на evidence-only readiness 2TH; Stage 0 2TH не запущен. Прежние паузы и D127 сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2549,4 +2549,46 @@ Lead проверил полный 1TH source 1–5 (commit `18ba831006c491d8538
 ## IP-001-D153 — Lead: immutable snapshot и смысловой паспорт 1TH закреплены
 
 **02.12.2026 (Europe/Tallinn).** После ACCEPT 1TH-D013 закреплены [snapshot и смысловой паспорт 1TH](https://github.com/inprofundo777-wq/research_lab/blob/be69f9b73e5552600f2c4975d426ba400245b7c8/Research/IP-001/Research/1TH/1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md), commit `be69f9b73e5552600f2c4975d426ba400245b7c8`, blob `7e69911a3f6be5c454a09b441503118c67d06669`; полная запись — [1TH-D014](./Research/1TH/DECISIONS.md#1th-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены). **1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED.** Researcher 1TH остановлен. Следующий пакетный gate по D132 — собственный evidence-only readiness 2TH; Stage 4/Verification/межкнижный синтез не разрешены.
+
+
+---
+
+## IP-001-D154 — Lead: полное адресное назначение Researcher на evidence-only readiness 2TH
+
+**02.12.2026 (Europe/Tallinn). READINESS AUTHORIZED / EVIDENCE-ONLY ASSIGNMENT ISSUED / STAGE 0 NOT STARTED.** Основание — Owner D125/D132, Installation Audit D124 PASS WITH CONDITIONS, действующее пакетное назначение D126 и завершённые самостоятельные snapshots COL/1TH в D142/D153. Research Project Lead v0.1 / Package C, bounded Installation / Stage Coordination; второстепенная роль не активирована. **Адресат:** Researcher v0.1 / Package C, та же действующая пакетная ветка либо адресно восстановленная ветка. Работа только по readiness 2 Фессалоникийцам 1–3; отбора кандидатов нет.
+
+### Точные входы и полномочие
+
+- общий [Installation Package / BATCH-S0-OC-v0.1](./Planning/IP-001-COL-1TH-2TH-Stage0-Installation-v0.1.md), commit `0ac4b5f396d6748404fdfb1fcdbb83b0cf94c8cb`, blob `a280d2df16bf155cc99c8efb22fe7a6de9f16705`;
+- местная [2TH-card v0.1](./Planning/2TH-Local-Installation-Card-v0.1.md), commit `a0cb5982e0cb40717cbdfdc8d38979305836a2a3`, blob `dc378afa2049b36f0545043777d988db6f468e58`;
+- [Installation Audit](./Review/IP-001-COL-1TH-2TH-Installation-Audit-v0.1.md), commit `35c535e0bf00bcbe1d2e30a3629d8af711ccfb82`, blob `6c24ce7e392e9ec19ac50ef0cac6c45c380f0d06`;
+- Owner D125/D132 и полное исходное назначение [D126](#ip-001-d126--lead-адресное-назначение-researcher-на-evidence-only-readiness-col1th2th);
+- [COL snapshot](https://github.com/inprofundo777-wq/research_lab/blob/b23a3ab690208ed19bb0dd645a65e945f26485de/Research/IP-001/Research/COL/COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md) и [1TH snapshot](https://github.com/inprofundo777-wq/research_lab/blob/be69f9b73e5552600f2c4975d426ba400245b7c8/Research/IP-001/Research/1TH/1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md) устанавливают последовательность, но **не являются evidence или шаблоном 2TH**.
+
+**C-AUTH-2TH CLOSED** в объёме D125/D132. **C-SRC-2TH / C-EXP-2TH / C-SEQ-2TH OPEN** до отдельного решения Lead. Никакой новый Owner gate штатно не требуется; D127 не действует.
+
+### Задание Researcher: только evidence-only readiness
+
+1. Восстановить Researcher v0.1 / Package C, Registry, Installation Standard, действующие нормы D078, Methodology v0.4, Protocol v0.2 + addendum, D124–D126, D132, D153–D154 и точные pins. При утрате контекста — адресный Recovery.
+2. Получить **отдельный полный непрерывный Синодальный текст 2 Фессалоникийцам 1–3** по идентифицированному носителю. Зафиксировать носитель, перевод и известную редакцию либо её неизвестность, дату/время доступа, способ экспорта, все главы, стиховые номера и начальные/конечные словесные границы.
+3. Сохранить source как `Research/IP-001/Research/2TH/source_2TH_RST_2026-12-02.md` либо, если фактическая дата доступа иная, с этой фактической датой. Полностью получить файл обратно по immutable commit, проверить тождество, полноту и непрерывность; передать commit/blob и измеримый readback.
+4. Создать отдельную readiness/disclosure запись в `Research/IP-001/Planning/2TH-Readiness-<date>.md`. До любого отбора датированно раскрыть:
+   - прежние чаты, файлы, карты, loci и память именно по 2TH;
+   - собственные работы GAL/EPH/PHP/COL/1TH и возникшую межкнижную осведомлённость;
+   - полное новое чтение 2TH и видимые редакционные элементы носителя;
+   - конкретный старый 2TH-key, если обнаружен, либо точную неопределённость без заявления абсолютной слепоты.
+5. Различить факт, неизвестность и непроверенную историю. Сходство 2TH с 1TH, будущая перспектива, молитва/пожелание и рассказ о совершённом — только предохранители различения; не готовые loci, субъекты, кандидаты или ответы.
+6. На readiness-шаге **не создавать** 2TH-C, 2TH-Q, U, judgments, группы или `rr-000`; не перечитывать COL/1TH карты как ключ и не переносить их схему.
+
+### Handoff и решение Lead
+
+Researcher записывает в проектный журнал следующую свободную запись **Researcher: readiness 2TH SUBMITTED / SELECTION NOT AUTHORIZED → Lead**, указывая source и readiness/disclosure commit/blob, фактическое число глав/стихов, проверки непрерывности/readback, раскрытие экспозиции, неизвестное и STOP/его отсутствие. Создать минимальную книжную навигацию 2TH допустимо, но не решение Lead и не Stage 0.
+
+Lead затем отдельно проверяет и письменно закрывает либо оставляет открытыми **C-SRC/C-EXP/C-SEQ-2TH**. Только после **READINESS ACCEPT** может быть опубликовано отдельное точное назначение Stage 0 по BATCH-S0-OC-v0.1 с pinned source, target `Research/IP-001/Research/2TH/rr-000_2TH_Stage0_Corpus_Map.md`, обновлением disclosure перед первым отбором и самостоятельным SUBMITTED → ACCEPT/RETURN. Это назначение **не разрешает Stage 0**.
+
+### STOP и границы
+
+Недоступная или неполная глава, разрыв/дубль стихов, неидентифицированный корпус, смена носителя, существенный старый ключ, неконтролируемая экспозиция, перенос схемы 1TH/COL или конфликт нормы/authority → сохранить evidence и **STOP 2TH → Lead**. Новый существенный scope/ресурс за мандатом → Director/Owner через Lead. COL и 1TH snapshots сохраняются независимо; PARTIAL STOP 2TH не отменяет их решений.
+
+L-RES CTX/LANG/TEXT остаётся OPEN. Stage 0–4, Verification/MV/capability/P0, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не активированы. **Одна ссылка Researcher — IP-001-D154.**
 
