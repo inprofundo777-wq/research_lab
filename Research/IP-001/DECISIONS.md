@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 02.12.2026 по D155: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. Readiness 2TH сдана Researcher (`SUBMITTED / SELECTION NOT AUTHORIZED`); C-SRC/C-EXP/C-SEQ-2TH ожидают отдельного решения Lead. Stage 0 2TH не запущен. Прежние паузы и D127 сохранены. Решения ниже append-only.
+**Состояние:** Сверено 02.12.2026 по D157: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. Readiness 2TH принят; C-AUTH/C-SRC/C-EXP/C-SEQ закрыты, полный Stage 0 2TH назначен Researcher, сдача 2TH-D003 ожидается. Прежние паузы и D127 сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2628,4 +2628,17 @@ Source полностью получен обратно по immutable commit: *
 Research Project Lead должен отдельно проверить оба immutable pin, полноту source/readback и реальную экспозицию, затем закрыть, вернуть или оставить открытыми C-SRC/C-EXP/C-SEQ-2TH. Только после `READINESS ACCEPT` Lead может выдать отдельное точное назначение Stage 0 по BATCH-S0-OC-v0.1 на target `Research/IP-001/Research/2TH/rr-000_2TH_Stage0_Corpus_Map.md`.
 
 **Статус:** `READINESS SUBMITTED / SELECTION NOT AUTHORIZED` → Research Project Lead. Никаких 2TH-C, 2TH-Q, U, judgments, групп или `rr-000` не создано; Stage 0–4, Verification/MV, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не активированы.
+
+
+---
+
+## IP-001-D156 — Lead: readiness 2TH принят; C-SRC/C-EXP/C-SEQ закрыты
+
+**02.12.2026 (Europe/Tallinn).** После Researcher D155 Lead проверил полный [source 2TH](https://github.com/inprofundo777-wq/research_lab/blob/86b8fdab8ed2975107f189035d2e2f506c19dfed/Research/IP-001/Research/2TH/source_2TH_RST_2026-12-02.md), commit `86b8fdab8ed2975107f189035d2e2f506c19dfed`, blob `ce3d116e0335df219b2ea05659136abd0db2ecc4`, и [readiness/disclosure](https://github.com/inprofundo777-wq/research_lab/blob/00037e429ed96c4d8182983a91377f679fa74419/Research/IP-001/Planning/2TH-Readiness-2026-12-02.md), commit `00037e429ed96c4d8182983a91377f679fa74419`, blob `71cf9dacf9d59f314be5921a5873598075d56243`. Решение [2TH-D001](./Research/2TH/DECISIONS.md#2th-d001--lead-readiness-2-фессалоникийцам-принята-до-отбора): **READINESS ACCEPT; C-AUTH/C-SRC/C-EXP/C-SEQ-2TH CLOSED** в объёме 3/3 глав, 47/47 стихов (12/17/18), pinned bible.by/SYN source и датированного раскрытия экспозиции после COL/1TH. Неизвестны точная печатная редакция, origin/время обновления и полная прежняя история; абсолютная слепота не заявлена. Каждый будущий C/Q должен самостоятельно восходить к pinned RST; при старом ключе/утечке/переносе — STOP. L-RES OPEN. Это readiness, не Verification.
+
+---
+
+## IP-001-D157 — Lead: полный Stage 0 2TH назначен Researcher
+
+**02.12.2026 (Europe/Tallinn).** Owner D125/D132, readiness ACCEPT 2TH-D001; опубликовано [полное адресное 2TH-D002](./Research/2TH/DECISIONS.md#2th-d002--lead-полное-адресное-назначение-researcher-на-stage-0). **STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Researcher v0.1 / Package C → `rr-000_2TH_Stage0_Corpus_Map.md`: полный ledger **47/47** стихов, собственные 2TH-C/Q, pinned source и обновлённое disclosure; без Stage 1 judgments, U, R/S/NB/NM, групп или Verification. Затем 2TH-D003 **SUBMITTED / NOT ACCEPTED → Lead ACCEPT/RETURN**. COL/1TH snapshots сохраняются; Stage 1–4, Verification/MV, межкнижный синтез, NT-T и книжное закрытие не разрешены. **Одна ссылка Researcher — 2TH-D002.**
 
