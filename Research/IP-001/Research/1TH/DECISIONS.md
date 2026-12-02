@@ -1,6 +1,6 @@
 # 1TH — журнал книжного цикла IP-001
 
-**Текущий gate:** readiness и Stage 0–3 1TH приняты по 1TH-D001/D004/D007/D010/D013; следующий отдельный gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 1TH. 2TH не запущено. Записи append-only.
+**Текущий gate:** readiness и Stage 0–3 1TH приняты; immutable snapshot/смысловой паспорт закреплены в 1TH-D014. 1TH Researcher остановлен. Следующий пакетный gate — собственный readiness 2TH. Записи append-only.
 
 ## 1TH-D001 — Lead: readiness 1 Фессалоникийцам принята до отбора
 
@@ -309,4 +309,13 @@ Lead проверил шесть групп `1TH-G001…G006`: (1) relation/sphe
 **Решение:** весь 1TH-S3-OC-v0.1 принят без R1. Stage 0–3 1TH теперь приняты, но ещё не образуют закреплённый книжный итог. **Следующий отдельный gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 1TH.** До его публикации Researcher не запускается повторно; 2TH не наследует gates 1TH и не запускается этой записью. После snapshot/паспорта пакет может продолжиться к readiness/Stage 0 2TH по её собственным source/disclosure/gates.
 
 Stage 4, Verification/MV, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не разрешены. **Ownership остаётся Lead для закрепления snapshot/смыслового паспорта.**
+
+
+---
+
+## 1TH-D014 — Lead: snapshot Stage 0–3 и смысловой паспорт закреплены
+
+**02.12.2026 (Europe/Tallinn).** После 1TH-D013 закреплён самостоятельный [1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md](https://github.com/inprofundo777-wq/research_lab/blob/be69f9b73e5552600f2c4975d426ba400245b7c8/Research/IP-001/Research/1TH/1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md), commit `be69f9b73e5552600f2c4975d426ba400245b7c8`, blob `7e69911a3f6be5c454a09b441503118c67d06669`. Он фиксирует immutable RST и rr-000–003, решения Stage 0–3, шесть PRELIMINARY / NOT VERIFIED групп, диспозицию 20 записей / 31 U / 20 C, все 12 OPEN Q с очередью 10 P1 / 2 условных P2, L-RES OPEN и пределы. **1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED.**
+
+1TH Researcher остановлен. Следующий адресат по пакету D132 — Lead для собственного readiness/source/disclosure gate 2TH, затем её Stage 0–3 и цельный handoff Owner. 2TH не наследует pins, evidence или приёмки COL/1TH. Stage 4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены.
 
