@@ -1,6 +1,6 @@
 # 2TH — журнал книжного цикла IP-001
 
-**Текущий gate:** readiness принят в 2TH-D001; полный Stage 0 назначен Researcher в 2TH-D002, сдача 2TH-D003 ожидается. Записи append-only.
+**Текущий gate:** readiness принят в 2TH-D001; полный Stage 0 сдан Researcher в 2TH-D003 (`SUBMITTED / NOT ACCEPTED`); ожидается цельный `ACCEPT / RETURN` Research Project Lead. Stage 1 не разрешён. Записи append-only.
 
 ## 2TH-D001 — Lead: readiness 2 Фессалоникийцам принята до отбора
 
@@ -63,3 +63,43 @@ Self-check: полный ledger 47/47; непрерывность 1–12/17/18; 
 Конфликт нормы/authority, неполная глава, смена source/корпуса, материальный старый ключ, неконтролируемая экспозиция, перенос соседней схемы или невозможность полного ledger → STOP 2TH → Lead. Новый существенный scope/ресурс за мандатом → Director/Owner через Lead. COL/1TH snapshots сохраняются; блок 2TH их не отменяет.
 
 Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены. **Одна ссылка Researcher — 2TH-D002.**
+
+---
+
+## 2TH-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**03.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C; второстепенная роль не активирована; Corpus Mapping только 2 Фессалоникийцам 1–3. Исполнено полное адресное назначение [2TH-D002](#2th-d002--lead-полное-адресное-назначение-researcher-на-stage-0) по BATCH-S0-OC-v0.1. **STAGE 0 SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT или независимой Verification; ownership возвращён Research Project Lead.
+
+### Цельный immutable результат
+
+[rr-000_2TH_Stage0_Corpus_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/cc1511b9fa7a936da2e3c4632b67cccf77a9aaee/Research/IP-001/Research/2TH/rr-000_2TH_Stage0_Corpus_Map.md), commit `cc1511b9fa7a936da2e3c4632b67cccf77a9aaee`, blob `8418c45eaac4741a45d6c1ca67e410648ea7aa92`.
+
+Полный обратный readback подтвердил строковое равенство с цельным локальным submission: **21 849 Unicode-символов / 36 611 UTF-8 bytes / 141 строк**; вычисленный и возвращённый Git blob совпали.
+
+### Полнота и состав
+
+- **3/3 главы, 47/47 стихов**: 12 + 17 + 18;
+- **47 отдельных ledger-строк**, каждый стих имеет кандидата либо мотивированный существенный неотбор;
+- **27 собственных кандидатов** `2TH-C001…2TH-C027`;
+- **13 собственных вопросов** `2TH-Q001…2TH-Q013`, все `OPEN / NOT VERIFIED`;
+- все кандидаты имеют locus, связный эпистолярный контекст, цитату по pinned RST, субъект/ясность, время и речевую форму, тип действия/роли/отношения/результата, Criteria 1–5, основание и предел;
+- все Q имеют точный locus/C, конкурирующие варианты, возможное влияние и требуемую CTX/LANG/TEXT проверку.
+
+Сохранены сильное прямое будущее основание 2:8 и ограничивающие случаи: явные действия Бога, сатаны, слова и людей, невыраженные агенты пассивов, молитвенные/благословительные формы, роль, отношение и будущие события. Они не слиты в один Christ-action и не получают поздний judgment на Stage 0.
+
+### Source, disclosure и STOP
+
+Использован только pinned [source 2TH RST 1–3](https://github.com/inprofundo777-wq/research_lab/blob/86b8fdab8ed2975107f189035d2e2f506c19dfed/Research/IP-001/Research/2TH/source_2TH_RST_2026-12-02.md), commit `86b8fdab8ed2975107f189035d2e2f506c19dfed`, blob `ce3d116e0335df219b2ea05659136abd0db2ecc4`. Иные переводы, греческий текст, комментарии, эксперты и внешняя Verification не привлекались.
+
+Disclosure обновлено **до первого отбора**, после IP-001-D155 / 2TH-D001 / 2TH-D002: дополнительно прочитаны местные решения и pinned source; новых внешних материалов или старых 2TH-файлов не открывалось. Сохраняется раскрытая память GAL/EPH/PHP/COL/1TH и общая библейская знакомость, но соседние outputs не использованы как evidence, список loci или схема 2TH. Конкретный прежний 2TH-key, новая неконтролируемая утечка, перенос субъектов/решений из 1TH, новый source-дефект, смена корпуса или authority-конфликт в доступном контексте не выявлены. Абсолютная слепота и отсутствие полной исторической экспозиции не заявляются. **STOP/PARTIAL STOP не применялись.**
+
+Неизвестными остаются точная печатная редакция цифрового RST, происхождение и время обновления носителя, а также ответы на CTX/LANG/TEXT Q; L-RES OPEN.
+
+### Границы и следующее решение
+
+На этом шаге не создавались U, Stage 1 judgments `INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE`, R/S/NB/NM, группы, книжный вывод или межкнижный синтез. Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, NT-T и книжное закрытие не выполнялись.
+
+Research Project Lead должен проверить весь BATCH-S0-OC-v0.1, полный ledger, 27 C, 13 Q, disclosure, ограничения и immutable pin, затем записать один цельный **ACCEPT / RETURN**. При `RETURN` требуются точные C/Q/loci и цельная R1 с сохранением первого pin. Stage 1 возможен только после отдельного ACCEPT и нового адресного назначения Lead по D132.
+
+**Статус:** `STAGE 0 SUBMITTED / NOT ACCEPTED` → Research Project Lead.
+
