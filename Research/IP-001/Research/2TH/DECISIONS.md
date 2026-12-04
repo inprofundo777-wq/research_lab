@@ -1,6 +1,6 @@
 # 2TH — журнал книжного цикла IP-001
 
-**Текущий gate:** readiness и Stage 0–3 2TH приняты по 2TH-D001/D004/D007/D010/D013; следующий отдельный gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 2TH. Записи append-only.
+**Текущий gate:** readiness и Stage 0–3 2TH приняты; immutable snapshot/смысловой паспорт закреплены в 2TH-D014. Researcher 2TH остановлен. Пакет COL/1TH/2TH готов к цельному handoff Owner. Записи append-only.
 
 ## 2TH-D001 — Lead: readiness 2 Фессалоникийцам принята до отбора
 
@@ -460,4 +460,13 @@ Lead проверил шесть групп `2TH-G001…G006`: future coming; fu
 **Решение:** весь 2TH-S3-OC-v0.1 принят без R1. Stage 0–3 2TH теперь приняты, но ещё не образуют закреплённый книжный итог. Следующий отдельный gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 2TH; после него — цельный пакетный handoff COL/1TH/2TH Owner по D132.
 
 Stage 4, Verification/MV, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не разрешены. **Ownership остаётся Lead для snapshot/паспорта и пакетного handoff.**
+
+
+---
+
+## 2TH-D014 — Lead: snapshot Stage 0–3 и смысловой паспорт закреплены
+
+**04.12.2026 (Europe/Tallinn).** После 2TH-D013 закреплён самостоятельный [2TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-04.md](https://github.com/inprofundo777-wq/research_lab/blob/0620cbcd084c58f59d283f2a7ce6e3baff867f66/Research/IP-001/Research/2TH/2TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-04.md), commit `0620cbcd084c58f59d283f2a7ce6e3baff867f66`, blob `172dc72670e6dc8217e84be80ff11e66ebbaae2f`. Он фиксирует immutable RST и rr-000–003, решения Stage 0–3, шесть PRELIMINARY / NOT VERIFIED групп, disposition 14 records / 32 U / 27 C, все 13 OPEN Q с очередью 11 P1 / 2 P2, L-RES OPEN и пределы. **2TH Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED.**
+
+2TH Researcher остановлен. Все три книги пакета COL/1TH/2TH теперь имеют отдельные принятые Stage 0–3 и immutable snapshots. Следующий адресат по D132 — Owner через цельный пакетный handoff Lead. Stage 4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены.
 
