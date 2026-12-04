@@ -1,6 +1,6 @@
 # 2TH — журнал книжного цикла IP-001
 
-**Текущий gate:** readiness и Stage 0–2 2TH приняты по 2TH-D001/D004/D007/D010; полный Stage 3 назначен Researcher в 2TH-D011, сдача 2TH-D012 ожидается. Записи append-only.
+**Текущий gate:** readiness и Stage 0–2 приняты; полный Stage 3 сдан Researcher в 2TH-D012 (`SUBMITTED / NOT ACCEPTED`); ожидается цельный `ACCEPT / RETURN` Research Project Lead. Snapshot/паспорт ещё не закреплены. Записи append-only.
 
 ## 2TH-D001 — Lead: readiness 2 Фессалоникийцам принята до отбора
 
@@ -385,4 +385,58 @@ Lead принимает или возвращает весь 2TH-S3-OC-v0.1. П�
 Конфликт нормы/authority, material source/exposure defect, невозможность договора или необходимость нового scope/ресурса → STOP с сохранением работы → Lead; за пределами местного мандата → Director/Owner. COL/1TH snapshots сохраняются.
 
 Stage 4, Verification/MV, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не разрешены. **Одна ссылка исполнителю — 2TH-D011.**
+
+---
+
+## 2TH-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**04.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C; второстепенная роль не активирована; Classification только внутри 2 Фессалоникийцам. Исполнено полное назначение [2TH-D011](#2th-d011--lead-полный-stage-3-назначен-researcher) по 2TH-S3-OC-v0.1. **STAGE 3 SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT или независимой Verification; ownership возвращён Research Project Lead.
+
+### Цельный immutable результат
+
+[rr-003_2TH_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/305105460492ea963b06f4f716d3b24b3d7400ac/Research/IP-001/Research/2TH/rr-003_2TH_Preliminary_Research_Groups.md), commit `305105460492ea963b06f4f716d3b24b3d7400ac`, blob `68a0df583a520b3875ddf8be32538c0551ec88dc`.
+
+Полный обратный readback подтвердил строковое равенство с цельным локальным submission: **23 440 Unicode-символов / 33 132 UTF-8 bytes / 223 строки**; вычисленный и возвращённый Git blob совпали.
+
+### Состав Stage 3
+
+Сформированы **6 предварительных внутрикнижных групп**, все `PRELIMINARY / NOT VERIFIED`:
+
+1. `2TH-G001` — будущее явление и пришествие Господа Иисуса;
+2. `2TH-G002` — будущее судебное действие Господа Иисуса: прямое ядро и открытая параллель;
+3. `2TH-G003` — действия и отношения «Господа» с открытым референтом вне явной молитвы;
+4. `2TH-G004` — молитвенно-благословительная атрибуция действия Христа, Отца или Господа;
+5. `2TH-G005` — Христос как источник, сфера, цель и авторитет общины;
+6. `2TH-G006` — субъектные границы: Бог, сатана, слово и невыраженные агенты.
+
+Группы классифицируют разные типы evidence и boundary-functions; их число **не является числом действий Христа**. G006 является attribution-boundary group, а G005 сохраняет relation/source/result/authority и человеческие действия отдельно от direct Christ agency.
+
+### Полнота и сохранение evidence
+
+- все **14/14 Stage 2 records** получили disposition: 4 R / 2 S / 4 NB / 4 NM;
+- все **32/32 U** имеют group/отдельную disposition;
+- все **27/27 C** восстановимы через U;
+- все **13/13 Q** связаны с records/groups и остаются OPEN / NOT VERIFIED;
+- judgments сохранены без изменения: **3 INCLUDE / 12 BORDERLINE / 10 CONTEXTUAL / 7 EXCLUDE**;
+- S001/U012–U013 остаётся одной сильной сценой 2:8 с двумя observations, а не двумя независимыми подтверждениями;
+- U005 1:8–9 не повышена через сходство с 2:8;
+- молитва, благословение, passive, relation, номинальное событие и будущее не превращены в исполненный нынешний act.
+
+Очередь будущей проверки: **11 P1 / 2 P2**. Для каждого Q записаны locus/U/record/group, спорное решение, влияние альтернатив, нужная CTX/LANG/TEXT компетенция/evidence и допустимое условие открытости. Это план Verification-needs, а не проведённая Verification или назначение оценщиков.
+
+Новых Q014+, loci, изменённых judgments или причин корректировать принятые Stage 0–2/source не возникло. L-RES остаётся OPEN.
+
+### Disclosure и границы
+
+Disclosure обновлено после 2TH-D009/D010/D011 и до классификации. Собственные 2TH Stage 0–2 использованы как разрешённые inputs. Память GAL/EPH/PHP/COL/1TH раскрыта, но их groups/snapshots/паспорта не открывались как шаблон и не использовались как evidence. Конкретный прежний 2TH-key, новый source/exposure defect, перенос межкнижной схемы или authority-конфликт в доступном контексте не выявлены; абсолютная слепота не заявляется. Внешние источники, иные переводы, греческий, комментарии, эксперты и Verification не привлекались. **STOP/PARTIAL STOP не применялись.**
+
+Snapshot Stage 0–3 и смысловой паспорт не создавались и не закреплены. Stage 4, Verification/MV/capability/P0, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не выполнялись.
+
+### Следующее решение
+
+Research Project Lead должен проверить весь 2TH-S3-OC-v0.1: 6 G, 14 records, 32 U, 27 C, 13 Q, очередь 11 P1 / 2 P2, сохранность judgments, disclosure, ограничения и immutable pin, затем записать один цельный **ACCEPT / RETURN**. При `RETURN` требуются точные G/records/U/C/Q/loci и цельная R1 с сохранением первого pin.
+
+Только после отдельного `ACCEPT` Lead закрепляет immutable snapshot Stage 0–3 и смысловой паспорт 2TH, затем готовит цельный пакетный handoff Owner по D132. Researcher не выдаёт Stage 3, snapshot или паспорт за принятые до этих решений.
+
+**Статус:** `STAGE 3 SUBMITTED / NOT ACCEPTED` → Research Project Lead.
 
