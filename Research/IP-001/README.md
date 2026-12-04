@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 04.12.2026 по 2TH-D012. Девять книг сохраняют принятые самостоятельные Stage 0–3 и рабочие паузы: семь прежних книг, COL и 1TH; открытые вопросы — в книжных паспортах. Ни одна не закрыта.
+**Сверено:** 04.12.2026 по [IP-001-D167](./DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** COL и 1TH Stage 0–3 ACCEPT, самостоятельные snapshots закреплены. Readiness и Stage 0–2 2TH приняты; полный Stage 3 сдан Researcher в [2TH-D012](./Research/2TH/DECISIONS.md#2th-d012--researcher-полный-stage-3-submitted--not-accepted--lead) и ожидает `ACCEPT / RETURN` Lead. Snapshot 2TH, Stage 4 и Verification ещё не разрешены.
+**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner как завершённый в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. Следующие 1TIM/2TIM/TIT выбраны для подготовки [единого установочного пакета и волнового маршрута](./Planning/IP-001-1TIM-2TIM-TIT-Stage-Wave-Director-Brief-v0.1.md): Lead → Director / Installation Auditor → Owner; Researcher ещё не запущен.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
@@ -27,9 +27,9 @@
 | [Филиппийцам / PHP](./Research/Philippians/README.md) | Stage 0–3 приняты; рабочая пауза Owner; 6 предварительных групп / 15 записей / 33 U / 21 C / 13 OPEN Q | [PHP-D012](./Research/Philippians/DECISIONS.md#php-d012--lead-самостоятельный-snapshot-и-смысловой-паспорт-owner), [snapshot](./Planning/PHP-Fresh-Stage-0-3-Snapshot-2026-11-24.md), [смысловой паспорт](./Research/Philippians/PHP-Смысловой-паспорт-Stage-0-3.md) | пауза PHP-D013; отдельный gate Owner для поздней проверки |
 | [Колоссянам / COL](./Research/COL/README.md) | Stage 0–3 приняты; самостоятельный snapshot закреплён; 14 OPEN Q; книга не закрыта | [COL-D012](./Research/COL/DECISIONS.md#col-d012--lead-accept-полного-stage-3-колоссянам), [snapshot](./Research/COL/COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md) | рабочая пауза; Verification/Stage 4 только по отдельному gate |
 | [1 Фессалоникийцам / 1TH](./Research/1TH/README.md) | Stage 0–3 приняты; самостоятельный snapshot закреплён; 12 OPEN Q; книга не закрыта | [1TH-D013](./Research/1TH/DECISIONS.md#1th-d013--lead-accept-полного-stage-3-1-фессалоникийцам), [snapshot](./Research/1TH/1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md) | рабочая пауза; Verification/Stage 4 только по отдельному gate |
-| [2 Фессалоникийцам / 2TH](./Research/2TH/README.md) | READINESS / Stage 0–2 ACCEPT; Stage 3 SUBMITTED / NOT ACCEPTED; 6 preliminary groups / 13 OPEN Q | [2TH-D012](./Research/2TH/DECISIONS.md#2th-d012--researcher-полный-stage-3-submitted--not-accepted--lead), [rr-003](./Research/2TH/rr-003_2TH_Preliminary_Research_Groups.md), [rr-002](./Research/2TH/rr-002_2TH_Repetition_Stable_Evidence_Map.md) | Lead принимает/возвращает весь Stage 3; snapshot/паспорт ещё не закреплены |
+| [2 Фессалоникийцам / 2TH](./Research/2TH/README.md) | Stage 0–3 приняты; snapshot закреплён; 13 OPEN Q; рабочая пауза | [2TH-D013](./Research/2TH/DECISIONS.md#2th-d013--lead-accept-полного-stage-3-2-фессалоникийцам), [snapshot](./Research/2TH/2TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-04.md) | Verification и Stage 4 только по отдельному gate; книга не закрыта |
 
-Полный перечень 27 книг и предложенные коды — [§12 общей установки R1](./Planning/IP-001-NT-Book-Cycle-Installation-Package-v0.1-R1.md#12-компактная-карта-27-книг). Пилот GAL/EPH/PHP: три Stage 0–3 приняты и поставлены на паузу; пакетный Stage 0 не заменил раздельные допуски и приёмку. Для COL/1TH/2TH установка условно принята Owner D125 после Audit D124; пакет Stage 0–3 условно разрешён D132 с раздельными gates и приёмками. COL и 1TH завершены до самостоятельных принятых snapshots; readiness и Stage 0–2 2TH приняты, а [полный Stage 3](./Research/2TH/DECISIONS.md#2th-d012--researcher-полный-stage-3-submitted--not-accepted--lead) сдан Lead и ещё не принят. Для остальных 17 книг по действующей карте R1 местная подготовка не назначена; предлагаемое исключение пяти книг пока не вступило в силу.
+Полный перечень 27 книг и предложенные коды — [§12 общей установки R1](./Planning/IP-001-NT-Book-Cycle-Installation-Package-v0.1-R1.md#12-компактная-карта-27-книг). Принятые COL/1TH/2TH завершили Stage 0–3 по [D166](./DECISIONS.md#ip-001-d166--lead-цельный-пакет-col1th2th-stage-03-передан-owner) и поставлены на рабочую паузу [D167](./DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). Для 1TIM/2TIM/TIT начата только подготовка установки. Предлагаемое исключение пяти книг D127 пока не вступило в силу.
 
 Для понимания содержания перед следующей книгой начните с [смысловой карты Деяний Stage 0–3](./Research/ACTS/ACTS-Смысловая-карта-результата-Stage-0-3.md): человеческий смысл результата, 11 вопросов и нужные компетенции.
 
@@ -70,7 +70,3 @@
 | [Archive](./Archive/README.md) | сохранённая история и provenance |
 
 **Ответственный за обновление этого паспорта:** Project Lead при изменении проектного gate; Director сверяет межпроектную навигацию. Точный источник полномочий и распределение обязанностей — [правило журналов](../../Processes/Documentation_and_Decision_Records.md).
-
-
-
-**COL:** [книжный паспорт и COL-D013](./Research/COL/README.md). Stage 0–3 приняты, snapshot закреплён; 15 Q OPEN, L-RES OPEN, книжного закрытия нет.
