@@ -23,3 +23,22 @@
 ### Verdict и следующий gate
 
 **ACCEPT READINESS TIT.** Книга готова только к отдельному полному назначению Stage 0 Lead в пределах D171. До такого назначения отбор запрещён. Stage 1–4, Verification/MV, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+---
+
+## TIT-D002 — Lead: полное назначение Researcher на Stage 0
+
+**04.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171, readiness ACCEPT [TIT-D001](#tit-d001--lead-readiness-титу-принята-до-отбора), общий WAVE-OC-v0.1 и BATCH-WAVE-S0-OC-v0.1. Адресат: Researcher v0.1 / Package C; режим — полный Corpus Mapping только Титу 1–3.
+
+**Immutable inputs:** [source](./source_TIT_RST_2026-12-04.md) commit `5c37f1640b6887868722dcdac90f4f2f51dd0bb2` / blob `32c1c5ea23703e20d7ce411710c0eb88ca9328a2`, **3 главы, 46 стихов (16/15/15)**; [readiness](../../Planning/TIT-Readiness-2026-12-04.md) commit `61345012505dea0a66d7095db9776861babc3b7e` / blob `421d782f6dd5fc1bea572969f96d849ea3be5b82`; местная [card](../../Planning/TIT-Local-Installation-Card-v0.1.md) commit `df2aed53ec01bd59fa090c8022cc84c3ca33f350` / blob `1b645364c2fb3cd0694ab74c1dcd8c080df4e98b`. C-SRC/C-EXP/C-SEQ закрыты TIT-D001; L-RES OPEN.
+
+**Target:** `Research/IP-001/Research/TIT/rr-000_TIT_Stage0_Corpus_Map.md`. До первого отбора датировать local Lock и обновить disclosure полной экспозиции после readiness всей волны 1TIM/2TIM/TIT; 1TIM/2TIM не являются TIT evidence.
+
+Составить ledger **46/46 стихов** с проверяемыми словесными границами и кандидатом либо мотивированным существенным неотбором. Для кандидатов использовать `TIT-C001…`: locus/контекст/цитата по pinned RST, субъект, время, речевая/жанровая форма, action/role/relation/result, Criteria 1–5, основание и неопределённость. `TIT-Q001…` — только материальная зависимость с альтернативами, влиянием, нужной проверкой и **OPEN / NOT VERIFIED**.
+
+Различать Бога Спасителя и Иисуса Христа Спасителя, Духа, Павла, Тита и людей; апостольское поручение, церковный порядок, спасительные/доксологические формулы, повеления к добрым делам и будущую надежду. Явление благодати/славы, спасение/обновление и человеческий ответ требуют отдельной атрибуции, времени и речевой формы; это guardrails, не готовые кандидаты. Не создавать U, Stage 1 judgments, R/S/NB/NM, groups или книжный вывод; не привлекать внешние ресурсы.
+
+Полностью прочитать обратно rr-000, проверить 3/3 и 46/46, ссылки/цитаты/anchors, сохранить immutable commit/blob. Handoff: **TIT-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
+
+Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы, неполный ledger или конфликт нормы/authority → STOP TIT → Lead. Stage 1–4, Verification/MV, синтез, NT-T и книжное закрытие не разрешены.
+
