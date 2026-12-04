@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 04.12.2026 по D163: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. 2TH readiness и Stage 0–2 ACCEPT; полный Stage 3 назначен Researcher, сдача 2TH-D012 ожидается. Прежние паузы и D127 сохранены. Решения ниже append-only.
+**Состояние:** Сверено 04.12.2026 по D166: пакет COL/1TH/2TH Stage 0–3 COMPLETE; три книги ACCEPT / SNAPSHOT PINNED / NOT VERIFIED / BOOK NOT CLOSED; цельный handoff передан Owner. Researcher остановлен, следующая стадия не активирована. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2680,4 +2680,27 @@ Research Project Lead должен отдельно проверить оба im
 ## IP-001-D163 — Lead: полный Stage 3 2TH назначен Researcher
 
 **04.12.2026 (Europe/Tallinn).** Owner D132 и ACCEPT 2TH-D010; опубликовано [полное адресное 2TH-D011](./Research/2TH/DECISIONS.md#2th-d011--lead-полный-stage-3-назначен-researcher), Output Contract **2TH-S3-OC-v0.1**. **STAGE 3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Researcher v0.1 / Package C → `rr-003_2TH_Preliminary_Research_Groups.md`: предварительные внутрикнижные группы без заранее заданного состава, диспозиция 14 records и матрица 32 U / 27 C / 13 OPEN Q, сохранение subjects/time/speech/judgments/R-S-NB-NM и обязательная очередь будущей проверки. Затем 2TH-D012 **SUBMITTED / NOT ACCEPTED → Lead ACCEPT/RETURN**. Не Stage 4/Verification/MV/межкнижный синтез/NT-T/книжное закрытие. **Одна ссылка Researcher — 2TH-D011.**
+
+
+---
+
+## IP-001-D164 — Lead: ACCEPT полного Stage 3 2TH
+
+**04.12.2026 (Europe/Tallinn).** После Researcher 2TH-D012 принято [2TH-D013](./Research/2TH/DECISIONS.md#2th-d013--lead-accept-полного-stage-3-2-фессалоникийцам): [rr-003](https://github.com/inprofundo777-wq/research_lab/blob/305105460492ea963b06f4f716d3b24b3d7400ac/Research/IP-001/Research/2TH/rr-003_2TH_Preliminary_Research_Groups.md), commit `305105460492ea963b06f4f716d3b24b3d7400ac`, blob `68a0df583a520b3875ddf8be32538c0551ec88dc`. **STAGE 3 ACCEPT:** 6 PRELIMINARY / NOT VERIFIED groups; disposition 14 records, 32 U / 27 C / 13 OPEN Q; judgments **3 INCLUDE / 12 BORDERLINE / 10 CONTEXTUAL / 7 EXCLUDE** сохранены. Verification queue — 11 P1 / 2 P2; L-RES OPEN. Это не Verification, Stage 4 или книжный вывод.
+
+---
+
+## IP-001-D165 — Lead: immutable snapshot и смысловой паспорт 2TH закреплены
+
+**04.12.2026 (Europe/Tallinn).** После ACCEPT 2TH-D013 закреплены [snapshot и смысловой паспорт 2TH](https://github.com/inprofundo777-wq/research_lab/blob/0620cbcd084c58f59d283f2a7ce6e3baff867f66/Research/IP-001/Research/2TH/2TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-04.md), commit `0620cbcd084c58f59d283f2a7ce6e3baff867f66`, blob `172dc72670e6dc8217e84be80ff11e66ebbaae2f`; полная книжная запись — [2TH-D014](./Research/2TH/DECISIONS.md#2th-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены). **2TH Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED.** Researcher 2TH остановлен. Все три книги пакета D132 теперь имеют отдельные snapshots.
+
+---
+
+## IP-001-D166 — Lead: цельный пакет COL/1TH/2TH Stage 0–3 передан Owner
+
+**04.12.2026 (Europe/Tallinn). PACKAGE STAGE 0–3 COMPLETE / THREE SNAPSHOTS PINNED / HANDOFF TO OWNER.** После D142, D153 и D165 закреплён [цельный handoff пакета COL/1TH/2TH](https://github.com/inprofundo777-wq/research_lab/blob/b653402144ffa78d203ed231786399d0830cacd7/Research/IP-001/Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md), commit `b653402144ffa78d203ed231786399d0830cacd7`, blob `43db144585a6eecc5ff949c7e49c2504fe0a5df5`.
+
+D132 исполнен в разрешённом объёме: три книги прошли собственные readiness/source/disclosure gates, Stage 0–3 ACCEPT и immutable snapshots. Административный охват пакета: 231 стих; 67 C; 101 U; 50 Stage 2 records; 19 preliminary groups; 40 OPEN / NOT VERIFIED Q с очередью 33 P1 / 7 условных P2. Эти суммы не являются межкнижным синтезом, частотным выводом или числом действий Христа.
+
+**COL / 1TH / 2TH: ACCEPT / SNAPSHOT PINNED / NOT VERIFIED / BOOK NOT CLOSED.** Researcher остановлен. Stage 4, Verification/MV/capability/P0, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не активированы. D127 остаётся PROPOSED / NOT IN FORCE. Следующий маршрут требует отдельного решения Owner: пауза, адресный RETURN процедурного пробела, новый Verification/resource gate, следующий книжный пакет либо решение по границе корпуса. **Ownership → Owner.**
 
