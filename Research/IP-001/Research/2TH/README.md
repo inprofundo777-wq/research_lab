@@ -4,12 +4,12 @@
 
 ## Текущий статус
 
-**READINESS и STAGE 0–2 ACCEPT; STAGE 3 SUBMITTED / NOT ACCEPTED.** Полные предварительные внутрикнижные группы сданы Researcher в [2TH-D012](./DECISIONS.md#2th-d012--researcher-полный-stage-3-submitted--not-accepted--lead); ожидается цельный `ACCEPT / RETURN` Research Project Lead. Snapshot Stage 0–3 и смысловой паспорт ещё не закреплены.
+**READINESS и Stage 0–3 ACCEPT; SNAPSHOT PINNED; WORKING PAUSE** по [2TH-D013](./DECISIONS.md#2th-d013--lead-accept-полного-stage-3-2-фессалоникийцам), [2TH-D014](./DECISIONS.md#2th-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) и [IP-001-D167](../../DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). [Закреплённый snapshot и смысловой паспорт](./2TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-04.md). 13 Q остаются OPEN / NOT VERIFIED; Verification, Stage 4 и книжное закрытие не выполнены.
 
 ## Действующие файлы
 
 - [Книжный журнал решений](./DECISIONS.md)
-- [Проектный журнал: D154–D155](../../DECISIONS.md#ip-001-d154--lead-полное-адресное-назначение-researcher-на-evidence-only-readiness-2th)
+- [Проектный журнал: D167](../../DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут)
 - [Полный источник RST](./source_2TH_RST_2026-12-02.md) — bible.by SYN 60; 3/3 главы, 47/47 стихов
 - [Readiness и disclosure](../../Planning/2TH-Readiness-2026-12-02.md)
 - [rr-000 — Stage 0 Corpus Map](./rr-000_2TH_Stage0_Corpus_Map.md) — 47/47 стихов, 27 кандидатов, 13 вопросов `OPEN / NOT VERIFIED`
@@ -21,4 +21,4 @@
 
 ## Границы
 
-Группы Stage 3 являются предварительными внутрикнижными структурами evidence (`PRELIMINARY / NOT VERIFIED`), а не шестью установленными действиями Христа или книжным выводом. Snapshot/паспорт, Stage 4, Verification/MV, межкнижный синтез, NT-T и книжное закрытие не выполнены.
+Группы Stage 3 являются предварительными внутрикнижными структурами evidence (`PRELIMINARY / NOT VERIFIED`), а не шестью установленными действиями Христа или книжным выводом. Stage 4, Verification/MV, межкнижный синтез, NT-T и книжное закрытие не выполнены.
