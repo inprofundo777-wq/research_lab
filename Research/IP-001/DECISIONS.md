@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 04.12.2026 по D168: пакет COL/1TH/2TH Stage 0–3 принят Owner и поставлен на рабочую паузу; установка следующей тройки 1TIM/2TIM/TIT подготовлена Lead и передана Director для проверки совместимости, после чего требуется независимый Installation Audit и решение Owner. Researcher, readiness и Stage 0 не активированы. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
+**Состояние:** Сверено 04.12.2026 по D172: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; установки 1TIM/2TIM/TIT приняты Owner с условиями, единая evidence-only readiness-wave назначена Researcher. C-AUTH readiness закрыто; C-SRC/C-EXP/C-SEQ каждой книги остаются OPEN до трёх отдельных решений Lead. Stage 0 не активирован. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2846,3 +2846,92 @@ D132 исполнен в разрешённом объёме: три книги 
 Researcher сдаёт три самостоятельные пары файлов как **SUBMITTED / SELECTION NOT AUTHORIZED**. Lead отдельно по 1TIM/2TIM/TIT проверяет источник и экспозицию, фиксирует C-SRC/C-EXP/C-SEQ в местном DECISIONS и принимает readiness либо возвращает/останавливает книгу. Неполная глава, конкретный старый ключ, перенос evidence между книгами или нераздельная трасса требуют STOP и адресного решения Lead; конфликт нормы/authority → Director/Owner. Перед каждым последующим этапом обновлять disclosure возникшей в волне экспозиции. Только после местного readiness ACCEPT Lead может назначить Stage 0 для соответствующей книги в пределах названного полномочия.
 
 **За границей решения:** Stage 4, Verification/MV, capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не разрешены; L-RES CTX/LANG/TEXT остаётся OPEN. D127 остаётся PROPOSED / NOT IN FORCE. **Статус: THREE INSTALLATIONS ACCEPTED / READINESS ×3 AUTHORIZED FOR ASSIGNMENT / RESEARCHER NOT YET ASSIGNED / STAGE 0 NOT ACTIVATED. Ownership → Research Project Lead. Одна ссылка Lead — настоящее D171.**
+
+---
+
+## IP-001-D172 — Lead: полное назначение Researcher на evidence-only readiness-wave 1TIM/2TIM/TIT
+
+**04.12.2026 (Europe/Tallinn). READINESS ×3 AUTHORIZED / EVIDENCE-ONLY ASSIGNMENT ISSUED / STAGE 0 NOT STARTED.** Основание — Owner [D171](#ip-001-d171--owner-принять-установки-1tim2timtit-открыть-evidence-only-readiness-wave), три независимых Installation Audit verdict **PASS WITH CONDITIONS** и принятый WAVE-OC-v0.1. Research Project Lead v0.1 / Package C, bounded Installation / Stage Coordination; второстепенная роль не активирована.
+
+**Адресат:** Researcher v0.1 / Package C, одна действующая либо адресно восстановленная ветка. Работа выполняется одной readiness-wave в порядке **1TIM → 2TIM → TIT**, но с тремя самостоятельными корпусами, источниками, disclosure, immutable pins и handoff. Это не Corpus Mapping и не разрешение Stage 0.
+
+### 1. Точные входы и полномочие
+
+- [Owner D171](#ip-001-d171--owner-принять-установки-1tim2timtit-открыть-evidence-only-readiness-wave): три установки приняты с условиями; evidence-only readiness каждой книги разрешена;
+- [общий Stage-Wave Installation / WAVE-OC-v0.1](./Planning/IP-001-1TIM-2TIM-TIT-Stage-Wave-Installation-v0.1.md), commit `4ad8126c7925b32c496f21ad0982915f0d58ea5d`, blob `38e6b5ca70bd483df14a153a78f45c71e17e006d`;
+- [1TIM card](./Planning/1TIM-Local-Installation-Card-v0.1.md), commit `ffdcc18eb27e0c9867fefe42bdcff0472e7e9690`, blob `2eb27571ca2d939fabc2e881e35d9ce763588e9d`;
+- [2TIM card](./Planning/2TIM-Local-Installation-Card-v0.1.md), commit `21b0725cc10dbc41e5bb8e850db1a943d63b1439`, blob `811bef95c3ecaed27102090dcb0d72c82df7e2c5`;
+- [TIT card](./Planning/TIT-Local-Installation-Card-v0.1.md), commit `df2aed53ec01bd59fa090c8022cc84c3ca33f350`, blob `1b645364c2fb3cd0694ab74c1dcd8c080df4e98b`;
+- [Installation Audit](./Review/IP-001-1TIM-2TIM-TIT-Installation-Audit-v0.1.md), commit `b899491d91649b1de385ed3f534d3ea510126961`, blob `0f9329c605b864645eef7e247a821b20997616df`;
+- Director [D169](#ip-001-d169--director-совместимость-stage-wave-1tim2timtit-и-назначение-независимого-installation-audit) / [D170](#ip-001-d170--director-route-check-installation-audit-1tim2timtit-handoff-owner), общий R1/A и D029, действующие D078, Constitution v0.2, Methodology v0.4, Protocol v0.2 с дополнением, Installation Standard и Researcher v0.1.
+
+**C-AUTH-1TIM / C-AUTH-2TIM / C-AUTH-TIT CLOSED только для evidence-only readiness.**  
+**C-SRC / C-EXP / C-SEQ каждой книги OPEN** до отдельного письменного решения Lead. Исследователь не может закрыть их самостоятельно.
+
+### 2. Шесть обязательных targets
+
+| Порядок | Корпус | Полный source | Readiness / disclosure |
+|---|---|---|---|
+| 1 | 1 Тимофею 1–6 | `Research/IP-001/Research/1TIM/source_1TIM_RST_<actual-date>.md` | `Research/IP-001/Planning/1TIM-Readiness-<actual-date>.md` |
+| 2 | 2 Тимофею 1–4 | `Research/IP-001/Research/2TIM/source_2TIM_RST_<actual-date>.md` | `Research/IP-001/Planning/2TIM-Readiness-<actual-date>.md` |
+| 3 | Титу 1–3 | `Research/IP-001/Research/TIT/source_TIT_RST_<actual-date>.md` | `Research/IP-001/Planning/TIT-Readiness-<actual-date>.md` |
+
+`<actual-date>` — фактическая дата получения соответствующего source/disclosure. Нельзя объединять книги в один source или один readiness-файл.
+
+### 3. Задание Researcher: только evidence-only readiness
+
+Для **каждой** книги отдельно:
+
+1. Получить полный непрерывный Синодальный текст всех названных глав из идентифицированного носителя. Зафиксировать носитель, URL/способ получения, обозначение перевода, известную редакцию либо честную отметку её неизвестности, дату и время доступа.
+2. Сохранить стиховые номера и границы; подтвердить число глав, число стихов по каждой главе, общий итог, начало и конец каждой главы, последовательность, отсутствие пропусков, дублей, перестановок и усечения. Редакционную навигацию, краткие содержания, примечания, параллели и комментарии не смешивать с source.
+3. Создать отдельный source-файл, получить его обратно по immutable commit, проверить полное тождество и передать commit/blob вместе с измеримым readback: Unicode-символы, UTF-8 bytes, строки и стиховые строки.
+4. **До любого отбора** создать отдельный датированный readiness/disclosure. Различить установленный факт, неизвестность и непроверенную историю. Раскрыть:
+   - прежние чаты, файлы, карты, loci, ключи и общую память по данной книге;
+   - собственные прежние работы IP-001 и известные результаты других книг;
+   - новое полное чтение source и видимые редакционные элементы носителя;
+   - любой конкретный старый ключ либо точную неопределённость без заявления абсолютной слепоты;
+   - накопленную экспозицию внутри этой волны.
+5. Для **2TIM** отдельно раскрыть возникшее после выполнения 1TIM знание, даже если оно считается только процедурным. Для **TIT** отдельно раскрыть экспозицию после 1TIM и 2TIM. Результаты, предполагаемые loci или формулы соседней книги нельзя переносить как evidence или схему отбора.
+6. Установочные жанровые предохранители использовать только для предотвращения смешения субъектов, времени, речи и действия. Они не являются готовыми кандидатами, loci или judgments.
+7. Полностью прочитать обратно оба файла каждой книги и передать их exact pins. Если фактический носитель, дата или способ получения различаются между книгами, это указывается раздельно.
+
+### 4. Что запрещено на readiness
+
+На этом шаге нельзя создавать или предварительно составлять:
+
+- 1TIM-C / 2TIM-C / TIT-C;
+- Q, U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments;
+- группы, синтез, сравнительную карту;
+- `rr-000` или любой Stage 0–3 output;
+- решение ACCEPT, закрытие C-SRC/C-EXP/C-SEQ или самостоятельный допуск к Stage 0.
+
+Не перечитывать результаты соседних книг как содержательный ключ. Известные формулы установки и Audit не превращать в список мест для отбора.
+
+### 5. Handoff Researcher → Lead
+
+После готовности всех трёх самостоятельных пар Researcher записывает в проектный журнал одну следующую свободную запись:
+
+**Researcher: readiness-wave 1TIM/2TIM/TIT SUBMITTED / SELECTION NOT AUTHORIZED → Lead.**
+
+Внутри записи должны быть **три раздельных раздела**, каждый из которых содержит:
+
+- source и readiness commit/blob;
+- фактический носитель, дату/время и способ получения;
+- главы, стихи по главам и общий итог;
+- результаты полноты, непрерывности и immutable readback;
+- disclosure прежней и возникшей в волне экспозиции;
+- неизвестное и ограничения;
+- STOP, его отсутствие либо точную область дефекта.
+
+Lead затем принимает, возвращает или останавливает **каждую книгу отдельно** и отдельно диспонирует C-SRC/C-EXP/C-SEQ. Один успешный source не доказывает готовность другой книги.
+
+Только после местного **READINESS ACCEPT** может быть опубликовано полное назначение Stage 0 для соответствующей книги. Полная следующая волна Stage 0 ×3 требует трёх ACCEPT; при RETURN/STOP одной книги продолжение остальных возможно лишь после письменного PARTIAL STOP Lead с доказанной независимостью их inputs и gates.
+
+### 6. STOP и границы
+
+Недоступная или неполная глава, разрыв/дубль стихов, неидентифицированный корпус, недоказанный readback, смена носителя без раскрытия, конкретный существенный старый ключ, неконтролируемая экспозиция, перенос evidence между книгами, смешение файлов или конфликт нормы/authority → сохранить полученное и **STOP затронутой книги → Lead**. Общий дефект ветки, authority, нормы или невозможность раздельной трассы останавливает затронутую readiness-wave.
+
+L-RES CTX/LANG/TEXT остаётся OPEN. Stage 0–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не активированы. D127 остаётся PROPOSED / NOT IN FORCE.
+
+**Ownership → Researcher evidence-only readiness-wave 1TIM → 2TIM → TIT → Lead: три отдельные readiness decisions. Одна ссылка Researcher — настоящее D172.**
+
