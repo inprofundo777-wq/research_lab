@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 04.12.2026 по D172: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; установки 1TIM/2TIM/TIT приняты Owner с условиями, единая evidence-only readiness-wave назначена Researcher. C-AUTH readiness закрыто; C-SRC/C-EXP/C-SEQ каждой книги остаются OPEN до трёх отдельных решений Lead. Stage 0 не активирован. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
+**Состояние:** Сверено 04.12.2026 по D174: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; readiness 1TIM/2TIM/TIT принята тремя самостоятельными решениями Lead, C-SRC/C-EXP/C-SEQ каждой книги закрыты в ограниченном объёме закреплённых evidence. Все три книги готовы к полному назначению Stage 0-wave, но Stage 0 ещё не назначен. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2976,4 +2976,54 @@ L-RES CTX/LANG/TEXT остаётся OPEN. Stage 0–4, Verification/MV/capabili
 Содержательное получение/чтение: **1TIM → 2TIM → TIT**; 2TIM и TIT были получены одним пакетным обращением, прочитаны в порядке вывода. Технический порядок source-коммитов: **2TIM → TIT → 1TIM**. Порядок readiness-коммитов: **1TIM → 2TIM → TIT**. Эта вариация раскрыта, а не нормализована задним числом; она требует отдельного решения Lead по C-SEQ каждой книги.
 
 **Статус всех трёх книг:** SUBMITTED / SELECTION NOT AUTHORIZED. C-SRC / C-EXP / C-SEQ остаются OPEN; Researcher их не закрывает. L-RES CTX/LANG/TEXT OPEN. **Ownership → Research Project Lead:** отдельно ACCEPT / RETURN / STOP по 1TIM, 2TIM и TIT; при ACCEPT отдельно закрыть соответствующие conditions. Stage 0 не активирован.
+
+---
+
+## IP-001-D174 — Lead: три readiness ACCEPT 1TIM/2TIM/TIT; C-SRC/C-EXP/C-SEQ закрыты
+
+**04.12.2026 (Europe/Tallinn). Research Project Lead v0.1 / Package C / readiness review only.** После полной сдачи Researcher [D173](#ip-001-d173--researcher-readiness-wave-1tim2timtit-submitted-selection-not-authorized--lead) Lead получил обратно и проверил шесть закреплённых файлов, их blob, заявленную полноту, последовательность стихов, readback и disclosure. Stage 0 и предметный отбор в этой проверке не выполнялись.
+
+### Три самостоятельных решения
+
+| Книга | Corpus evidence | Местное решение | Verdict | Conditions |
+|---|---|---|---|---|
+| 1TIM | 6/6 глав; 113/113 стихов (20/15/16/16/25/21) | [1TIM-D001](./Research/1TIM/DECISIONS.md#1tim-d001--lead-readiness-1-тимофею-принята-до-отбора), commit `0f2417911083ecfe37e22d9f1ac9728ae6cdfd81`, blob `00a993d8c871aa52c83b1834687c680dab8b4743` | **ACCEPT** | C-SRC / C-EXP / C-SEQ **CLOSED** |
+| 2TIM | 4/4 главы; 83/83 стиха (18/26/17/22) | [2TIM-D001](./Research/2TIM/DECISIONS.md#2tim-d001--lead-readiness-2-тимофею-принята-до-отбора), commit `bd9a660d69f11261dbbf04cfc46c388db1b242a9`, blob `5cdc49c44aa384b13c841a4f70e3d9e9375b3fb5` | **ACCEPT** | C-SRC / C-EXP / C-SEQ **CLOSED** |
+| TIT | 3/3 главы; 46/46 стихов (16/15/15) | [TIT-D001](./Research/TIT/DECISIONS.md#tit-d001--lead-readiness-титу-принята-до-отбора), commit `4d2ac36817f5d7994b340d9d398424ac2db64db7`, blob `81a7603efdca93128eff5b2293b50ac806e2116b` | **ACCEPT** | C-SRC / C-EXP / C-SEQ **CLOSED** |
+
+**RETURN: ни по одной книге не применяется. STOP: ни по одной книге не применяется.** Общего дефекта wave, который требовал бы PARTIAL STOP, не выявлено.
+
+### Диспозиция C-SRC
+
+Для каждой книги source идентифицирован как отдельный полный SYN/RST-корпус bible.by, имеет собственный immutable pin и полный readback:
+
+- 1TIM: source commit `eb89d038e2b4d94fe0b961706e97f4c7681f4c9c`, blob `501836494a13725c2e17983fe145c453a57b2147`;
+- 2TIM: source commit `6c3e02fa234e515c02711050a19ba5f1b09acab1`, blob `6e4e4da7a9dbb7fc3887b5cd514878d424c072d5`;
+- TIT: source commit `5c37f1640b6887868722dcdac90f4f2f51dd0bb2`, blob `32c1c5ea23703e20d7ce411710c0eb88ca9328a2`.
+
+Нумерация всех глав непрерывна; пропусков, дублей, перестановок, смешения корпусов и Stage 0-разметки не обнаружено. **C-SRC закрыт отдельно по каждой книге только для будущего отбора по этому pinned source.** Точная редакция цифрового текста неизвестна и не считается доказанной; L-RES CTX/LANG/TEXT остаётся OPEN.
+
+### Диспозиция C-EXP
+
+Readiness/disclosure каждой книги закреплён отдельно:
+
+- 1TIM commit `29cbdb21b4ed71d6ef7bbcf173e5bdca0a905bfb`, blob `55d6084ad702a51aab4a62ae5935d769b495063a`;
+- 2TIM commit `ba3dd5672c8bc0777d5cbabd2bc0f180b7e15650`, blob `e7cc5ac915cd0102b469bfebc2da9f2253ce8939`;
+- TIT commit `61345012505dea0a66d7095db9776861babc3b7e`, blob `421d782f6dd5fc1bea572969f96d849ea3be5b82`.
+
+Раскрыты общая память IP-001, прежняя библейская знакомость, установочные предохранители, новые полные чтения, видимые редакционные элементы и накопленная экспозиция внутри wave. Абсолютная слепота не заявлена; конкретных старых corpus maps, списков C/Q/U или готовых ключей этих книг не выявлено. **C-EXP закрыт** как достаточное честное disclosure, а не как доказательство отсутствия всякой исторической экспозиции. Позднее обнаруженный существенный ключ требует STOP и новой диспозиции Lead.
+
+### Диспозиция C-SEQ
+
+Фактический содержательный порядок установлен как **1TIM → 2TIM → TIT**. Технический порядок source-коммитов **2TIM → TIT → 1TIM** возник после получения/чтения корпусов и был прямо раскрыт; readiness-коммиты следуют **1TIM → 2TIM → TIT**. WAVE-OC защищает эпистемический порядок чтения, раздельность evidence и отсутствие переноса, а не требует, чтобы Git-коммиты повторяли хронологию чтения. Source не менялись на основании соседних книг, а отбора не было.
+
+Поэтому техническая вариация не является дефектом source или неконтролируемой экспозицией. **C-SEQ закрыт отдельно для 1TIM, 2TIM и TIT.** Перед Stage 0 каждой книги disclosure должно быть обновлено с полной экспозицией всей завершённой readiness-wave.
+
+### Gate
+
+Три книги имеют **READINESS ACCEPT** и допускают публикацию одного полного Stage 0-wave assignment в пределах перспективного полномочия Owner D171, с тремя самостоятельными targets, handoff и последующими ACCEPT/RETURN. Настоящее решение **не является таким назначением**: Researcher не может начинать Corpus Mapping только по D174.
+
+Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не разрешены. D127 остаётся PROPOSED / NOT IN FORCE.
+
+**Статус: READINESS 1TIM ACCEPT / READINESS 2TIM ACCEPT / READINESS TIT ACCEPT / STAGE 0 READY FOR ASSIGNMENT BUT NOT ASSIGNED. Ownership → Research Project Lead.**
 
