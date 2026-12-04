@@ -23,3 +23,22 @@
 ### Verdict и следующий gate
 
 **ACCEPT READINESS 2TIM.** Книга готова только к отдельному полному назначению Stage 0 Lead в пределах D171. До такого назначения отбор запрещён. Stage 1–4, Verification/MV, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+---
+
+## 2TIM-D002 — Lead: полное назначение Researcher на Stage 0
+
+**04.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171, readiness ACCEPT [2TIM-D001](#2tim-d001--lead-readiness-2-тимофею-принята-до-отбора), общий WAVE-OC-v0.1 и BATCH-WAVE-S0-OC-v0.1. Адресат: Researcher v0.1 / Package C; режим — полный Corpus Mapping только 2 Тимофею 1–4.
+
+**Immutable inputs:** [source](./source_2TIM_RST_2026-12-04.md) commit `6c3e02fa234e515c02711050a19ba5f1b09acab1` / blob `6e4e4da7a9dbb7fc3887b5cd514878d424c072d5`, **4 главы, 83 стиха (18/26/17/22)**; [readiness](../../Planning/2TIM-Readiness-2026-12-04.md) commit `ba3dd5672c8bc0777d5cbabd2bc0f180b7e15650` / blob `e7cc5ac915cd0102b469bfebc2da9f2253ce8939`; местная [card](../../Planning/2TIM-Local-Installation-Card-v0.1.md) commit `21b0725cc10dbc41e5bb8e850db1a943d63b1439` / blob `811bef95c3ecaed27102090dcb0d72c82df7e2c5`. C-SRC/C-EXP/C-SEQ закрыты 2TIM-D001; L-RES OPEN.
+
+**Target:** `Research/IP-001/Research/2TIM/rr-000_2TIM_Stage0_Corpus_Map.md`. До первого отбора датировать local Lock и обновить disclosure полной экспозиции после readiness всей волны 1TIM/2TIM/TIT; 1TIM/TIT не являются evidence или схемой.
+
+Составить ledger **83/83 стихов** с проверяемыми словесными границами и кандидатом либо мотивированным существенным неотбором. Для кандидатов использовать `2TIM-C001…`: locus/контекст/цитата по pinned RST, субъект, время, речевая/жанровая форма, action/role/relation/result, Criteria 1–5, основание и неопределённость. `2TIM-Q001…` — только материальная зависимость с альтернативами, влиянием, нужной проверкой и **OPEN / NOT VERIFIED**.
+
+Различать Бога, Христа, Духа, Павла, Тимофея, людей и противников; память служения/страдания, повеление, нынешнюю поддержку, прошлое спасительное событие, будущее явление/суд/награду. «Укрепляйся», «сохранит», «Господь предстал», «явление», «судья» — guardrails, не готовые loci. Не переносить субъектов или решения 1TIM/TIT. Не создавать U, Stage 1 judgments, R/S/NB/NM, groups или книжный вывод; не привлекать внешние ресурсы.
+
+Полностью прочитать обратно rr-000, проверить 4/4 и 83/83, ссылки/цитаты/anchors, сохранить immutable commit/blob. Handoff: **2TIM-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
+
+Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы, неполный ledger или конфликт нормы/authority → STOP 2TIM → Lead. Stage 1–4, Verification/MV, синтез, NT-T и книжное закрытие не разрешены.
+
