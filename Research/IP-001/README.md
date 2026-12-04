@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 04.12.2026 по [IP-001-D167](./DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 04.12.2026 по [IP-001-D168](./DECISIONS.md#ip-001-d168--lead-установка-1tim2timtit-подготовлена-handoff-director). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner как завершённый в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. Следующие 1TIM/2TIM/TIT выбраны для подготовки [единого установочного пакета и волнового маршрута](./Planning/IP-001-1TIM-2TIM-TIT-Stage-Wave-Director-Brief-v0.1.md): Lead → Director / Installation Auditor → Owner; Researcher ещё не запущен.
+**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner как завершённый в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. Для 1TIM/2TIM/TIT Lead подготовил [общий Stage-Wave Installation](./Planning/IP-001-1TIM-2TIM-TIT-Stage-Wave-Installation-v0.1.md) и три местные карточки; по D168 пакет передан Director на compatibility check, затем требуется независимый Installation Audit с тремя отдельными verdict и решение Owner. Researcher, readiness и Stage 0 не запущены.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
@@ -29,7 +29,7 @@
 | [1 Фессалоникийцам / 1TH](./Research/1TH/README.md) | Stage 0–3 приняты; самостоятельный snapshot закреплён; 12 OPEN Q; книга не закрыта | [1TH-D013](./Research/1TH/DECISIONS.md#1th-d013--lead-accept-полного-stage-3-1-фессалоникийцам), [snapshot](./Research/1TH/1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md) | рабочая пауза; Verification/Stage 4 только по отдельному gate |
 | [2 Фессалоникийцам / 2TH](./Research/2TH/README.md) | Stage 0–3 приняты; snapshot закреплён; 13 OPEN Q; рабочая пауза | [2TH-D013](./Research/2TH/DECISIONS.md#2th-d013--lead-accept-полного-stage-3-2-фессалоникийцам), [snapshot](./Research/2TH/2TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-04.md) | Verification и Stage 4 только по отдельному gate; книга не закрыта |
 
-Полный перечень 27 книг и предложенные коды — [§12 общей установки R1](./Planning/IP-001-NT-Book-Cycle-Installation-Package-v0.1-R1.md#12-компактная-карта-27-книг). Принятые COL/1TH/2TH завершили Stage 0–3 по [D166](./DECISIONS.md#ip-001-d166--lead-цельный-пакет-col1th2th-stage-03-передан-owner) и поставлены на рабочую паузу [D167](./DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). Для 1TIM/2TIM/TIT начата только подготовка установки. Предлагаемое исключение пяти книг D127 пока не вступило в силу.
+Полный перечень 27 книг и предложенные коды — [§12 общей установки R1](./Planning/IP-001-NT-Book-Cycle-Installation-Package-v0.1-R1.md#12-компактная-карта-27-книг). Принятые COL/1TH/2TH завершили Stage 0–3 по [D166](./DECISIONS.md#ip-001-d166--lead-цельный-пакет-col1th2th-stage-03-передан-owner) и поставлены на рабочую паузу [D167](./DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). Для 1TIM/2TIM/TIT установка подготовлена и находится на gate Director → независимый Installation Auditor → Owner; исследование не активировано. Предлагаемое исключение пяти книг D127 пока не вступило в силу.
 
 Для понимания содержания перед следующей книгой начните с [смысловой карты Деяний Stage 0–3](./Research/ACTS/ACTS-Смысловая-карта-результата-Stage-0-3.md): человеческий смысл результата, 11 вопросов и нужные компетенции.
 
