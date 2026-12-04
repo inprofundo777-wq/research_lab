@@ -1,6 +1,6 @@
 # 2TH — журнал книжного цикла IP-001
 
-**Текущий gate:** readiness и Stage 0–1 2TH приняты по 2TH-D001/D004/D007; полный Stage 2 назначен Researcher в 2TH-D008, сдача 2TH-D009 ожидается. Записи append-only.
+**Текущий gate:** readiness и Stage 0–1 приняты; полный Stage 2 сдан Researcher в 2TH-D009 (`SUBMITTED / NOT ACCEPTED`); ожидается цельный `ACCEPT / RETURN` Research Project Lead. Stage 3 не разрешён. Записи append-only.
 
 ## 2TH-D001 — Lead: readiness 2 Фессалоникийцам принята до отбора
 
@@ -273,4 +273,43 @@ Self-check: действительная связь R, отдельность S,
 Конфликт полномочия/нормы, существенный source/exposure defect, материальный старый ключ или невозможность договора → STOP → Lead; новый scope/ресурс за мандатом → Director/Owner. COL/1TH snapshots сохраняются; блок 2TH их не отменяет.
 
 Stage 3–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены. **Одна ссылка исполнителю — 2TH-D008.**
+
+---
+
+## 2TH-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**04.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C; второстепенная роль не активирована; внутрикнижная Repetition and Boundary Mapping только 2 Фессалоникийцам. Исполнено полное назначение [2TH-D008](#2th-d008--lead-полный-stage-2-назначен-researcher) по 2TH-S2-OC-v0.1. **STAGE 2 SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT или независимой Verification; ownership возвращён Research Project Lead.
+
+### Цельный immutable результат
+
+[rr-002_2TH_Repetition_Stable_Evidence_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/1959af9edd8cd66f80528206a5d391fa023f1aa1/Research/IP-001/Research/2TH/rr-002_2TH_Repetition_Stable_Evidence_Map.md), commit `1959af9edd8cd66f80528206a5d391fa023f1aa1`, blob `2c766e6d5948efbce7b51158947da9f60cd3513a`.
+
+Полный обратный readback подтвердил строковое равенство с цельным локальным submission: **17 578 Unicode-символов / 26 774 UTF-8 bytes / 210 строк**; вычисленный и возвращённый Git blob совпали.
+
+### Состав и охват
+
+Сформированы **14 записей**:
+
+- **4 R:** повтор будущего пришествия/явления Господа; source/relation-formula благодати; человеческие действия в/именем/Господом; молитвенно-благословительные обращения к действию Господа;
+- **2 S:** единая сильная сцена 2:8 «убьёт / истребит»; активное «Он придёт» 1:10 внутри повторяющейся темы;
+- **4 NB:** явные действия Бога; действия сатаны и слова; пассивы/невыраженные агенты; различение relation/source/result/authority/presence и действия;
+- **4 NM:** судебное сходство 1:8–9 и 2:8; пришествие/собрание/день; открытые референты титула Господь; compound-именование Христа и Отца.
+
+Полнота: **32/32 U, 27/27 C, 13/13 Q**. Все U имеют явную диспозицию в R/S/NB/NM; все C восстановимы через U; дана полная Q→records matrix. Исходные judgments сохранены без изменения: **3 INCLUDE / 12 BORDERLINE / 10 CONTEXTUAL / 7 EXCLUDE**.
+
+Перекрытия обозначены как разные функции evidence, а не новые occurrences. U012/U013 остаются двумя observations одной сильной сцены 2:8 и не считаются автоматически двумя независимыми подтверждениями. Номинальные явление/пришествие и temporal day не повышены до того же occurrence по одной лексике.
+
+### Q, disclosure и неизвестное
+
+Все Q001–Q013 остаются **OPEN / NOT VERIFIED**; повторение не использовано для их закрытия. Новых Q014+, loci или причин корректировать принятые rr-000/rr-001/source не возникло. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+Disclosure обновлено после 2TH-D006/D007/D008. Собственные 2TH Stage 0–1 использованы как разрешённые inputs. Память GAL/EPH/PHP/COL/1TH раскрыта, но их R/S/NB/NM/G и межкнижные схемы не открывались и не использовались как template/evidence. Конкретный прежний 2TH-key, новый source/exposure defect, перенос соседней схемы или authority-конфликт в доступном контексте не выявлены; абсолютная слепота не заявляется. Внешние источники, иные переводы, греческий, комментарии и Verification не привлекались. **STOP/PARTIAL STOP не применялись.**
+
+### Границы и следующее решение
+
+Stage 3 groups, книжный вывод, межкнижный синтез, Stage 4, Verification/MV/capability/P0, назначение оценщиков, NT-T и книжное закрытие не выполнялись.
+
+Research Project Lead должен проверить весь 2TH-S2-OC-v0.1: 4 R / 2 S / 4 NB / 4 NM, матрицы 32 U / 27 C / 13 Q, неизменность judgments, disclosure, ограничения и immutable pin, затем записать один цельный **ACCEPT / RETURN**. При `RETURN` требуются точные records/U/C/Q/loci и цельная R1 с сохранением первого pin. Stage 3 возможен только после отдельного ACCEPT и нового адресного назначения Lead.
+
+**Статус:** `STAGE 2 SUBMITTED / NOT ACCEPTED` → Research Project Lead.
 
