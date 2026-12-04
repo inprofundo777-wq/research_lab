@@ -2935,3 +2935,45 @@ L-RES CTX/LANG/TEXT остаётся OPEN. Stage 0–4, Verification/MV/capabili
 
 **Ownership → Researcher evidence-only readiness-wave 1TIM → 2TIM → TIT → Lead: три отдельные readiness decisions. Одна ссылка Researcher — настоящее D172.**
 
+---
+
+## IP-001-D173 — Researcher: readiness-wave 1TIM/2TIM/TIT SUBMITTED / SELECTION NOT AUTHORIZED → Lead
+
+**04.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / evidence-only readiness.** Основание: полное назначение Lead [D172](#ip-001-d172--lead-полное-назначение-researcher-на-evidence-only-readiness-wave-1tim2timtit). Выполнена одна readiness-wave с тремя раздельными корпусами, источниками и disclosure. Corpus Mapping, Stage 0, C/Q/U, judgments, группы, синтез и `rr-000` не выполнялись.
+
+### 1TIM
+
+- **Source:** [`source_1TIM_RST_2026-12-04.md`](./Research/1TIM/source_1TIM_RST_2026-12-04.md), commit `eb89d038e2b4d94fe0b961706e97f4c7681f4c9c`, blob `501836494a13725c2e17983fe145c453a57b2147`.
+- **Readiness/disclosure:** [`1TIM-Readiness-2026-12-04.md`](./Planning/1TIM-Readiness-2026-12-04.md), commit `29cbdb21b4ed71d6ef7bbcf173e5bdca0a905bfb`, blob `55d6084ad702a51aab4a62ae5935d769b495063a`.
+- **Носитель и получение:** bible.by, SYN/RST, 1 Тим 1–6, последовательное чтение HTML; доступ 04.12.2026, 14:14 EET. Точная редакция цифрового текста UNKNOWN.
+- **Полнота:** 20 / 15 / 16 / 16 / 25 / 21 = **113 стихов**; границы 1:1–6:21; пропусков, дублей, перестановок и усечения не обнаружено.
+- **Immutable readback source:** 12 690 Unicode-символов; 22 424 UTF-8 bytes; 159 строк; 113 стиховых строк.
+- **Exposure:** раскрыты установочные материалы, общая память IP-001, знакомство с отдельными общеизвестными местами и невозможность доказать абсолютную слепоту. Полное чтение 1TIM предшествовало полному чтению новых 2TIM/TIT sources. К моменту записи disclosure экспозиция 2TIM/TIT уже возникла, но не использовалась для изменения source или отбора.
+- **Unknown / STOP:** неизвестны точная цифровая редакция и полный остаток прежней экспозиции. Source defect и перенос evidence не выявлены. Технический порядок source-коммитов не совпал с порядком чтения и передан Lead как C-SEQ issue; дальнейший research остановлен на readiness gate.
+
+### 2TIM
+
+- **Source:** [`source_2TIM_RST_2026-12-04.md`](./Research/2TIM/source_2TIM_RST_2026-12-04.md), commit `6c3e02fa234e515c02711050a19ba5f1b09acab1`, blob `6e4e4da7a9dbb7fc3887b5cd514878d424c072d5`.
+- **Readiness/disclosure:** [`2TIM-Readiness-2026-12-04.md`](./Planning/2TIM-Readiness-2026-12-04.md), commit `ba3dd5672c8bc0777d5cbabd2bc0f180b7e15650`, blob `e7cc5ac915cd0102b469bfebc2da9f2253ce8939`.
+- **Носитель и получение:** bible.by, SYN/RST, 2 Тим 1–4, последовательное чтение HTML; доступ 04.12.2026, 14:14 EET. Точная редакция цифрового текста UNKNOWN.
+- **Полнота:** 18 / 26 / 17 / 22 = **83 стиха**; границы 1:1–4:22; пропусков, дублей, перестановок и усечения не обнаружено.
+- **Immutable readback source:** 9 041 Unicode-символ; 15 847 UTF-8 bytes; 121 строка; 83 стиховые строки.
+- **Exposure:** раскрыты прежняя общая и библейская память, полное предшествующее чтение 1TIM и пакетное получение 2TIM/TIT с порядком вывода 2TIM → TIT. Повторы и формулы 1TIM не переносились как evidence или схема отбора; сравнение не выполнялось.
+- **Unknown / STOP:** неизвестны точная цифровая редакция и полный остаток прежней экспозиции. Source defect и перенос evidence не выявлены. Source-коммит 2TIM технически предшествовал source-коммиту 1TIM; C-SEQ оставлен Lead, research остановлен на readiness gate.
+
+### TIT
+
+- **Source:** [`source_TIT_RST_2026-12-04.md`](./Research/TIT/source_TIT_RST_2026-12-04.md), commit `5c37f1640b6887868722dcdac90f4f2f51dd0bb2`, blob `32c1c5ea23703e20d7ce411710c0eb88ca9328a2`.
+- **Readiness/disclosure:** [`TIT-Readiness-2026-12-04.md`](./Planning/TIT-Readiness-2026-12-04.md), commit `61345012505dea0a66d7095db9776861babc3b7e`, blob `421d782f6dd5fc1bea572969f96d849ea3be5b82`.
+- **Носитель и получение:** bible.by, SYN/RST, Тит 1–3, последовательное чтение HTML; доступ 04.12.2026, 14:14 EET. Точная редакция цифрового текста UNKNOWN.
+- **Полнота:** 16 / 15 / 15 = **46 стихов**; границы 1:1–3:15; пропусков, дублей, перестановок и усечения не обнаружено.
+- **Immutable readback source:** 5 834 Unicode-символа; 10 204 UTF-8 bytes; 80 строк; 46 стиховых строк.
+- **Exposure:** раскрыты прежняя общая и библейская память, полные предшествующие чтения 1TIM и 2TIM и порядок вывода пакетного получения 2TIM → TIT. Никакие loci, evidence или схема отбора соседних книг не переносились; межкнижный синтез не выполнялся.
+- **Unknown / STOP:** неизвестны точная цифровая редакция и полный остаток прежней экспозиции. Source defect и перенос evidence не выявлены. Source-коммит TIT технически предшествовал source-коммиту 1TIM; C-SEQ оставлен Lead, research остановлен на readiness gate.
+
+### Exact chronology and handoff
+
+Содержательное получение/чтение: **1TIM → 2TIM → TIT**; 2TIM и TIT были получены одним пакетным обращением, прочитаны в порядке вывода. Технический порядок source-коммитов: **2TIM → TIT → 1TIM**. Порядок readiness-коммитов: **1TIM → 2TIM → TIT**. Эта вариация раскрыта, а не нормализована задним числом; она требует отдельного решения Lead по C-SEQ каждой книги.
+
+**Статус всех трёх книг:** SUBMITTED / SELECTION NOT AUTHORIZED. C-SRC / C-EXP / C-SEQ остаются OPEN; Researcher их не закрывает. L-RES CTX/LANG/TEXT OPEN. **Ownership → Research Project Lead:** отдельно ACCEPT / RETURN / STOP по 1TIM, 2TIM и TIT; при ACCEPT отдельно закрыть соответствующие conditions. Stage 0 не активирован.
+
