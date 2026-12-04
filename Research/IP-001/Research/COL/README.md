@@ -2,7 +2,7 @@
 
 **Сверено 28.11.2026:** [COL-D001](./DECISIONS.md#col-d001--lead-readiness-принята-допуск-к-stage-0-до-отбора) / [IP-001-D129](../../DECISIONS.md#ip-001-d129--lead-readiness-col-принята-полный-stage-0-допущен). C-AUTH/C-SRC/C-EXP/C-SEQ COL закрыты до отбора. **Stage 0 ACCEPT по [COL-D003](./DECISIONS.md#col-d003--lead-accept-stage-0-колоссянам-следующий-gate-owner).**
 
-[Полная rr-000](https://github.com/inprofundo777-wq/research_lab/blob/5b60ce0f93f6c8d7e1c56701a1e9959049f4a4c2/Research/IP-001/Research/COL/rr-000_COL_Stage0_Corpus_Map.md): 4/4, 95 стихов, 20 C / 15 OPEN Q. Stage 0–3 приняты; [закреплённый snapshot и смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/b23a3ab690208ed19bb0dd645a65e945f26485de/Research/IP-001/Research/COL/COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md). Далее 1TH/2TH по собственным gates; пакетный handoff Owner D132 после них.
+[Полная rr-000](https://github.com/inprofundo777-wq/research_lab/blob/5b60ce0f93f6c8d7e1c56701a1e9959049f4a4c2/Research/IP-001/Research/COL/rr-000_COL_Stage0_Corpus_Map.md): 4/4, 95 стихов, 20 C / 15 OPEN Q. Stage 0–3 приняты; [закреплённый snapshot и смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/b23a3ab690208ed19bb0dd645a65e945f26485de/Research/IP-001/Research/COL/COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md). Пакетный [handoff трёх книг](../../Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner для рабочей паузы [D167](../../DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут); 15 Q OPEN / NOT VERIFIED, Verification и книжное закрытие впереди.
 
 | Объект | Закреплённое состояние |
 |---|---|
@@ -14,4 +14,4 @@
 | Stage 2 | [rr-002](https://github.com/inprofundo777-wq/research_lab/blob/244aa22febdcaf247b178b78170e0fe63cf734f7/Research/IP-001/Research/COL/rr-002_COL_Repetition_Stable_Evidence_Map.md); 16 записей — 1 R / 5 S / 3 NB / 7 NM, все 38 U / 20 C / 15 OPEN Q; ACCEPT по [COL-D009](./DECISIONS.md#col-d009--lead-accept-stage-2-колоссянам) |
 | Stage 3 | [rr-003](https://github.com/inprofundo777-wq/research_lab/blob/13ac53c986d68a57e00a95f7795471546820c62e/Research/IP-001/Research/COL/rr-003_COL_Preliminary_Research_Groups.md); 7 групп PRELIMINARY / NOT VERIFIED, все 15 Q OPEN; ACCEPT по [COL-D012](./DECISIONS.md#col-d012--lead-accept-полного-stage-3-колоссянам); Stage 4/Verification не разрешены |
 
-Экспозиция прежних GAL/EPH/PHP и видимых примечаний источника раскрыта; конкретный старый COL ключ не выявлен. 1TH/2TH требуют собственных readiness и допуска. Проект границы 22 книг ещё не действует. Другие семь книг на рабочих паузах.
+Экспозиция прежних GAL/EPH/PHP и видимых примечаний источника раскрыта; конкретный старый COL ключ не выявлен. 1TH/2TH прошли собственные readiness и Stage 0–3. Проект границы 22 книг ещё не действует. Другие семь книг на рабочих паузах.
