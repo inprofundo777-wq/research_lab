@@ -4,7 +4,7 @@
 
 ## Текущий статус
 
-**Stage 0–2 ACCEPT; Stage 3 SUBMITTED / NOT ACCEPTED.** Полные предварительные внутрикнижные группы сданы Researcher в [1TH-D012](./DECISIONS.md#1th-d012--researcher-полный-stage-3-submitted--not-accepted--lead); ожидается цельный `ACCEPT / RETURN` Research Project Lead. Snapshot Stage 0–3 и смысловой паспорт ещё не закреплены.
+**Stage 0–3 ACCEPT; SNAPSHOT PINNED; WORKING PAUSE** по [1TH-D013](./DECISIONS.md#1th-d013--lead-accept-полного-stage-3-1-фессалоникийцам) и [IP-001-D167](../../DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). [Закреплённый snapshot и смысловой паспорт](./1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md). 12 Q OPEN / NOT VERIFIED; Verification и формальное книжное закрытие впереди.
 
 ## Действующие файлы
 
