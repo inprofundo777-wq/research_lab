@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 04.12.2026 по D174: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; readiness 1TIM/2TIM/TIT принята тремя самостоятельными решениями Lead, C-SRC/C-EXP/C-SEQ каждой книги закрыты в ограниченном объёме закреплённых evidence. Все три книги готовы к полному назначению Stage 0-wave, но Stage 0 ещё не назначен. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
+**Состояние:** Сверено 04.12.2026 по D175: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; readiness 1TIM/2TIM/TIT принята, C-SRC/C-EXP/C-SEQ закрыты, и Researcher назначена единая Stage 0-wave с тремя самостоятельными rr-000. Stage 0 AUTHORIZED / NOT SUBMITTED; Stage 1 не активирован. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -3026,4 +3026,64 @@ Readiness/disclosure каждой книги закреплён отдельно
 Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не разрешены. D127 остаётся PROPOSED / NOT IN FORCE.
 
 **Статус: READINESS 1TIM ACCEPT / READINESS 2TIM ACCEPT / READINESS TIT ACCEPT / STAGE 0 READY FOR ASSIGNMENT BUT NOT ASSIGNED. Ownership → Research Project Lead.**
+
+---
+
+## IP-001-D175 — Lead: полное единое назначение Researcher на Stage 0-wave 1TIM/2TIM/TIT
+
+**04.12.2026 (Europe/Tallinn). STAGE 0 ×3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — перспективное полномочие Owner [D171](#ip-001-d171--owner-принять-установки-1tim2timtit-открыть-evidence-only-readiness-wave), полная readiness-сдача D173 и три ACCEPT Lead [D174](#ip-001-d174--lead-три-readiness-accept-1tim2timtit-c-srcc-expc-seq-закрыты). Research Project Lead v0.1 / Package C; режим — единая волна **BATCH-WAVE-S0-OC-v0.1**, три самостоятельных Corpus Mapping output. Второстепенная роль не активирована.
+
+**Адресат:** Researcher v0.1 / Package C, одна действующая либо адресно восстановленная ветка. Выполнить один Stage 0-заход в порядке **1TIM → 2TIM → TIT**, сохраняя отдельные корпуса, IDs, evidence, disclosures, files и handoff. Никакая книга не служит содержательным ключом другой.
+
+### 1. Три полных местных назначения и targets
+
+| Книга | Полное местное назначение | Target | Полный ledger |
+|---|---|---|---:|
+| 1TIM | [1TIM-D002](./Research/1TIM/DECISIONS.md#1tim-d002--lead-полное-назначение-researcher-на-stage-0), commit `011c4e29d1fe4358fa88099c575d3c57b7f05000`, blob `d0ce5fe6fbd506b16f3617de02fff4446010d656` | `Research/IP-001/Research/1TIM/rr-000_1TIM_Stage0_Corpus_Map.md` | 113/113 |
+| 2TIM | [2TIM-D002](./Research/2TIM/DECISIONS.md#2tim-d002--lead-полное-назначение-researcher-на-stage-0), commit `9990bd69e594a11b6157c9848a0c7b8078580e61`, blob `a0d33c7bd65701dd0229e7c1223954f84130c177` | `Research/IP-001/Research/2TIM/rr-000_2TIM_Stage0_Corpus_Map.md` | 83/83 |
+| TIT | [TIT-D002](./Research/TIT/DECISIONS.md#tit-d002--lead-полное-назначение-researcher-на-stage-0), commit `b95231b35d07098ec8ebcd8bf4a98d70fc39ddfc`, blob `a345d4242806987971cf501d2368c13a3608378d` | `Research/IP-001/Research/TIT/rr-000_TIT_Stage0_Corpus_Map.md` | 46/46 |
+
+Общий [Stage-Wave Installation / BATCH-WAVE-S0-OC-v0.1](./Planning/IP-001-1TIM-2TIM-TIT-Stage-Wave-Installation-v0.1.md) закреплён commit `4ad8126c7925b32c496f21ad0982915f0d58ea5d` / blob `38e6b5ca70bd483df14a153a78f45c71e17e006d`. Применяются действующие D078, R1/A, Methodology v0.4, Protocol v0.2 + addendum, Criteria v0.2, Registry/Researcher v0.1 и Installation Standard. D127 не действует.
+
+### 2. BATCH-WAVE-S0-OC-v0.1
+
+Для каждой книги отдельно:
+
+1. До первого отбора датировать local Lock и обновить exposure disclosure: что прочитано и запомнено после всей readiness-wave и предыдущих Stage 0 outputs текущего захода. Не заявлять абсолютной слепоты.
+2. Создать полный ledger каждого стиха с проверяемыми словесными границами и кандидатом либо мотивированным существенным неотбором.
+3. Использовать только собственные `1TIM-C/Q`, `2TIM-C/Q`, `TIT-C/Q`. Каждый C содержит locus, связный локальный контекст, цитату по соответствующему pinned RST, субъект, время, речевую/жанровую форму, action/role/relation/result, Criteria 1–5, основание и существенную неопределённость.
+4. Создавать Q только при материальной зависимости: locus/C, конкурирующие варианты, возможное влияние, требуемая проверка и **OPEN / NOT VERIFIED**.
+5. Сохранять сильные единичные и ограничивающие случаи. Не предрешать и не выравнивать число C/Q между книгами.
+6. Не создавать U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE, R/S/NB/NM, groups, межкнижный синтез или книжный вывод. Не привлекать другие переводы, греческий текст, комментарии, экспертов или внешнюю Verification; возникшую зависимость фиксировать Q.
+
+Жанровые guardrails и точные ограничения каждой книги находятся в её D002. Они предотвращают смешение субъектов, времени, речевых форм и соседних пастырских формул, но не задают готовые loci.
+
+### 3. Изоляция внутри волны
+
+Stage 0 выполняется в порядке **1TIM → 2TIM → TIT**. Перед началом 2TIM раскрыть возникшую экспозицию от rr-000 1TIM; перед TIT — экспозицию от rr-000 1TIM и 2TIM. Предыдущий output не открывать как шаблон для кандидатов следующей книги и не переносить IDs, loci, основания, Q или judgments.
+
+Если одна книга получает STOP, прекратить её работу и общий переход к следующей волне. Текущий Stage 0 остальных книг можно продолжить только при локализованном дефекте и письменном **PARTIAL STOP Lead**; Researcher сам его не объявляет. Общий дефект authority, нормы, ветки или раздельной трассы останавливает всю затронутую wave.
+
+### 4. Self-check и handoff
+
+Для каждого rr-000:
+
+- подтвердить полный ledger: 1TIM 6/6 и 113/113; 2TIM 4/4 и 83/83; TIT 3/3 и 46/46;
+- сверить непрерывность, anchors, цитаты с pinned source, локальные C/Q и взаимные ссылки;
+- полностью получить файл обратно по immutable commit, подтвердить строковое равенство и передать commit/blob;
+- записать местный **D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием.
+
+После трёх самостоятельных местных сдач записать в проектный журнал одну следующую свободную запись:
+
+**Researcher: Stage 0-wave 1TIM/2TIM/TIT SUBMITTED / NOT ACCEPTED → Lead**, с тремя отдельными разделами и ссылками на местные D003. Self-check не является ACCEPT.
+
+Lead затем принимает, возвращает или останавливает каждую карту отдельно. Stage 1-wave может быть назначена только после трёх ACCEPT либо письменного PARTIAL STOP с независимым основанием для продолжения допущенных книг.
+
+### 5. STOP и границы
+
+Неполный ledger, дефект или смена source, конкретный существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, смешение IDs/files, внешний предметный ресурс или конфликт нормы/authority → сохранить evidence и **STOP затронутой книги → Lead**. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не разрешены.
+
+**Ownership → Researcher: единая Stage 0-wave 1TIM → 2TIM → TIT → три SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D175.**
 
