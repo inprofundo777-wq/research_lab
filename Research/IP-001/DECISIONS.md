@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 04.12.2026 по D161: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. 2TH readiness и Stage 0–1 ACCEPT; полный Stage 2 назначен Researcher, сдача 2TH-D009 ожидается. Прежние паузы и D127 сохранены. Решения ниже append-only.
+**Состояние:** Сверено 04.12.2026 по D163: COL и 1TH Stage 0–3 ACCEPT / SNAPSHOT PINNED, но NOT VERIFIED / BOOK NOT CLOSED. 2TH readiness и Stage 0–2 ACCEPT; полный Stage 3 назначен Researcher, сдача 2TH-D012 ожидается. Прежние паузы и D127 сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -2667,4 +2667,17 @@ Research Project Lead должен отдельно проверить оба im
 ## IP-001-D161 — Lead: полный Stage 2 2TH назначен Researcher
 
 **04.12.2026 (Europe/Tallinn).** Owner D132 и ACCEPT 2TH-D007; выдано [полное 2TH-D008](./Research/2TH/DECISIONS.md#2th-d008--lead-полный-stage-2-назначен-researcher), 2TH-S2-OC-v0.1. **STAGE 2 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Только внутрикнижные R/S/NB/NM с полной диспозицией 32 U / 27 C / 13 OPEN Q и сохранением judgments; target `rr-002_2TH_Repetition_Stable_Evidence_Map.md`, затем 2TH-D009 **SUBMITTED / NOT ACCEPTED → Lead ACCEPT/RETURN**. Не Stage 3/Verification/межкнижный синтез. COL/1TH snapshots сохраняются. **Одна ссылка Researcher — 2TH-D008.**
+
+
+---
+
+## IP-001-D162 — Lead: ACCEPT полного Stage 2 2TH
+
+**04.12.2026 (Europe/Tallinn).** После Researcher 2TH-D009 принято [2TH-D010](./Research/2TH/DECISIONS.md#2th-d010--lead-accept-полного-stage-2-2-фессалоникийцам): [rr-002](https://github.com/inprofundo777-wq/research_lab/blob/1959af9edd8cd66f80528206a5d391fa023f1aa1/Research/IP-001/Research/2TH/rr-002_2TH_Repetition_Stable_Evidence_Map.md), commit `1959af9edd8cd66f80528206a5d391fa023f1aa1`, blob `2c766e6d5948efbce7b51158947da9f60cd3513a`. **STAGE 2 ACCEPT:** 4 R / 2 S / 4 NB / 4 NM; полная диспозиция 32 U / 27 C / 13 Q с сохранением **3 INCLUDE / 12 BORDERLINE / 10 CONTEXTUAL / 7 EXCLUDE**. Перекрытия и два глагола 2:8 не выданы за независимые occurrences. Все Q OPEN / NOT VERIFIED; L-RES OPEN. Это не Verification или книжный вывод.
+
+---
+
+## IP-001-D163 — Lead: полный Stage 3 2TH назначен Researcher
+
+**04.12.2026 (Europe/Tallinn).** Owner D132 и ACCEPT 2TH-D010; опубликовано [полное адресное 2TH-D011](./Research/2TH/DECISIONS.md#2th-d011--lead-полный-stage-3-назначен-researcher), Output Contract **2TH-S3-OC-v0.1**. **STAGE 3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Researcher v0.1 / Package C → `rr-003_2TH_Preliminary_Research_Groups.md`: предварительные внутрикнижные группы без заранее заданного состава, диспозиция 14 records и матрица 32 U / 27 C / 13 OPEN Q, сохранение subjects/time/speech/judgments/R-S-NB-NM и обязательная очередь будущей проверки. Затем 2TH-D012 **SUBMITTED / NOT ACCEPTED → Lead ACCEPT/RETURN**. Не Stage 4/Verification/MV/межкнижный синтез/NT-T/книжное закрытие. **Одна ссылка Researcher — 2TH-D011.**
 
