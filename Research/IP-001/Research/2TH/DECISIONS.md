@@ -1,6 +1,6 @@
 # 2TH — журнал книжного цикла IP-001
 
-**Текущий gate:** readiness и Stage 0–2 приняты; полный Stage 3 сдан Researcher в 2TH-D012 (`SUBMITTED / NOT ACCEPTED`); ожидается цельный `ACCEPT / RETURN` Research Project Lead. Snapshot/паспорт ещё не закреплены. Записи append-only.
+**Текущий gate:** readiness и Stage 0–3 2TH приняты по 2TH-D001/D004/D007/D010/D013; следующий отдельный gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 2TH. Записи append-only.
 
 ## 2TH-D001 — Lead: readiness 2 Фессалоникийцам принята до отбора
 
@@ -439,4 +439,25 @@ Research Project Lead должен проверить весь 2TH-S3-OC-v0.1: 6
 Только после отдельного `ACCEPT` Lead закрепляет immutable snapshot Stage 0–3 и смысловой паспорт 2TH, затем готовит цельный пакетный handoff Owner по D132. Researcher не выдаёт Stage 3, snapshot или паспорт за принятые до этих решений.
 
 **Статус:** `STAGE 3 SUBMITTED / NOT ACCEPTED` → Research Project Lead.
+
+
+---
+
+## 2TH-D013 — Lead: ACCEPT полного Stage 3 2 Фессалоникийцам
+
+**04.12.2026 (Europe/Tallinn).** Research Project Lead v0.1 / Package C; основание — Owner D132, назначение 2TH-D011 и сдача 2TH-D012. **STAGE 3 ACCEPT** цельного [rr-003_2TH_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/305105460492ea963b06f4f716d3b24b3d7400ac/Research/IP-001/Research/2TH/rr-003_2TH_Preliminary_Research_Groups.md), commit `305105460492ea963b06f4f716d3b24b3d7400ac`, blob `68a0df583a520b3875ddf8be32538c0551ec88dc`, по всему **2TH-S3-OC-v0.1**. Это приёмка предварительной внутрикнижной классификации и очереди будущей проверки, не независимая Verification, Stage 4 или книжный вывод.
+
+Lead проверил шесть групп `2TH-G001…G006`: future coming; future judicial action с direct core и unresolved parallel; referent-open Lord actions/relations; prayer/benediction attribution; Christ relation/source/result/authority; attribution boundaries иных и невыраженных субъектов. Для каждой даны определение, критерии включения/исключения, records/U/C/loci, evidence, существенные различия, конкурирующее объяснение, ближайшие исключения, субъект, время, речевая форма, сила и Q-влияние. Все группы явно **PRELIMINARY / NOT VERIFIED**; G005/G006 не выданы за действия Христа, а число групп не выдано за число действий.
+
+**Полнота принята:** все **14/14 records Stage 2** имеют disposition — **4 R / 2 S / 4 NB / 4 NM**; ни одна S/NB/NM не утрачена. Матрица покрывает **32/32 U**, восстанавливает все **27 C** и сохраняет judgments **3 INCLUDE / 12 BORDERLINE / 10 CONTEXTUAL / 7 EXCLUDE** без изменения. Перекрёстные функции не считаются дополнительными occurrences.
+
+Проверены ключевые границы: G001 удерживает U006 как active core будущего пришествия без превращения номинальных U004/U009 в отдельные действия; G002 сохраняет U012–U013 как две observations одной сильной сцены 2:8 и не повышает U005 до разрешения Q001–Q003; G003 не закрывает открытые Lord-referents общей титульной лексикой; G004 не превращает prayer/benediction и compound syntax Христа/Отца в отчёт об исполнении; G005 сохраняет relation/source/result/authority и human agency; G006 является attribution boundary, а не всеобщим отрицанием участия Христа.
+
+**Очередь будущей проверки принята:** все **Q001–Q013** остаются OPEN / NOT VERIFIED; **11 P1 / 2 P2**. Для каждого Q названы locus/U/record/group, спорное решение, влияние вариантов, требуемая CTX/LANG/TEXT компетенция/evidence и допустимое условие открытости. Это план потребностей; Verification и L-RES не активированы.
+
+Новых Q014+, loci, изменённых judgments или причины корректировать Stage 0–2/source не выявлено. Disclosure датировано до классификации; конкретный старый 2TH-key, новый source/exposure defect, перенос межкнижной схемы или authority-конфликт не выявлены; абсолютная слепота не заявлена. Researcher сообщил immutable readback **23 440 Unicode-символов / 33 132 UTF-8 bytes**; коннектором подтверждён blob `68a0df583a520b3875ddf8be32538c0551ec88dc`. STOP не потребовался.
+
+**Решение:** весь 2TH-S3-OC-v0.1 принят без R1. Stage 0–3 2TH теперь приняты, но ещё не образуют закреплённый книжный итог. Следующий отдельный gate Lead — immutable snapshot Stage 0–3 и смысловой паспорт 2TH; после него — цельный пакетный handoff COL/1TH/2TH Owner по D132.
+
+Stage 4, Verification/MV, назначение оценщиков, межкнижное сравнение/синтез, NT-T и книжное закрытие не разрешены. **Ownership остаётся Lead для snapshot/паспорта и пакетного handoff.**
 
