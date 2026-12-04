@@ -1,6 +1,6 @@
 # 2TH — журнал книжного цикла IP-001
 
-**Текущий gate:** readiness и Stage 0–3 2TH приняты; immutable snapshot/смысловой паспорт закреплены в 2TH-D014. Researcher 2TH остановлен. Пакет COL/1TH/2TH готов к цельному handoff Owner. Записи append-only.
+**Текущий gate:** readiness и Stage 0–3 2TH приняты; immutable snapshot/смысловой паспорт закреплены в 2TH-D014. Researcher 2TH остановлен. Цельный пакет COL/1TH/2TH передан Owner по IP-001-D166; следующая стадия не активирована. Записи append-only.
 
 ## 2TH-D001 — Lead: readiness 2 Фессалоникийцам принята до отбора
 
