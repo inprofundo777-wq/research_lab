@@ -3205,3 +3205,42 @@ Stage 2–4, Verification/MV/capability/P0, назначение оценщик�
 
 **Ownership → Researcher: единая Stage 1-wave 1TIM → 2TIM → TIT → три SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D178.**
 
+---
+
+## IP-001-D179 — Researcher: Stage 1-wave 1TIM/2TIM/TIT SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / BATCH-WAVE-S1-OC-v0.1.** По назначению [D178](#ip-001-d178--lead-полное-единое-назначение-researcher-на-stage-1-wave-1tim2timtit) выполнена Stage 1-wave в порядке **1TIM → 2TIM → TIT**, с раздельными Primary Observation outputs, namespace, disclosure и handoff. Это сдача Researcher, не ACCEPT.
+
+### 1TIM
+
+- **Местный handoff:** [1TIM-D006](./Research/1TIM/DECISIONS.md#1tim-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `bced13ac3ba2fd988a669b94d972ca43836683fe`, blob `65fa97d31864ea0cbbd3176640a50372ffd2bad0`.
+- **Output:** [`rr-001_1TIM_Primary_Observations.md`](./Research/1TIM/rr-001_1TIM_Primary_Observations.md), commit `1aae5456efc5fa8df4da16c0f36542b48844944e`, blob `503bb1c34ae8b15558ead514512b86e173339890`.
+- **Trace:** 4/4 C → **6 U**; INCLUDE 2 / BORDERLINE 2 / CONTEXTUAL 1 / EXCLUDE 1.
+- **Q:** 3/3 OPEN / NOT VERIFIED; новых Q и loci нет.
+- **Readback:** 8 925 Unicode-символов; 13 234 UTF-8 bytes; 151 строка.
+- **Disclosure / limits:** Stage 0 wave раскрыта; 2TIM/TIT не использованы как judgment-template. L-RES OPEN; STOP не сработал.
+
+### 2TIM
+
+- **Местный handoff:** [2TIM-D006](./Research/2TIM/DECISIONS.md#2tim-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `4821d187bfcda11863bcca426b0bbd7e9c826733`, blob `43d40bd0ff69a5ac59728e4403554c9f89bfc99e`.
+- **Output:** [`rr-001_2TIM_Primary_Observations.md`](./Research/2TIM/rr-001_2TIM_Primary_Observations.md), commit `c9f58add9165b13f2581aa1df702c2c32cc752de`, blob `ddf0dc334da01e19e22fb6f449f4030911ee55fc`.
+- **Trace:** 12/12 C → **14 U**; INCLUDE 4 / BORDERLINE 7 / CONTEXTUAL 2 / EXCLUDE 1.
+- **Q:** 7/7 OPEN / NOT VERIFIED; новых Q и loci нет.
+- **Readback:** 15 604 Unicode-символа; 22 995 UTF-8 bytes; 313 строк.
+- **Disclosure / limits:** rr-001 1TIM раскрыт как накопленная экспозиция; его U/judgments не переносились. L-RES OPEN; STOP не сработал.
+
+### TIT
+
+- **Местный handoff:** [TIT-D006](./Research/TIT/DECISIONS.md#tit-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `9b5cd606d6e55d4c2d93786d1e1142f4680e71af`, blob `23113ef1921ef6c4b06c4901185f298db5bf800d`.
+- **Output:** [`rr-001_TIT_Primary_Observations.md`](./Research/TIT/rr-001_TIT_Primary_Observations.md), commit `902f5e56eb13b1d6a81181b5cc18e60539a4c2d0`, blob `bac09bb1317bbbb9011f5abc477a40458e7c58be`.
+- **Trace:** 3/3 C → **5 U**; INCLUDE 0 / BORDERLINE 2 / CONTEXTUAL 2 / EXCLUDE 1.
+- **Q:** 3/3 OPEN / NOT VERIFIED; новых Q и loci нет.
+- **Readback:** 7 571 Unicode-символ; 11 314 UTF-8 bytes; 132 строки.
+- **Disclosure / limits:** rr-001 1TIM/2TIM раскрыты как накопленная экспозиция; их U/judgments не переносились. God agency, Christ mediation и Spirit result разделены. L-RES OPEN; STOP не сработал.
+
+### Wave self-check и gate
+
+Совокупно все **19/19 C** получили явную диспозицию в **25 U**: **INCLUDE 6 / BORDERLINE 11 / CONTEXTUAL 5 / EXCLUDE 3**. Все **13/13 Q** сохранены **OPEN / NOT VERIFIED**. Новых loci, исправлений rr-000/source и новых Q нет. Каждая U имеет обратную трассу к C/Q, pinned RST evidence, attribution, время, речевую форму, тип, judgment, confidence, альтернативу и limitation.
+
+R/S/NB/NM, Repetition Mapping, groups, книжный/межкнижный вывод и внешняя Verification не выполнялись. **Статус:** три Stage 1 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждый output. Stage 2-wave не разрешена до трёх ACCEPT либо письменного PARTIAL STOP. **Ownership → Research Project Lead.**
+
