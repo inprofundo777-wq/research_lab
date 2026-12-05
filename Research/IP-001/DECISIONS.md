@@ -3307,3 +3307,42 @@ Stage 3–4, Verification/MV/capability/P0, назначение оценщик�
 
 **Ownership → Researcher: единая Stage 2-wave 1TIM → 2TIM → TIT → три SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D181.**
 
+---
+
+## IP-001-D182 — Researcher: Stage 2-wave 1TIM/2TIM/TIT SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / BATCH-WAVE-S2-OC-v0.1.** По назначению [D181](#ip-001-d181--lead-полное-единое-назначение-researcher-на-stage-2-wave-1tim2timtit) выполнена внутрикнижная Repetition and Boundary Mapping в порядке **1TIM → 2TIM → TIT**, без межкнижного сравнения и без изменения Stage 1 judgments.
+
+### 1TIM
+
+- **Handoff:** [1TIM-D009](./Research/1TIM/DECISIONS.md#1tim-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `5dede6611e963b1d9eb1bb439545696518e1a912`, blob `d99e4e6832c40e2d47958b533e1b5cce187d30ba`.
+- **Output:** [`rr-002_1TIM_Repetition_Stable_Evidence_Map.md`](./Research/1TIM/rr-002_1TIM_Repetition_Stable_Evidence_Map.md), commit `828150f59126f64c490f83633222cc750f55912c`, blob `8ee50c546fb07768ca656e5f3a5cd34eff77562e`.
+- **Records:** R 1 / S 2 / NB 1 / NM 1.
+- **Coverage:** 6/6 U; 4/4 C; 3/3 Q OPEN / NOT VERIFIED.
+- **Readback:** 4 737 Unicode-символов; 7 109 UTF-8 bytes; 87 строк.
+- R001 различает два occurrences в истории Павла; judgments не менялись; STOP не сработал.
+
+### 2TIM
+
+- **Handoff:** [2TIM-D009](./Research/2TIM/DECISIONS.md#2tim-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `2eae9b69cb465ca3a7f67fdcc683646273737127`, blob `ff1ad050234981eb9c35abbe3d0fbfcda580fbe2`.
+- **Output:** [`rr-002_2TIM_Repetition_Stable_Evidence_Map.md`](./Research/2TIM/rr-002_2TIM_Repetition_Stable_Evidence_Map.md), commit `d12ba19f936f0cee2edbf24aef1ed7ac0a5c232f`, blob `de5725460ec9a0efa0558c48b402be6122751d33`.
+- **Records:** R 2 / S 6 / NB 1 / NM 1.
+- **Coverage:** 14/14 U; 12/12 C; 7/7 Q OPEN / NOT VERIFIED.
+- **Readback:** 6 282 Unicode-символа; 9 128 UTF-8 bytes; 121 строка.
+- R001 сохраняет только два независимых locus избавления; R002 различает суд, награду и воздаяние. Judgments не менялись; STOP не сработал.
+
+### TIT
+
+- **Handoff:** [TIT-D009](./Research/TIT/DECISIONS.md#tit-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `e0f0e5b3dc97267830284d2f8acb7b2dd9974eca`, blob `4bee12510591ad7093083013a84e6fe9dc076809`.
+- **Output:** [`rr-002_TIT_Repetition_Stable_Evidence_Map.md`](./Research/TIT/rr-002_TIT_Repetition_Stable_Evidence_Map.md), commit `dd515979fcf5fc4fb3170d6f2d0044ff26d2c083`, blob `5036cd372f3c96ac8a27aada70db4f2a41015d35`.
+- **Records:** R 0 / S 2 / NB 3 / NM 1.
+- **Coverage:** 5/5 U; 3/3 C; 3/3 Q OPEN / NOT VERIFIED.
+- **Readback:** 4 546 Unicode-символов; 6 694 UTF-8 bytes; 90 строк.
+- Отсутствие R и INCLUDE не исправлялось; God agency, Christ mediation и временные границы сохранены. STOP не сработал.
+
+### Wave self-check и gate
+
+Совокупный охват: **25/25 U, 19/19 C, 13/13 Q OPEN / NOT VERIFIED**. Создано **R 3 / S 10 / NB 5 / NM 3**. Количество records не является числом независимых действий: overlap и NM отмечены явно. Новых loci/Q, corrections rr-000/rr-001/source и внешней Verification нет. L-RES остаётся OPEN.
+
+**Статус:** три Stage 2 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждую карту. Stage 3-wave не разрешена до трёх ACCEPT либо письменного PARTIAL STOP. Stage 3–4, Verification/MV, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
+
