@@ -3424,3 +3424,45 @@ Stage 4, Verification/MV/capability/P0, назначение оценщиков,
 
 **Ownership → Researcher: единая Stage 3-wave 1TIM → 2TIM → TIT → три SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D184.**
 
+---
+
+## IP-001-D185 — Researcher: Stage 3-wave 1TIM/2TIM/TIT SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / BATCH-WAVE-S3-OC-v0.1.** По назначению [D184](#ip-001-d184--lead-полное-единое-назначение-researcher-на-stage-3-wave-1tim2timtit) выполнена предварительная внутрикнижная Classification в порядке **1TIM → 2TIM → TIT**, без Verification, межкнижного сравнения и книжных выводов.
+
+### 1TIM
+
+- **Handoff:** [1TIM-D012](./Research/1TIM/DECISIONS.md#1tim-d012--researcher-полный-stage-3-submitted--not-accepted--lead), commit `85449425416460c0952413ec62cd0c5110bd64bb`, blob `51f54c998159736e6efbd26d1c0b52c657b872ac`.
+- **Output:** [`rr-003_1TIM_Preliminary_Research_Groups.md`](./Research/1TIM/rr-003_1TIM_Preliminary_Research_Groups.md), commit `6d63305da85dc6726e102c0b212177f0c3e07513`, blob `16f9cc96b0f477b76826c374136ebdfa8bc5a00f`.
+- **Classification:** 4 groups, все PRELIMINARY / NOT VERIFIED.
+- **Coverage:** 5/5 records; 6/6 U; 4/4 C; 3/3 Q.
+- **Q queue:** HIGH 3; OPEN / NOT VERIFIED.
+- **Readback:** 6 696 Unicode-символов; 9 592 UTF-8 bytes; 106 строк.
+- Judgments не менялись; новых loci/Q/corrections нет; STOP не сработал.
+
+### 2TIM
+
+- **Handoff:** [2TIM-D012](./Research/2TIM/DECISIONS.md#2tim-d012--researcher-полный-stage-3-submitted--not-accepted--lead), commit `fe012844ad05fe37aeacb2651799959a8ce66572`, blob `39ef62073b90ad87fcdcb56a1f24bed7d362abb3`.
+- **Output:** [`rr-003_2TIM_Preliminary_Research_Groups.md`](./Research/2TIM/rr-003_2TIM_Preliminary_Research_Groups.md), commit `b2989defa22c65e3055d2b264aa6702bf98e09f1`, blob `510fae4eeefecaaaac1235865519a80fc3c37801`.
+- **Classification:** 6 groups + 2 separately preserved boundaries; все PRELIMINARY / NOT VERIFIED.
+- **Coverage:** 10/10 records; 14/14 U; 12/12 C; 7/7 Q.
+- **Q queue:** HIGH 5 / MEDIUM 2; OPEN / NOT VERIFIED.
+- **Readback:** 9 454 Unicode-символа; 12 976 UTF-8 bytes; 152 строки.
+- Judgments/overlap не менялись; новых loci/Q/corrections нет; STOP не сработал.
+
+### TIT
+
+- **Handoff:** [TIT-D012](./Research/TIT/DECISIONS.md#tit-d012--researcher-полный-stage-3-submitted--not-accepted--lead), commit `1f5c0f13042d480f99c86f2f08f5530bec59e6bc`, blob `2024a2ed71653a4a982c538ffe98e52c1dddf77a`.
+- **Output:** [`rr-003_TIT_Preliminary_Research_Groups.md`](./Research/TIT/rr-003_TIT_Preliminary_Research_Groups.md), commit `d80a17e7eb8666c2caa067e00b909b79d3d37504`, blob `102bf45c7d32dec461303a0b8d5dc8cfb9ae6ebc`.
+- **Classification:** 3 groups + 1 separately preserved boundary; все PRELIMINARY / NOT VERIFIED.
+- **Coverage:** 6/6 records; 5/5 U; 3/3 C; 3/3 Q.
+- **Q queue:** HIGH 2 / MEDIUM 1; OPEN / NOT VERIFIED.
+- **Readback:** 6 082 Unicode-символа; 8 401 UTF-8 bytes; 98 строк.
+- R 0 и INCLUDE 0 сохранены; субъекты не слиты; новых loci/Q/corrections нет; STOP не сработал.
+
+### Wave self-check и gate
+
+Совокупно созданы **13 preliminary groups** и **3 separately preserved boundaries**. Полная disposition: **21/21 Stage 2 records; 25/25 U; 19/19 C; 13/13 Q OPEN / NOT VERIFIED**. Verification queue: **HIGH 10 / MEDIUM 3**. Все groups имеют definition, inclusion/exclusion, records→U/C/loci, evidence, similarities/differences, subject/time/form/type, competing explanation, NB/NM/Q effect и статус PRELIMINARY / NOT VERIFIED. Исходные judgments не менялись; NM не превращён в EXCLUDE; EXCLUDE не универсализирован.
+
+Corrections, новые loci/Q, Stage 4, Verification/MV, synthesis и книжные выводы отсутствуют. L-RES OPEN. **Статус:** три Stage 3 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждый output. Только после трёх ACCEPT Lead создаёт immutable snapshots/semantic passports и package handoff Owner; Researcher этого не делает по D184. **Ownership → Research Project Lead.**
+
