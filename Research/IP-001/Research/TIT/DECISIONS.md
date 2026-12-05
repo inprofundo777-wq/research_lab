@@ -160,3 +160,21 @@ Self-check/readback. Handoff: **TIT-D009 — Researcher: полный Stage 2 SU
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 3 только по отдельному назначению Lead.
 
+---
+
+## TIT-D011 — Lead: полное назначение Researcher на Stage 3
+
+**05.12.2026 (Europe/Tallinn). STAGE 3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171 и Stage 2 ACCEPT [TIT-D010](#tit-d010--lead-accept-полного-stage-2-титу). Адресат: Researcher v0.1 / Package C; preliminary внутрикнижная Classification TIT, не Verification.
+
+**Inputs:** [rr-002](./rr-002_TIT_Repetition_Stable_Evidence_Map.md) commit `dd515979fcf5fc4fb3170d6f2d0044ff26d2c083` / blob `5036cd372f3c96ac8a27aada70db4f2a41015d35`, **R0/S2/NB3/NM1**; rr-001 blob `bac09bb1317bbbb9011f5abc477a40458e7c58be` (**5 U / 3 C / 3 Q**); прежние inputs pinned.
+
+**Target:** `Research/IP-001/Research/TIT/rr-003_TIT_Preliminary_Research_Groups.md`. Сформировать `TIT-G001…` **PRELIMINARY / NOT VERIFIED** только при доказуемой связи. Нулевое R и нулевое INCLUDE не требуют искусственных положительных groups; число групп может быть малым.
+
+Для каждой группы: определение, inclusion/exclusion, records/U/C/loci/evidence, сходства/различия, ближайшие exclusions, subject/time/speech/type, alternative и Q-влияние. Все **6 records** получают группу либо отдельное основание/boundary; полная матрица **5 U → group/separate/C/Q**, 3 C recoverable, judgments сохранены.
+
+**Контроль:** S001 будущее явление и S002 цели избавления/очищения не сливать без довода; NB001 роль Спасителя без глагола, NB002 предвознесенское самопредание, NB003 God agency/Christ mediation; NM001 удерживает 2:13 и 2:14 раздельными. Повтор титула «Спаситель» не образует группу действия. Допустима classification, где часть evidence остаётся только ограничителями.
+
+Очередь Q001–Q003: priority, disputed decision, influence, CTX/LANG/TEXT evidence и condition of acceptable openness. Verification не выполнять; L-RES OPEN.
+
+Disclosure после D182/D183 и rr-003 1TIM/2TIM; groups не переносить. Readback. Handoff: **TIT-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с группами, полной трассой и Q queue. Snapshot/passport только после ACCEPT Lead. Stage 4/synthesis/закрытие запрещены; defect → STOP.
+
