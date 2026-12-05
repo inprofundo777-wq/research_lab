@@ -178,3 +178,20 @@ Self-check/readback. Handoff: **TIT-D009 — Researcher: полный Stage 2 SU
 
 Disclosure после D182/D183 и rr-003 1TIM/2TIM; groups не переносить. Readback. Handoff: **TIT-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с группами, полной трассой и Q queue. Snapshot/passport только после ACCEPT Lead. Stage 4/synthesis/закрытие запрещены; defect → STOP.
 
+---
+
+## TIT-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** Создан [`rr-003_TIT_Preliminary_Research_Groups.md`](./rr-003_TIT_Preliminary_Research_Groups.md), commit `d80a17e7eb8666c2caa067e00b909b79d3d37504`, blob `102bf45c7d32dec461303a0b8d5dc8cfb9ae6ebc`.
+
+- Группы: **3 PRELIMINARY / NOT VERIFIED**; отдельно сохранена 1 boundary.
+- Полная disposition: **6/6 records; 5/5 U; 3/3 C; 3/3 Q**.
+- Q priorities: HIGH 2 / MEDIUM 1; все OPEN / NOT VERIFIED.
+- Readback: 6 082 Unicode-символа; 8 401 UTF-8 bytes; 98 строк.
+- R 0 и INCLUDE 0 сохранены; Father/God, Christ и Spirit не слиты.
+- Новых loci/Q/corrections нет; Verification не проводилась.
+- rr-003 1TIM/2TIM раскрыты как экспозиция и не переносились.
+- STOP не сработал; L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 4 и книжное закрытие не разрешены. Ownership → Lead.
+
