@@ -117,3 +117,19 @@ Authority/source/exposure defect, старый key, перенос соседн�
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 2 только по отдельному назначению Lead.
 
+---
+
+## TIT-D008 — Lead: полное назначение Researcher на Stage 2
+
+**05.12.2026 (Europe/Tallinn). STAGE 2 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171 и Stage 1 ACCEPT [TIT-D007](#tit-d007--lead-accept-полного-stage-1-титу). Адресат: Researcher v0.1 / Package C; внутрикнижная Repetition and Boundary Mapping только TIT.
+
+**Inputs:** [rr-001](./rr-001_TIT_Primary_Observations.md) commit `902f5e56eb13b1d6a81181b5cc18e60539a4c2d0` / blob `bac09bb1317bbbb9011f5abc477a40458e7c58be`, **5 U; judgments 0/2/2/1; 3 C; 3 Q**; [rr-000](./rr-000_TIT_Stage0_Corpus_Map.md) commit `c74c0ec08ba36e6f6a8a318bf98fc8e6c6c2891e` / blob `0d107873ece6e416a675dc778dc17581bcf93010`; source blob `32c1c5ea23703e20d7ce411710c0eb88ca9328a2`.
+
+**Target:** `Research/IP-001/Research/TIT/rr-002_TIT_Repetition_Stable_Evidence_Map.md`. Сравнить U только внутри TIT. Все **5 U** диспонировать в R/S/NB/NM либо отдельное основание; восстановить 3 C, связать 3 Q и сохранить исходные judgments. Каждая запись содержит функцию, U/C/Q, loci/text, аргумент связи/несведения, альтернативу и точную границу; дать полную U001–U005 матрицу.
+
+**Контроль:** U001 role/source relation без глагола; U002 будущее явление; U003 предвознесенское самопредание EXCLUDE; U004 цели избавления/очищения без автоматической direct agency; U005 Бог спас/излил, Христос посредник, Дух result. Повтор титула «Спаситель» не сливает Отца и Христа и сам по себе не создаёт R. Нулевое число INCLUDE не исправлять ради баланса; сильные границы сохранять как NB/NM/S по функции.
+
+До работы disclosure после D179/D180 и rr-002 1TIM/2TIM; не переносить их записи. Не строить Stage 3 groups и не менять judgments. Новый locus/ошибка → Lead; L-RES OPEN.
+
+Self-check/readback. Handoff: **TIT-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM и охватом 5 U/3 C/3 Q. Stage 3 только после ACCEPT. STOP при authority/input/exposure defect. Stage 3–4, Verification/synthesis/закрытие не разрешены.
+
