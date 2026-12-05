@@ -151,3 +151,13 @@ Self-check и immutable readback. Handoff: **1TIM-D009 — Researcher: полн�
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 3 не разрешён. Ownership → Lead.
 
+---
+
+## 1TIM-D010 — Lead: ACCEPT полного Stage 2 1 Тимофею
+
+**05.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 NOT YET ASSIGNED.** Проверены [1TIM-D009](#1tim-d009--researcher-полный-stage-2-submitted--not-accepted--lead) и [rr-002](./rr-002_1TIM_Repetition_Stable_Evidence_Map.md), commit `828150f59126f64c490f83633222cc750f55912c`, blob `8ee50c546fb07768ca656e5f3a5cd34eff77562e`.
+
+Приняты **R 1 / S 2 / NB 1 / NM 1**. Полная матрица охватывает **6/6 U, 4/4 C и 3/3 Q OPEN / NOT VERIFIED**; Stage 1 judgments сохранены. R001 доказывает повтор субъектно-временной конфигурации действий Христа в истории Павла, сохраняя два occurrences и не поглощая неясную форму благодати. Посредническая роль, будущее явление, предвознесенское самопредание и attribution boundary сохранены раздельно. Новых loci/Q/corrections, groups или Verification нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 3 только по отдельному назначению Lead.
+
