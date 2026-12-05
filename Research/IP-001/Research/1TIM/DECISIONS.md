@@ -89,3 +89,19 @@ Self-check: диспозиция 4/4 C, все U и 3 исходных Q, пря
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы или невозможность Contract → STOP 1TIM → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
 
+---
+
+## 1TIM-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** По 1TIM-D005 создан [`rr-001_1TIM_Primary_Observations.md`](./rr-001_1TIM_Primary_Observations.md), commit `1aae5456efc5fa8df4da16c0f36542b48844944e`, blob `503bb1c34ae8b15558ead514512b86e173339890`.
+
+- C→U: **4/4 C**; **6 U**.
+- Judgments: **INCLUDE 2 / BORDERLINE 2 / CONTEXTUAL 1 / EXCLUDE 1**.
+- Q: исходные **3/3 OPEN / NOT VERIFIED**; новых Q и новых loci нет.
+- Readback: 8 925 Unicode-символов; 13 234 UTF-8 bytes; 151 строка.
+- Disclosure: известны все Stage 0 maps волны; 2TIM/TIT не использованы как evidence или judgment-template. Этот rr-001 становится накопленной экспозицией для следующей книги.
+- L-RES CTX/LANG/TEXT OPEN; Verification и исправление rr-000/source не активированы.
+- STOP не сработал.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 2 не разрешён. Ownership → Lead.
+
