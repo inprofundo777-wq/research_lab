@@ -149,3 +149,13 @@ Self-check, immutable readback. Handoff: **2TIM-D009 — Researcher: полны�
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 3 не разрешён. Ownership → Lead.
 
+---
+
+## 2TIM-D010 — Lead: ACCEPT полного Stage 2 2 Тимофею
+
+**05.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 NOT YET ASSIGNED.** Проверены [2TIM-D009](#2tim-d009--researcher-полный-stage-2-submitted--not-accepted--lead) и [rr-002](./rr-002_2TIM_Repetition_Stable_Evidence_Map.md), commit `d12ba19f936f0cee2edbf24aef1ed7ac0a5c232f`, blob `de5725460ec9a0efa0558c48b402be6122751d33`.
+
+Приняты **R 2 / S 6 / NB 1 / NM 1**. Матрица покрывает **14/14 U, 12/12 C, 7/7 Q OPEN / NOT VERIFIED** без изменения judgments. R001 различает два независимых locus избавления и считает 4:17–18 одним связным occurrence; R002 удерживает суд, награду и воздаяние как связанные, но различимые выражения. Действия Бога, неясные референты, молитвы, presence relation и лексическое сходство сохранены как S/NB/NM без повышения. Новых loci/Q/corrections, groups или Verification нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 3 только по отдельному назначению Lead.
+
