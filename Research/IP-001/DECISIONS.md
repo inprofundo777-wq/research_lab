@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 05.12.2026 по D181: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; Stage 1 1TIM/2TIM/TIT принят тремя самостоятельными решениями, и Researcher назначена единая Stage 2-wave с тремя самостоятельными rr-002. Stage 2 AUTHORIZED / NOT SUBMITTED; Stage 3 не активирован. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
+**Состояние:** Сверено 05.12.2026 по D184: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; Stage 2 1TIM/2TIM/TIT принят тремя самостоятельными решениями, и Researcher назначена единая Stage 3-wave с тремя самостоятельными rr-003. Stage 3 AUTHORIZED / NOT SUBMITTED; Stage 4 и Verification не активированы. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -3361,4 +3361,66 @@ Stage 3–4, Verification/MV/capability/P0, назначение оценщик�
 Совокупно приняты **R 3 / S 10 / NB 5 / NM 3**, полный охват **25/25 U, 19/19 C, 13/13 Q OPEN / NOT VERIFIED**. Исходные Stage 1 judgments сохранены; overlap и boundary relations не превращены в дополнительные occurrences. Отсутствие R в TIT признано допустимым результатом. Новых loci/Q/corrections, Stage 3 groups, межкнижного сравнения или Verification нет.
 
 **RETURN / STOP / PARTIAL STOP не применяются.** L-RES остаётся OPEN. Три ACCEPT открывают Stage 3-wave по D171; настоящее решение ещё не является назначением Stage 3.
+
+---
+
+## IP-001-D184 — Lead: полное единое назначение Researcher на Stage 3-wave 1TIM/2TIM/TIT
+
+**05.12.2026 (Europe/Tallinn). STAGE 3 ×3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171, три Stage 2 ACCEPT [D183](#ip-001-d183--lead-три-самостоятельных-stage-2-accept-1tim2timtit) и WAVE-OC-v0.1. Research Project Lead v0.1 / Package C; единая волна предварительной внутрикнижной Classification.
+
+**Адресат:** Researcher v0.1 / Package C. Один Stage 3-заход в порядке **1TIM → 2TIM → TIT**, три самостоятельных rr-003, без межкнижного синтеза и без Verification.
+
+| Книга | Полное местное назначение | Stage 2 input | Target |
+|---|---|---|---|
+| 1TIM | [1TIM-D011](./Research/1TIM/DECISIONS.md#1tim-d011--lead-полное-назначение-researcher-на-stage-3), commit `a329bac6542254f53385e7459eddeadd0a860554`, blob `8ed3568378b1cd28322b0812b1bbaa6512ae555b` | R1/S2/NB1/NM1; 6 U/4 C/3 Q | `Research/IP-001/Research/1TIM/rr-003_1TIM_Preliminary_Research_Groups.md` |
+| 2TIM | [2TIM-D011](./Research/2TIM/DECISIONS.md#2tim-d011--lead-полное-назначение-researcher-на-stage-3), commit `52befae201f0dd62c8b39be4f2c0951c0ef96009`, blob `6030eeb0af7f05b358be0b7cf50cd06bbaca3262` | R2/S6/NB1/NM1; 14 U/12 C/7 Q | `Research/IP-001/Research/2TIM/rr-003_2TIM_Preliminary_Research_Groups.md` |
+| TIT | [TIT-D011](./Research/TIT/DECISIONS.md#tit-d011--lead-полное-назначение-researcher-на-stage-3), commit `0f065997de94652e685b6f59eacdd84ca7713f83`, blob `231ca7e2a84a34322716ef7f43bd53ba5c94e61e` | R0/S2/NB3/NM1; 5 U/3 C/3 Q | `Research/IP-001/Research/TIT/rr-003_TIT_Preliminary_Research_Groups.md` |
+
+### BATCH-WAVE-S3-OC-v0.1
+
+В каждой книге отдельно сформировать `<CODE>-G001…` **PRELIMINARY / NOT VERIFIED** с доказуемой внутренней связью и границами. Число групп не предрешено, не равно числу действий и не обязано быть симметричным. Сильное единичное evidence может иметь собственную группу; R/S/NB/NM могут остаться отдельно с причиной.
+
+Каждая группа должна содержать:
+
+- русское название и определение;
+- критерии включения и исключения;
+- входящие records → U/C/loci с anchors и достаточным локальным evidence;
+- предмет сходства, существенные различия и ближайшие исключённые основания;
+- субъект, время, речевую/жанровую форму и evidence type;
+- конкурирующее объяснение, NB/NM и связанные Q;
+- влияние открытых Q на существование, тип, границы, субъект или время;
+- статус **PRELIMINARY / NOT VERIFIED**.
+
+Все **21 Stage 2 records** получают явную disposition: group либо отдельно сохранённый S/NB/NM/context/boundary с причиной. Дать обратную group→records/U трассу и три полные матрицы: **1TIM 6 U / 4 C / 3 Q; 2TIM 14 U / 12 C / 7 Q; TIT 5 U / 3 C / 3 Q**. Исходные Stage 1 judgments не менять. NM не становится новым EXCLUDE; EXCLUDE не означает универсального отрицания участия Христа.
+
+### Очередь будущей проверки
+
+Для каждого из **13 Q** указать:
+
+- priority по материальному влиянию;
+- точное спорное решение;
+- затронутые group/record/U/C/loci;
+- что изменится при конкурирующих вариантах;
+- необходимую CTX/LANG/TEXT компетенцию и ожидаемое разрешающее evidence;
+- условие допустимой открытости перед книжным выводом.
+
+Это план потребностей, не проведённая Verification, не назначение оценщика и не закрытие Q. L-RES остаётся OPEN.
+
+### Волновая изоляция и handoff
+
+Порядок **1TIM → 2TIM → TIT**; перед следующей книгой раскрывать экспозицию от предыдущего rr-003, но не переносить groups/названия/границы. Нулевое число R/INCLUDE в TIT сохраняется и не исправляется ради баланса.
+
+Для каждой книги выполнить self-check, immutable readback и местный **D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с группами, disposition всех records/U/C/Q, Q priorities, disclosure, corrections либо их отсутствием и пределами.
+
+После трёх D012 записать одну следующую свободную проектную запись:
+
+**Researcher: Stage 3-wave 1TIM/2TIM/TIT SUBMITTED / NOT ACCEPTED → Lead**, с тремя раздельными разделами. Lead отдельно вынесет ACCEPT / RETURN / STOP. Только после трёх ACCEPT Lead создаёт три immutable snapshots/semantic passports и один package handoff Owner.
+
+### STOP и границы
+
+Ошибка входа, изменение принятого judgment/record без решения, неполная disposition records/U/C/Q, перенос соседней group-схемы, source/exposure defect или conflict authority → сохранить evidence и **STOP затронутой книги → Lead**.
+
+Stage 4, Verification/MV/capability/P0, назначение оценщиков, межкнижное сравнение/синтез, NT-T, книжное закрытие и следующий пакет не разрешены.
+
+**Ownership → Researcher: единая Stage 3-wave 1TIM → 2TIM → TIT → три SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D184.**
 
