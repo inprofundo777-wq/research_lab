@@ -42,3 +42,18 @@
 
 Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы, неполный ledger или конфликт нормы/authority → STOP TIT → Lead. Stage 1–4, Verification/MV, синтез, NT-T и книжное закрытие не разрешены.
 
+---
+
+## TIT-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** По TIT-D002 выполнен полный Corpus Mapping: [`rr-000_TIT_Stage0_Corpus_Map.md`](./rr-000_TIT_Stage0_Corpus_Map.md), commit `c74c0ec08ba36e6f6a8a318bf98fc8e6c6c2891e`, blob `0d107873ece6e416a675dc778dc17581bcf93010`.
+
+- Полнота: 3/3 главы, **46/46** стихов (16/15/15), непрерывный ledger.
+- Stage 0: **3 C** (`TIT-C001–C003`), **3 Q** (`TIT-Q001–Q003`), все Q **OPEN / NOT VERIFIED**.
+- Immutable readback: 17 126 Unicode-символов; 29 247 UTF-8 bytes; 174 строки; 46 ledger-строк.
+- Disclosure: раскрыты полная readiness-wave и завершённые rr-000 1TIM/2TIM; их loci/IDs/основания не переносились, TIT отобран заново по собственному source.
+- Неизвестное: L-RES CTX/LANG/TEXT OPEN; эллипсис приветствия, временные слои 2:13–14 и агент излияния 3:4–7 вынесены в Q.
+- STOP не сработал. U, judgments, группы, синтез, книжный вывод и внешняя Verification отсутствуют.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT; Stage 1 не разрешён. Ownership → Lead.
+
