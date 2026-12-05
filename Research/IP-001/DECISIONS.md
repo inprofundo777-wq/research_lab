@@ -3087,3 +3087,45 @@ Stage 1–4, Verification/MV/capability/P0, назначение оценщик�
 
 **Ownership → Researcher: единая Stage 0-wave 1TIM → 2TIM → TIT → три SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D175.**
 
+---
+
+## IP-001-D176 — Researcher: Stage 0-wave 1TIM/2TIM/TIT SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / BATCH-WAVE-S0-OC-v0.1.** По назначению [D175](#ip-001-d175--lead-полное-единое-назначение-researcher-на-stage-0-wave-1tim2timtit) выполнена единая Stage 0-wave в содержательном порядке **1TIM → 2TIM → TIT**, с тремя самостоятельными файлами, namespace и handoff. Это сдача Researcher, не ACCEPT.
+
+### 1TIM
+
+- **Местный handoff:** [1TIM-D003](./Research/1TIM/DECISIONS.md#1tim-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `56b1d960eefe81b4e38d1f3e399211e1d806b16b`, blob `7ea4c8cf12c0c67de4d7d7a818d06ab0e6d1911a`.
+- **Output:** [`rr-000_1TIM_Stage0_Corpus_Map.md`](./Research/1TIM/rr-000_1TIM_Stage0_Corpus_Map.md), commit `20285f6709b64c3f54823c27eccc38dcec58b8b0`, blob `4843b87d02969353a4c4746e09b95ad21445814d`.
+- **Coverage:** 6/6 глав; **113/113** стихов; 20 / 15 / 16 / 16 / 25 / 21.
+- **Stage 0 counts:** **4 C**, **3 Q**, все Q OPEN / NOT VERIFIED.
+- **Readback:** 35 484 Unicode-символа; 61 996 UTF-8 bytes; 276 строк; 113 ledger-строк.
+- **Disclosure / unknown:** полная readiness-wave раскрыта до первого отбора; известные 2TIM/TIT не использованы как evidence. L-RES OPEN; субъектные, временные и role/action-зависимости оставлены в Q.
+- **STOP:** не сработал.
+
+### 2TIM
+
+- **Местный handoff:** [2TIM-D003](./Research/2TIM/DECISIONS.md#2tim-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `5a1880dc6368fb0dd022b0d7b41f0ce945621084`, blob `a9a0739ace446e41d3df9d93d7e2d81fc3eff135`.
+- **Output:** [`rr-000_2TIM_Stage0_Corpus_Map.md`](./Research/2TIM/rr-000_2TIM_Stage0_Corpus_Map.md), commit `a02295442cc50d9a1a6d95f4c616a6ebc7a073a1`, blob `cf3a9f8a144c3e1b9fa9619ec0c5614f72de7a86`.
+- **Coverage:** 4/4 главы; **83/83** стиха; 18 / 26 / 17 / 22.
+- **Stage 0 counts:** **12 C**, **7 Q**, все Q OPEN / NOT VERIFIED.
+- **Readback:** 36 052 Unicode-символа; 61 117 UTF-8 bytes; 419 строк; 83 ledger-строки.
+- **Disclosure / unknown:** завершённый rr-000 1TIM раскрыт как накопленная экспозиция; его IDs/loci/основания не переносились. L-RES OPEN; референты «Господь», время и модальность сохранены в Q.
+- **STOP:** не сработал.
+
+### TIT
+
+- **Местный handoff:** [TIT-D003](./Research/TIT/DECISIONS.md#tit-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `368040f7e9fac7a84a64f8d007cf31d623702274`, blob `14178d170fb7363cb0df062ed3e4e41b2f44facf`.
+- **Output:** [`rr-000_TIT_Stage0_Corpus_Map.md`](./Research/TIT/rr-000_TIT_Stage0_Corpus_Map.md), commit `c74c0ec08ba36e6f6a8a318bf98fc8e6c6c2891e`, blob `0d107873ece6e416a675dc778dc17581bcf93010`.
+- **Coverage:** 3/3 главы; **46/46** стихов; 16 / 15 / 15.
+- **Stage 0 counts:** **3 C**, **3 Q**, все Q OPEN / NOT VERIFIED.
+- **Readback:** 17 126 Unicode-символов; 29 247 UTF-8 bytes; 174 строки; 46 ledger-строк.
+- **Disclosure / unknown:** завершённые rr-000 1TIM/2TIM раскрыты как накопленная экспозиция; их схема/evidence не переносились. L-RES OPEN; субъектные и временные зависимости сохранены в Q.
+- **STOP:** не сработал.
+
+### Wave self-check и gate
+
+Совокупно проверены **242/242 стиха**, сформированы **19 C** и **13 Q**. Все IDs локальны книгам. U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE, R/S/NB/NM, groups, межкнижный синтез, книжные выводы и внешняя Verification отсутствуют. Stage 0 outputs прочитаны обратно по immutable pins.
+
+**Статус:** 1TIM Stage 0 SUBMITTED / NOT ACCEPTED; 2TIM Stage 0 SUBMITTED / NOT ACCEPTED; TIT Stage 0 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждую карту. Stage 1-wave не разрешена до трёх ACCEPT либо письменного PARTIAL STOP по D175. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
+
