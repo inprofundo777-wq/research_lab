@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 05.12.2026 по [IP-001-D184](./DECISIONS.md#ip-001-d184--lead-полное-единое-назначение-researcher-на-stage-3-wave-1tim2timtit). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 05.12.2026 по [IP-001-D185](./DECISIONS.md#ip-001-d185--researcher-stage-3-wave-1tim2timtit-submitted--not-accepted--lead). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. По D183 Stage 2 1TIM/2TIM/TIT принят: полный охват 25 U / 19 C / 13 Q, совокупно R3/S10/NB5/NM3. По D184 назначена единая Stage 3-wave в порядке 1TIM → 2TIM → TIT с тремя самостоятельными rr-003. **STAGE 3 AUTHORIZED / NOT SUBMITTED; Stage 4 и Verification не активированы.**
+**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. Researcher по D185 сдал Stage 3-wave 1TIM/2TIM/TIT: [1TIM rr-003](./Research/1TIM/rr-003_1TIM_Preliminary_Research_Groups.md) — 4 groups; [2TIM rr-003](./Research/2TIM/rr-003_2TIM_Preliminary_Research_Groups.md) — 6 groups + 2 boundaries; [TIT rr-003](./Research/TIT/rr-003_TIT_Preliminary_Research_Groups.md) — 3 groups + 1 boundary. Полная disposition 21 records / 25 U / 19 C / 13 OPEN Q; verification queue HIGH 10 / MEDIUM 3. Все три outputs **SUBMITTED / NOT ACCEPTED**. Следующий gate — три отдельных Lead review; после трёх ACCEPT Lead создаёт snapshots/semantic passports и package handoff Owner. Verification и Stage 4 не активированы.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
