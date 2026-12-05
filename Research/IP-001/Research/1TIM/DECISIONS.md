@@ -135,3 +135,19 @@ Self-check: диспозиция 4/4 C, все U и 3 исходных Q, пря
 
 Self-check и immutable readback. Handoff: **1TIM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, матрицей 6 U/4 C/3 Q, disclosure и пределами. Stage 3 только после ACCEPT. STOP при дефекте authority/input/exposure или невозможности договора. Stage 3–4, Verification, synthesis и закрытие не разрешены.
 
+---
+
+## 1TIM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** Создан [`rr-002_1TIM_Repetition_Stable_Evidence_Map.md`](./rr-002_1TIM_Repetition_Stable_Evidence_Map.md), commit `828150f59126f64c490f83633222cc750f55912c`, blob `8ee50c546fb07768ca656e5f3a5cd34eff77562e`.
+
+- Записи: **R 1 / S 2 / NB 1 / NM 1**.
+- Полный охват: **6/6 U; 4/4 C; 3/3 Q OPEN / NOT VERIFIED**.
+- Readback: 4 737 Unicode-символов; 7 109 UTF-8 bytes; 87 строк.
+- R001 сохраняет два различных действия Христа в истории Павла, не сливая призвание и долготерпение.
+- Исходные judgments не менялись; новых loci/Q/corrections нет.
+- Disclosure Stage 1-wave дано; 2TIM/TIT не использованы как шаблон.
+- STOP не сработал; L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 3 не разрешён. Ownership → Lead.
+
