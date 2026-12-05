@@ -89,3 +89,19 @@ Self-check: 12/12 C, все U, 7 исходных Q, прямые/обратны
 
 Authority/source/exposure defect, старый key, перенос 1TIM/TIT или невозможность Contract → STOP 2TIM → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
 
+---
+
+## 2TIM-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** По 2TIM-D005 создан [`rr-001_2TIM_Primary_Observations.md`](./rr-001_2TIM_Primary_Observations.md), commit `c9f58add9165b13f2581aa1df702c2c32cc752de`, blob `ddf0dc334da01e19e22fb6f449f4030911ee55fc`.
+
+- C→U: **12/12 C**; **14 U**.
+- Judgments: **INCLUDE 4 / BORDERLINE 7 / CONTEXTUAL 2 / EXCLUDE 1**.
+- Q: **7/7 OPEN / NOT VERIFIED**; новых Q и loci нет.
+- Readback: 15 604 Unicode-символа; 22 995 UTF-8 bytes; 313 строк.
+- Disclosure: rr-001 1TIM раскрыт как накопленная экспозиция; его U/judgments/confidence не переносились. Этот rr-001 теперь также раскрывается перед TIT.
+- L-RES OPEN; Verification и исправление rr-000/source не активированы.
+- STOP не сработал.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 2 не разрешён. Ownership → Lead.
+
