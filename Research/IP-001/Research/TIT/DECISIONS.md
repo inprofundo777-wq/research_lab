@@ -69,3 +69,23 @@
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 — принятая карта Stage 0, не окончательная атрибуция. Stage 1 только по отдельному назначению Lead.
 
+---
+
+## TIT-D005 — Lead: полное назначение Researcher на Stage 1
+
+**05.12.2026 (Europe/Tallinn). STAGE 1 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171, Stage 0 ACCEPT [TIT-D004](#tit-d004--lead-accept-полного-stage-0-титу) и WAVE-OC. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; Primary Observation только TIT.
+
+**Immutable inputs:** [rr-000](./rr-000_TIT_Stage0_Corpus_Map.md) commit `c74c0ec08ba36e6f6a8a318bf98fc8e6c6c2891e` / blob `0d107873ece6e416a675dc778dc17581bcf93010`, **3 C / 3 Q / 46 стихов**; [source](./source_TIT_RST_2026-12-04.md) commit `5c37f1640b6887868722dcdac90f4f2f51dd0bb2` / blob `32c1c5ea23703e20d7ce411710c0eb88ca9328a2`; [Primary Observation Output Contract v0.2](../../IP-001_Primary_Observation_Output_Contract_v0.2.md), commit `f2190f0d17aa1715da661d9eb856af8fe27efb7c`, blob `9c22803752a2a99076f27dff97d086d411356eb3`. Действуют D078, Methodology v0.4, Protocol v0.2 + addendum, Criteria v0.2.
+
+**Target:** `Research/IP-001/Research/TIT/rr-001_TIT_Primary_Observations.md`. До работы датировать local Lock и disclosure после D176/D177 и завершённых Stage 1 outputs 1TIM/2TIM этой волны. Их U/judgments не являются TIT evidence.
+
+Все **TIT-C001–C003** получают явную C→U диспозицию и обратную U→C/Q трассировку. Каждая U: русское название, locus/контекст/цитата, раздельные субъекты и ясность, время/речь, action/role/relation/result, мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**, confidence, альтернативы/ограничения и Q. Число U и judgments не предрешены.
+
+**Контрольные узлы:** C001/Q001 — эллипсис приветствия 1:4, роль Спасителя и источник благодати без выдуманного глагола; C002/Q002 — будущее явление 2:13, прошлое самопредание и цели избавления/очищения 2:14; C003/Q003 — Бог как субъект «спас/излил», Дух как излитый и Христос в конструкции «через». Не сливать Бога Спасителя и Христа Спасителя. Все Q сохранять OPEN / NOT VERIFIED без активированного ресурса.
+
+Не строить R/S/NB/NM, groups или выводы; внешний текст/комментарии/Verification не активированы. Новый locus или необходимость исправить rr-000 → отдельная записка Lead. L-RES OPEN.
+
+Self-check: 3/3 C, все U и 3 Q, прямые/обратные связи, anchors и ограничения; immutable readback. Handoff: **TIT-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, U/judgments, Q/корректировками, disclosure и пределами. Stage 2 только после отдельного ACCEPT.
+
+Authority/source/exposure defect, старый key, перенос соседних judgments или невозможность Contract → STOP TIT → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
