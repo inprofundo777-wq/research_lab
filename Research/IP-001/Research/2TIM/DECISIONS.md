@@ -105,3 +105,15 @@ Authority/source/exposure defect, старый key, перенос 1TIM/TIT ил
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 2 не разрешён. Ownership → Lead.
 
+---
+
+## 2TIM-D007 — Lead: ACCEPT полного Stage 1 2 Тимофею
+
+**05.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 NOT YET ASSIGNED.** Проверены [2TIM-D006](#2tim-d006--researcher-полный-stage-1-submitted--not-accepted--lead) и [rr-001](./rr-001_2TIM_Primary_Observations.md), commit `c9f58add9165b13f2581aa1df702c2c32cc752de`, blob `ddf0dc334da01e19e22fb6f449f4030911ee55fc`.
+
+Полная диспозиция: **12/12 C → 14 U**, с обратной U→C/Q трассой. Judgments: **4 INCLUDE / 7 BORDERLINE / 2 CONTEXTUAL / 1 EXCLUDE**. Все U имеют требуемые evidence/attribution/time/speech/type/judgment/confidence/alternative/limitation; 15 цитированных стиховых строк совпадают с pinned RST. **7/7 Q OPEN / NOT VERIFIED**, без новых loci/Q и без коррекции immutable inputs.
+
+Сохранены субъектные, временные и модальные границы 1:9–10; 1:12; 2:7,11–13,19; 3:11; 4:1,8,14,17–18,22. Действия Бога, Христа, prayer/presence и предвознесенские элементы не слиты. R/S/NB/NM, groups, выводы и Verification отсутствуют; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 2 только по новому назначению Lead.
+
