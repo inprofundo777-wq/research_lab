@@ -3346,3 +3346,19 @@ Stage 3–4, Verification/MV/capability/P0, назначение оценщик�
 
 **Статус:** три Stage 2 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждую карту. Stage 3-wave не разрешена до трёх ACCEPT либо письменного PARTIAL STOP. Stage 3–4, Verification/MV, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
 
+---
+
+## IP-001-D183 — Lead: три самостоятельных Stage 2 ACCEPT 1TIM/2TIM/TIT
+
+**05.12.2026 (Europe/Tallinn). Research Project Lead v0.1 / BATCH-WAVE-S2 review.** После сдачи [D182](#ip-001-d182--researcher-stage-2-wave-1tim2timtit-submitted-not-accepted--lead) проведены три раздельных review Repetition / Stable Evidence maps.
+
+| Книга | R / S / NB / NM | Coverage | Решение |
+|---|---:|---:|---|
+| 1TIM | 1 / 2 / 1 / 1 | 6 U / 4 C / 3 Q | [1TIM-D010](./Research/1TIM/DECISIONS.md#1tim-d010--lead-accept-полного-stage-2-1-тимофею), commit `54631ff4e287178346d52444c4bf3b156637bc13`, blob `abd23cc9f4f7317db4f4b9a8bc6ea8fef5f1f1cf` — **ACCEPT** |
+| 2TIM | 2 / 6 / 1 / 1 | 14 U / 12 C / 7 Q | [2TIM-D010](./Research/2TIM/DECISIONS.md#2tim-d010--lead-accept-полного-stage-2-2-тимофею), commit `9cd0228c753957305b1cffcff606f6f49971bb78`, blob `152815968d21b8ef2763b92483fe5bc1b9d22250` — **ACCEPT** |
+| TIT | 0 / 2 / 3 / 1 | 5 U / 3 C / 3 Q | [TIT-D010](./Research/TIT/DECISIONS.md#tit-d010--lead-accept-полного-stage-2-титу), commit `73e37c3608b55db4f560cba557412afcd00a93ab`, blob `fa6776d99a17a48db3671d56e41bc0850c976edf` — **ACCEPT** |
+
+Совокупно приняты **R 3 / S 10 / NB 5 / NM 3**, полный охват **25/25 U, 19/19 C, 13/13 Q OPEN / NOT VERIFIED**. Исходные Stage 1 judgments сохранены; overlap и boundary relations не превращены в дополнительные occurrences. Отсутствие R в TIT признано допустимым результатом. Новых loci/Q/corrections, Stage 3 groups, межкнижного сравнения или Verification нет.
+
+**RETURN / STOP / PARTIAL STOP не применяются.** L-RES остаётся OPEN. Три ACCEPT открывают Stage 3-wave по D171; настоящее решение ещё не является назначением Stage 3.
+
