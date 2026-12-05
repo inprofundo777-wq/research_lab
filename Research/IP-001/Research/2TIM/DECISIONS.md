@@ -69,3 +69,23 @@
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 — принятая Stage 0 карта, не Verification и не финальные judgments. Stage 1 только по отдельному назначению Lead.
 
+---
+
+## 2TIM-D005 — Lead: полное назначение Researcher на Stage 1
+
+**05.12.2026 (Europe/Tallinn). STAGE 1 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171, Stage 0 ACCEPT [2TIM-D004](#2tim-d004--lead-accept-полного-stage-0-2-тимофею) и WAVE-OC. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; Primary Observation только 2TIM.
+
+**Immutable inputs:** [rr-000](./rr-000_2TIM_Stage0_Corpus_Map.md) commit `a02295442cc50d9a1a6d95f4c616a6ebc7a073a1` / blob `cf3a9f8a144c3e1b9fa9619ec0c5614f72de7a86`, **12 C / 7 Q / 83 стиха**; [source](./source_2TIM_RST_2026-12-04.md) commit `6c3e02fa234e515c02711050a19ba5f1b09acab1` / blob `6e4e4da7a9dbb7fc3887b5cd514878d424c072d5`; [Primary Observation Output Contract v0.2](../../IP-001_Primary_Observation_Output_Contract_v0.2.md), commit `f2190f0d17aa1715da661d9eb856af8fe27efb7c`, blob `9c22803752a2a99076f27dff97d086d411356eb3`. Действуют D078, Methodology v0.4, Protocol v0.2 + addendum, Criteria v0.2.
+
+**Target:** `Research/IP-001/Research/2TIM/rr-001_2TIM_Primary_Observations.md`. До работы датировать local Lock и disclosure после D176/D177 и завершённого Stage 1 1TIM в этой волне. Его U/judgments не являются 2TIM evidence или шаблоном.
+
+Все **2TIM-C001–C012** получают явную C→U диспозицию и обратную U→C/Q трассировку. Каждая U содержит русское название, locus/контекст/цитату, субъект/ясность, время/речь, action/role/relation/result, мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**, confidence, альтернативы/ограничения и Q. Число U и распределение judgments не предрешены.
+
+**Контрольные узлы:** 1:9–10 — Бог/Христос и пред-/поствознесенские слои; 1:12 — референт «Он» и залог; 2:7 — Господь и молитвенная модальность; 2:11–13 — оживление/царствование/отречение/верность; 2:19 — «Господь познал»; 3:11 — референт Господь; 4:1 — будущий суд; 4:8,14 — Судия/воздаяние и молитвенная форма; 4:17–18 — предстал/укрепил/избавил/сохранит; 4:22 — эллиптическое присутствие. Q001–Q007 сохранить OPEN / NOT VERIFIED при неактивированной проверке; не объединять широкие Q без трассы.
+
+Не строить R/S/NB/NM, groups или выводы; не привлекать внешние ресурсы. Новый locus/исправление rr-000 → отдельная записка Lead. L-RES OPEN.
+
+Self-check: 12/12 C, все U, 7 исходных Q, прямые/обратные связи и локальные anchors; immutable readback. Handoff: **2TIM-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, U/judgments, Q/корректировками, disclosure и пределами. Stage 2 только после отдельного ACCEPT.
+
+Authority/source/exposure defect, старый key, перенос 1TIM/TIT или невозможность Contract → STOP 2TIM → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
