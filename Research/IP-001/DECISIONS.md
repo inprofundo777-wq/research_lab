@@ -3129,3 +3129,21 @@ Stage 1–4, Verification/MV/capability/P0, назначение оценщик�
 
 **Статус:** 1TIM Stage 0 SUBMITTED / NOT ACCEPTED; 2TIM Stage 0 SUBMITTED / NOT ACCEPTED; TIT Stage 0 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждую карту. Stage 1-wave не разрешена до трёх ACCEPT либо письменного PARTIAL STOP по D175. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
 
+---
+
+## IP-001-D177 — Lead: три самостоятельных Stage 0 ACCEPT 1TIM/2TIM/TIT
+
+**05.12.2026 (Europe/Tallinn). Research Project Lead v0.1 / BATCH-WAVE-S0 review.** После сдачи Researcher [D176](#ip-001-d176--researcher-stage-0-wave-1tim2timtit-submitted-not-accepted--lead) проведены три раздельных review полного ledger, candidate/question trace, pinned-source anchors, disclosure и границ Stage 0.
+
+| Книга | Coverage | C / Q | Местное решение | Verdict |
+|---|---:|---:|---|---|
+| 1TIM | 6/6; 113/113 | 4 / 3 | [1TIM-D004](./Research/1TIM/DECISIONS.md#1tim-d004--lead-accept-полного-stage-0-1-тимофею), commit `8cef9663dbc4d45fd18ccef1abc42fbff4be490c`, blob `4bd730a0591b2aa9fbc19767949dbf6471f94388` | **ACCEPT** |
+| 2TIM | 4/4; 83/83 | 12 / 7 | [2TIM-D004](./Research/2TIM/DECISIONS.md#2tim-d004--lead-accept-полного-stage-0-2-тимофею), commit `1a3b7084cf5068c0aa3cfff68d434033097a47a7`, blob `6d8cbc0ca35b4e058a19fa58d7cd6967ea19ea27` | **ACCEPT** |
+| TIT | 3/3; 46/46 | 3 / 3 | [TIT-D004](./Research/TIT/DECISIONS.md#tit-d004--lead-accept-полного-stage-0-титу), commit `2c0210bf9e5272c83377255a0e519e7c8edfad1d`, blob `41820c5d8496c74a3accfc78819c112d8acd7391` | **ACCEPT** |
+
+Совокупно приняты **242/242 ledger-строки, 19 C и 13 OPEN / NOT VERIFIED Q**. Все loci уникальны и имеют проверяемые словесные границы по соответствующим pinned RST; C/Q определены локально и не смешивают namespace. U, Stage 1 judgments, R/S/NB/NM, groups, синтез и книжные выводы отсутствуют. Disclosure последовательности 1TIM → 2TIM → TIT достаточно; переноса evidence не обнаружено.
+
+**RETURN: не применяется. STOP: не применяется. PARTIAL STOP: не требуется.** L-RES CTX/LANG/TEXT остаётся OPEN; принятые карты не являются Verification или установленным межкнижным выводом.
+
+Три Stage 0 ACCEPT закрывают gate полной Stage 1-wave в пределах Owner D171. Следующее действие Lead — одно полное назначение Researcher на Stage 1 ×3 с тремя самостоятельными rr-001 и тремя последующими ACCEPT/RETURN. **Stage 1 ещё не назначен настоящим решением.**
+
