@@ -179,3 +179,20 @@ Self-check и immutable readback. Handoff: **1TIM-D009 — Researcher: полн�
 
 Disclosure после D182/D183 и предыдущих Stage 3 outputs волны. Immutable readback. Handoff: **1TIM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с группами, охватом records/U/C/Q, приоритетами и пределами. Snapshot/passport создаёт Lead только после ACCEPT. Stage 4/Verification/synthesis/закрытие запрещены; defect → STOP → Lead.
 
+---
+
+## 1TIM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** Создан [`rr-003_1TIM_Preliminary_Research_Groups.md`](./rr-003_1TIM_Preliminary_Research_Groups.md), commit `6d63305da85dc6726e102c0b212177f0c3e07513`, blob `16f9cc96b0f477b76826c374136ebdfa8bc5a00f`.
+
+- Группы: **4 PRELIMINARY / NOT VERIFIED**.
+- Полная disposition: **5/5 records; 6/6 U; 4/4 C; 3/3 Q**.
+- Q priorities: 3 HIGH; все Q OPEN / NOT VERIFIED.
+- Readback: 6 696 Unicode-символов; 9 592 UTF-8 bytes; 106 строк.
+- Group→records/U и U→C/Q трасса полна; judgments не менялись.
+- Новых loci/Q/corrections нет; Verification не проводилась.
+- Stage 2-wave раскрыта; 2TIM/TIT groups не использовались.
+- STOP не сработал; L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 4 и книжное закрытие не разрешены. Ownership → Lead.
+
