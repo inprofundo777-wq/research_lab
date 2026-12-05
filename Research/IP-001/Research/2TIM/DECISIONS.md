@@ -57,3 +57,15 @@
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT; Stage 1 не разрешён. Ownership → Lead.
 
+---
+
+## 2TIM-D004 — Lead: ACCEPT полного Stage 0 2 Тимофею
+
+**05.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 NOT YET ASSIGNED.** Research Project Lead v0.1 проверил сдачу [2TIM-D003](#2tim-d003--researcher-полный-stage-0-submitted--not-accepted--lead) и [rr-000](./rr-000_2TIM_Stage0_Corpus_Map.md), commit `a02295442cc50d9a1a6d95f4c616a6ebc7a073a1`, blob `cf3a9f8a144c3e1b9fa9619ec0c5614f72de7a86`.
+
+**Review:** полный ledger **4/4 главы, 83/83 стиха (18/26/17/22)**; все 83 loci уникальны, непрерывны и имеют совпадающие с pinned RST словесные границы. Определены **12 C001–C012** и **7 Q001–Q007**, все Q OPEN / NOT VERIFIED; C содержат требуемые локальные доказательства, субъект, время/речь, тип, Criteria 1–5 и неопределённость. Все ссылки/IDs разрешены и локальны 2TIM. U, Stage 1 judgments, R/S/NB/NM, groups, синтез и книжный вывод отсутствуют.
+
+Карта сохраняет без предрешения: предвознесенский/поствознесенский предел 1:9–10; референты «Он/Господь»; молитвенную модальность; 2:11–13; суд/воздаяние 4:8,14; прямые предикации 4:17–18 и эллипсис 4:22. Disclosure rr-000 1TIM дано, переноса его loci/решений не выявлено. L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 — принятая Stage 0 карта, не Verification и не финальные judgments. Stage 1 только по отдельному назначению Lead.
+
