@@ -177,3 +177,20 @@ Self-check, immutable readback. Handoff: **2TIM-D009 — Researcher: полны�
 
 Disclosure после D182/D183 и rr-003 1TIM; не переносить groups. Readback. Handoff: **2TIM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с группами, полной трассой, Q priorities и limits. Snapshot/passport только после ACCEPT Lead. Stage 4/synthesis/закрытие запрещены; defect → STOP.
 
+---
+
+## 2TIM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** Создан [`rr-003_2TIM_Preliminary_Research_Groups.md`](./rr-003_2TIM_Preliminary_Research_Groups.md), commit `b2989defa22c65e3055d2b264aa6702bf98e09f1`, blob `510fae4eeefecaaaac1235865519a80fc3c37801`.
+
+- Группы: **6 PRELIMINARY / NOT VERIFIED**; отдельно сохранены 2 boundaries.
+- Полная disposition: **10/10 records; 14/14 U; 12/12 C; 7/7 Q**.
+- Q priorities: HIGH 5 / MEDIUM 2; все OPEN / NOT VERIFIED.
+- Readback: 9 454 Unicode-символа; 12 976 UTF-8 bytes; 152 строки.
+- Group→records/U и U→C/Q трасса полна; judgments/overlap не менялись.
+- Новых loci/Q/corrections нет; Verification не проводилась.
+- rr-003 1TIM раскрыт как экспозиция и не переносился.
+- STOP не сработал; L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 4 и книжное закрытие не разрешены. Ownership → Lead.
+
