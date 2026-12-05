@@ -150,3 +150,13 @@ Self-check/readback. Handoff: **TIT-D009 — Researcher: полный Stage 2 SU
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 3 не разрешён. Ownership → Lead.
 
+---
+
+## TIT-D010 — Lead: ACCEPT полного Stage 2 Титу
+
+**05.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 NOT YET ASSIGNED.** Проверены [TIT-D009](#tit-d009--researcher-полный-stage-2-submitted--not-accepted--lead) и [rr-002](./rr-002_TIT_Repetition_Stable_Evidence_Map.md), commit `dd515979fcf5fc4fb3170d6f2d0044ff26d2c083`, blob `5036cd372f3c96ac8a27aada70db4f2a41015d35`.
+
+Приняты **R 0 / S 2 / NB 3 / NM 1**. Полностью охвачены **5/5 U, 3/3 C, 3/3 Q OPEN / NOT VERIFIED**; judgments сохранены. Отсутствие R и INCLUDE не исправлялось ради симметрии. Титул «Спаситель» не превращён в повтор действия; будущее явление, цели избавления/очищения, предвознесенское самопредание, God agency и Christ mediation остаются раздельны. NM001 — boundary relation, не occurrence. Новых loci/Q/corrections, groups или Verification нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 3 только по отдельному назначению Lead.
+
