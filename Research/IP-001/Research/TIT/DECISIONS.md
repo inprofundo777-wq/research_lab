@@ -105,3 +105,15 @@ Authority/source/exposure defect, старый key, перенос соседн�
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 2 не разрешён. Ownership → Lead.
 
+---
+
+## TIT-D007 — Lead: ACCEPT полного Stage 1 Титу
+
+**05.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 NOT YET ASSIGNED.** Проверены [TIT-D006](#tit-d006--researcher-полный-stage-1-submitted--not-accepted--lead) и [rr-001](./rr-001_TIT_Primary_Observations.md), commit `902f5e56eb13b1d6a81181b5cc18e60539a4c2d0`, blob `bac09bb1317bbbb9011f5abc477a40458e7c58be`.
+
+Полная диспозиция: **3/3 C → 5 U**, с обратной U→C/Q трассой. Judgments: **0 INCLUDE / 2 BORDERLINE / 2 CONTEXTUAL / 1 EXCLUDE**. Все U отвечают Contract; восемь цитат совпадают с pinned RST, включая осознанное перекрытие 2:14 в разных функциях. **3/3 Q OPEN / NOT VERIFIED**, новых loci/Q и corrections нет.
+
+Не выдуман глагол в 1:4; в 2:13–14 разделены будущее явление, прошлое самопредание и цели; в 3:4–7 Бог сохраняется субъектом «спас/излил», Дух — излитым, Христос — посреднической конструкцией. R/S/NB/NM, groups, выводы и Verification отсутствуют; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 2 только по отдельному назначению Lead.
+
