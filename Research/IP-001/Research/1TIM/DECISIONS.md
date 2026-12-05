@@ -69,3 +69,23 @@
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 является принятой картой кандидатов и вопросов, а не установленным итогом о действиях. Stage 1 возможен только по следующему отдельному назначению Lead.
 
+---
+
+## 1TIM-D005 — Lead: полное назначение Researcher на Stage 1
+
+**05.12.2026 (Europe/Tallinn). STAGE 1 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171, Stage 0 ACCEPT [1TIM-D004](#1tim-d004--lead-accept-полного-stage-0-1-тимофею) и общий WAVE-OC. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — контролируемое Primary Observation только 1TIM.
+
+**Immutable inputs:** [rr-000](./rr-000_1TIM_Stage0_Corpus_Map.md) commit `20285f6709b64c3f54823c27eccc38dcec58b8b0` / blob `4843b87d02969353a4c4746e09b95ad21445814d`, **4 C / 3 Q / 113 стихов**; [source](./source_1TIM_RST_2026-12-04.md) commit `eb89d038e2b4d94fe0b961706e97f4c7681f4c9c` / blob `501836494a13725c2e17983fe145c453a57b2147`; [Primary Observation Output Contract v0.2](../../IP-001_Primary_Observation_Output_Contract_v0.2.md), commit `f2190f0d17aa1715da661d9eb856af8fe27efb7c`, blob `9c22803752a2a99076f27dff97d086d411356eb3`. Нормы D078, Methodology v0.4, Protocol v0.2 + addendum и Criteria v0.2 сохраняются.
+
+**Target:** `Research/IP-001/Research/1TIM/rr-001_1TIM_Primary_Observations.md`. До работы датировать local Lock и disclosure после D176/D177 и всех Stage 0 карт волны. Собственный rr-000 — разрешённый input; 2TIM/TIT не evidence и не схема judgments.
+
+Все **1TIM-C001–C004** получают явную C→U диспозицию; каждый созданный U имеет обратную U→C/Q трассировку. Число U и доля judgments не предрешены. Каждая U: русское название; точный locus/контекст/цитата pinned RST; субъект и ясность; время и речевая форма; action/role/relation/result; мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**; confidence, альтернативы, ограничения и связанные Q.
+
+**Контрольные узлы без предрешения:** C001 — отделить прямые действия Христа 1:12 от формы благодати 1:14 и хронологии обращения; C002 — различить однократное помилование Павла и продолжаемый показ долготерпения; C003 — нынешняя посредническая роль против предвознесенского самопредания; C004 — явление Христа против субъекта «откроет» и доксологии 6:15–16. Q001–Q003 сохранить с происхождением, альтернативами, влиянием, нужной CTX/LANG/TEXT проверкой и OPEN / NOT VERIFIED, если ресурс не активирован. Не закрывать Q памятью.
+
+Не строить R/S/NB/NM, groups, книжный/межкнижный вывод. Существенный новый locus или необходимость исправить rr-000/source → отдельная записка Lead, не silent rewrite. Другие переводы, греческий, комментарии, эксперты и Verification не активированы; L-RES OPEN.
+
+Self-check: диспозиция 4/4 C, все U и 3 исходных Q, прямые/обратные связи, цитаты, субъект/время/речь/тип, сильное и ограничивающее evidence. Полный immutable readback. Handoff: **1TIM-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, числом U и judgments, Q/новыми находками, disclosure и пределами. Stage 2 только после отдельного ACCEPT и нового назначения.
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы или невозможность Contract → STOP 1TIM → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
