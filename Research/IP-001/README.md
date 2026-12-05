@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 04.12.2026 по [IP-001-D175](./DECISIONS.md#ip-001-d175--lead-полное-единое-назначение-researcher-на-stage-0-wave-1tim2timtit). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 05.12.2026 по [IP-001-D176](./DECISIONS.md#ip-001-d176--researcher-stage-0-wave-1tim2timtit-submitted--not-accepted--lead). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner как завершённый в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. Readiness 1TIM/2TIM/TIT принята по D174, а по D175 Researcher назначена единая Stage 0-wave в порядке 1TIM → 2TIM → TIT. Требуются три самостоятельных rr-000, три местных SUBMITTED / NOT ACCEPTED и цельный handoff Lead. **STAGE 0 AUTHORIZED / NOT SUBMITTED; Stage 1 не активирован.**
+**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. Researcher по D176 сдал Stage 0-wave 1TIM/2TIM/TIT: [1TIM rr-000](./Research/1TIM/rr-000_1TIM_Stage0_Corpus_Map.md) — 113/113, 4 C, 3 Q; [2TIM rr-000](./Research/2TIM/rr-000_2TIM_Stage0_Corpus_Map.md) — 83/83, 12 C, 7 Q; [TIT rr-000](./Research/TIT/rr-000_TIT_Stage0_Corpus_Map.md) — 46/46, 3 C, 3 Q. Совокупно 242/242, 19 C и 13 OPEN / NOT VERIFIED Q. Все три карты **SUBMITTED / NOT ACCEPTED**; Lead должен принять, вернуть или остановить каждую отдельно. Stage 1 не активирован.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
