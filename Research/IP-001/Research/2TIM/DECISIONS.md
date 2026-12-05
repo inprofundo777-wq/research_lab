@@ -42,3 +42,18 @@
 
 Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы, неполный ledger или конфликт нормы/authority → STOP 2TIM → Lead. Stage 1–4, Verification/MV, синтез, NT-T и книжное закрытие не разрешены.
 
+---
+
+## 2TIM-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** По 2TIM-D002 выполнен полный Corpus Mapping: [`rr-000_2TIM_Stage0_Corpus_Map.md`](./rr-000_2TIM_Stage0_Corpus_Map.md), commit `a02295442cc50d9a1a6d95f4c616a6ebc7a073a1`, blob `cf3a9f8a144c3e1b9fa9619ec0c5614f72de7a86`.
+
+- Полнота: 4/4 главы, **83/83** стиха (18/26/17/22), непрерывный ledger.
+- Stage 0: **12 C** (`2TIM-C001–C012`), **7 Q** (`2TIM-Q001–Q007`), все Q **OPEN / NOT VERIFIED**.
+- Immutable readback: 36 052 Unicode-символа; 61 117 UTF-8 bytes; 419 строк; 83 ledger-строки.
+- Disclosure: раскрыты полная readiness-wave и завершённый rr-000 1TIM; его loci/IDs/основания не переносились. После этой сдачи карты 1TIM и 2TIM образуют накопленную экспозицию для TIT.
+- Неизвестное: L-RES CTX/LANG/TEXT OPEN; референты «Господь», временные границы и модальность молитвенных/благословительных форм вынесены в Q.
+- STOP не сработал. U, judgments, группы, синтез, книжный вывод и внешняя Verification отсутствуют.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT; Stage 1 не разрешён. Ownership → Lead.
+
