@@ -161,3 +161,21 @@ Self-check и immutable readback. Handoff: **1TIM-D009 — Researcher: полн�
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 3 только по отдельному назначению Lead.
 
+---
+
+## 1TIM-D011 — Lead: полное назначение Researcher на Stage 3
+
+**05.12.2026 (Europe/Tallinn). STAGE 3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171 и Stage 2 ACCEPT [1TIM-D010](#1tim-d010--lead-accept-полного-stage-2-1-тимофею). Адресат: Researcher v0.1 / Package C; Classification — предварительные внутрикнижные группы 1TIM. Это не Verification.
+
+**Inputs:** [rr-002](./rr-002_1TIM_Repetition_Stable_Evidence_Map.md) commit `828150f59126f64c490f83633222cc750f55912c` / blob `8ee50c546fb07768ca656e5f3a5cd34eff77562e`, **R1/S2/NB1/NM1**; rr-001 blob `503bb1c34ae8b15558ead514512b86e173339890` (**6 U / 4 C / 3 Q**); rr-000/source остаются pinned.
+
+**Target:** `Research/IP-001/Research/1TIM/rr-003_1TIM_Preliminary_Research_Groups.md`. Сформировать только внутрикнижные `1TIM-G001…` со статусом **PRELIMINARY / NOT VERIFIED**. Число групп не предрешено и не равно числу действий. Сильное единичное может получить собственную группу; недостаточное для объединения сохранять отдельно.
+
+Для каждой группы: русское название/определение; критерии включения/исключения; records/U/C/loci и evidence; предмет сходства и различия; ближайшие исключения; субъект, время, речевая форма и evidence type; конкурирующее объяснение; NB/NM и связанные Q с влиянием. Все 5 Stage 2 records получают disposition: группа либо отдельное основание/ограничитель с причиной. Полная матрица **6 U → group/отдельная диспозиция/C/Q**, 4 C recoverable; judgments не менять.
+
+**Контроль:** R001 может поддерживать группу действий Христа в истории Павла, но два occurrences не сливаются; S001 посредничество — role/relation; S002 явление — будущее event с открытым субъектом действия; NB001 предвознесенское самопредание; NM001 форма благодати не поглощается R001. Не создавать межкнижный паттерн.
+
+Обязательная очередь Q001–Q003: priority, спорное решение и его влияние, нужная CTX/LANG/TEXT компетенция/evidence, условие допустимой открытости. Это план, не Verification; L-RES OPEN.
+
+Disclosure после D182/D183 и предыдущих Stage 3 outputs волны. Immutable readback. Handoff: **1TIM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с группами, охватом records/U/C/Q, приоритетами и пределами. Snapshot/passport создаёт Lead только после ACCEPT. Stage 4/Verification/synthesis/закрытие запрещены; defect → STOP → Lead.
+
