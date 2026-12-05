@@ -117,3 +117,21 @@ Self-check: диспозиция 4/4 C, все U и 3 исходных Q, пря
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 только по отдельному назначению Lead.
 
+---
+
+## 1TIM-D008 — Lead: полное назначение Researcher на Stage 2
+
+**05.12.2026 (Europe/Tallinn). STAGE 2 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171 и Stage 1 ACCEPT [1TIM-D007](#1tim-d007--lead-accept-полного-stage-1-1-тимофею). Адресат: Researcher v0.1 / Package C; режим — внутрикнижная Repetition and Boundary Mapping только 1TIM.
+
+**Inputs:** [rr-001](./rr-001_1TIM_Primary_Observations.md) commit `1aae5456efc5fa8df4da16c0f36542b48844944e` / blob `503bb1c34ae8b15558ead514512b86e173339890`, **6 U; judgments 2/2/1/1; 4 C; 3 Q**; [rr-000](./rr-000_1TIM_Stage0_Corpus_Map.md) commit `20285f6709b64c3f54823c27eccc38dcec58b8b0` / blob `4843b87d02969353a4c4746e09b95ad21445814d`; pinned source blob `501836494a13725c2e17983fe145c453a57b2147`.
+
+**Target:** `Research/IP-001/Research/1TIM/rr-002_1TIM_Repetition_Stable_Evidence_Map.md`. Сравнить U только внутри 1TIM. Различать действительное повторение **R**, сильное единичное **S**, адресное ограничивающее/отрицательное evidence **NB** и материальное сходство, которое нельзя объединить, **NM**. Число записей и наличие R не предрешать; это не Stage 3 groups.
+
+Каждая запись даёт русское название/функцию, U/C/Q, loci/anchors и локальный текст, аргумент связи или несведения, альтернативу и границу. Все **6 U** получают явную диспозицию; 4 C восстановимы через U; 3 Q связаны и остаются OPEN / NOT VERIFIED. Дать полную матрицу U001–U006 → R/S/NB/NM/отдельная диспозиция/C/Q с исходными judgments.
+
+**Контроль:** U001/U003 — два сильных поствознесенских действия в Павловой истории, но различие призвания/долготерпения не стирать; U002 форма благодати остаётся BORDERLINE; U004 посредническая роль CONTEXTUAL не становится action по тематической близости; U005 предвознесенское самопредание EXCLUDE — положительная временная граница; U006 будущее явление и неясный субъект не сливать с иными loci. Не менять judgments ради красивого R.
+
+До работы обновить disclosure после D179/D180 и всей Stage 1-wave; 2TIM/TIT maps не являются схемой. Новый locus/ошибка input → отдельная записка Lead. Внешние ресурсы и Verification не активированы; L-RES OPEN.
+
+Self-check и immutable readback. Handoff: **1TIM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, матрицей 6 U/4 C/3 Q, disclosure и пределами. Stage 3 только после ACCEPT. STOP при дефекте authority/input/exposure или невозможности договора. Stage 3–4, Verification, synthesis и закрытие не разрешены.
+
