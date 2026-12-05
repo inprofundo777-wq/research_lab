@@ -57,3 +57,15 @@
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT; Stage 1 не разрешён. Ownership → Lead.
 
+---
+
+## TIT-D004 — Lead: ACCEPT полного Stage 0 Титу
+
+**05.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 NOT YET ASSIGNED.** Research Project Lead v0.1 проверил сдачу [TIT-D003](#tit-d003--researcher-полный-stage-0-submitted--not-accepted--lead) и [rr-000](./rr-000_TIT_Stage0_Corpus_Map.md), commit `c74c0ec08ba36e6f6a8a318bf98fc8e6c6c2891e`, blob `0d107873ece6e416a675dc778dc17581bcf93010`.
+
+**Review:** полный ledger **3/3 главы, 46/46 стихов (16/15/15)**; все 46 loci уникальны, непрерывны и имеют совпадающие с pinned RST словесные границы. Определены **3 C001–C003** и **3 Q001–Q003**, все Q OPEN / NOT VERIFIED; C имеют locus/контекст/цитату, раздельные субъекты, время/речь, action/role/relation/result, Criteria 1–5 и неопределённость. Все ссылки разрешены, namespace только TIT. U, Stage 1 judgments, R/S/NB/NM, groups, синтез и книжный вывод отсутствуют.
+
+Сохранены ключевые ограничения: эллипсис 1:4 не превращён в доказанный глагол; 2:13–14 разделяет будущее явление, прошлое самопредание и цели; 3:4–7 прямо оставляет Бога субъектом «спас/излил», а роль Христа — открытым посредническим вопросом. Disclosure rr-000 1TIM/2TIM дано, переноса evidence не выявлено. L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 — принятая карта Stage 0, не окончательная атрибуция. Stage 1 только по отдельному назначению Lead.
+
