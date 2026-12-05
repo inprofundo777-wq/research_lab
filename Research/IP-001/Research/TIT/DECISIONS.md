@@ -133,3 +133,20 @@ Authority/source/exposure defect, старый key, перенос соседн�
 
 Self-check/readback. Handoff: **TIT-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM и охватом 5 U/3 C/3 Q. Stage 3 только после ACCEPT. STOP при authority/input/exposure defect. Stage 3–4, Verification/synthesis/закрытие не разрешены.
 
+---
+
+## TIT-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** Создан [`rr-002_TIT_Repetition_Stable_Evidence_Map.md`](./rr-002_TIT_Repetition_Stable_Evidence_Map.md), commit `dd515979fcf5fc4fb3170d6f2d0044ff26d2c083`, blob `5036cd372f3c96ac8a27aada70db4f2a41015d35`.
+
+- Записи: **R 0 / S 2 / NB 3 / NM 1**.
+- Полный охват: **5/5 U; 3/3 C; 3/3 Q OPEN / NOT VERIFIED**.
+- Readback: 4 546 Unicode-символов; 6 694 UTF-8 bytes; 90 строк.
+- Отсутствие R и INCLUDE не исправлялось ради баланса; титул «Спаситель» не превратился в repetition действия.
+- NM001 фиксирует boundary между будущим явлением и целями избавления/очищения, не добавляя occurrence.
+- Judgments не менялись; новых loci/Q/corrections нет.
+- rr-002 1TIM/2TIM раскрыты как экспозиция и не переносились.
+- STOP не сработал; L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 3 не разрешён. Ownership → Lead.
+
