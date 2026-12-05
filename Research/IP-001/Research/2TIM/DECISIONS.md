@@ -117,3 +117,19 @@ Authority/source/exposure defect, старый key, перенос 1TIM/TIT ил
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 2 только по новому назначению Lead.
 
+---
+
+## 2TIM-D008 — Lead: полное назначение Researcher на Stage 2
+
+**05.12.2026 (Europe/Tallinn). STAGE 2 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171 и Stage 1 ACCEPT [2TIM-D007](#2tim-d007--lead-accept-полного-stage-1-2-тимофею). Адресат: Researcher v0.1 / Package C; внутрикнижная Repetition and Boundary Mapping только 2TIM.
+
+**Inputs:** [rr-001](./rr-001_2TIM_Primary_Observations.md) commit `c9f58add9165b13f2581aa1df702c2c32cc752de` / blob `ddf0dc334da01e19e22fb6f449f4030911ee55fc`, **14 U; judgments 4/7/2/1; 12 C; 7 Q**; [rr-000](./rr-000_2TIM_Stage0_Corpus_Map.md) commit `a02295442cc50d9a1a6d95f4c616a6ebc7a073a1` / blob `cf3a9f8a144c3e1b9fa9619ec0c5614f72de7a86`; source blob `6e4e4da7a9dbb7fc3887b5cd514878d424c072d5`.
+
+**Target:** `Research/IP-001/Research/2TIM/rr-002_2TIM_Repetition_Stable_Evidence_Map.md`. Сравнить U только внутри 2TIM и диспонировать все в **R / S / NB / NM** либо отдельно сохранённое основание. Для каждой записи: функция, U/C/Q, loci/text, аргумент связи/несведения, альтернатива и граница. Полная матрица **14 U → записи/C/Q**; 12 C восстановимы; 7 Q OPEN / NOT VERIFIED; исходные judgments сохраняются.
+
+**Контроль:** U001 God action EXCLUDE не становится Christ evidence; U002 разрушение смерти отделить по времени; U003/U004 неясные референты/молитва не образуют repetition только по субъекту «Господь»; U005–U007 исповедные role/action/faithfulness различать; U008 референт 3:11 открыт; U009–U011 будущий суд/награда/воздаяние сопоставлять с модальностью; U012–U013 4:17–18 — близкий кластер явных действий, но не автоматически независимые occurrences; U014 presence relation не повышать до action. Сила важнее частоты.
+
+До работы disclosure после D179/D180 и rr-002 1TIM; его записи не шаблон. Не менять judgments и не строить groups. Новый locus/ошибка → Lead; L-RES OPEN.
+
+Self-check, immutable readback. Handoff: **2TIM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM и охватом 14 U/12 C/7 Q. Stage 3 только после ACCEPT. STOP при authority/input/exposure defect. Stage 3–4, Verification/synthesis/закрытие не разрешены.
+
