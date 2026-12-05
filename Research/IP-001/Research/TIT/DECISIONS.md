@@ -89,3 +89,19 @@ Self-check: 3/3 C, все U и 3 Q, прямые/обратные связи, an
 
 Authority/source/exposure defect, старый key, перенос соседних judgments или невозможность Contract → STOP TIT → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
 
+---
+
+## TIT-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** По TIT-D005 создан [`rr-001_TIT_Primary_Observations.md`](./rr-001_TIT_Primary_Observations.md), commit `902f5e56eb13b1d6a81181b5cc18e60539a4c2d0`, blob `bac09bb1317bbbb9011f5abc477a40458e7c58be`.
+
+- C→U: **3/3 C**; **5 U**.
+- Judgments: **INCLUDE 0 / BORDERLINE 2 / CONTEXTUAL 2 / EXCLUDE 1**.
+- Q: **3/3 OPEN / NOT VERIFIED**; новых Q и loci нет.
+- Readback: 7 571 Unicode-символ; 11 314 UTF-8 bytes; 132 строки.
+- Disclosure: rr-001 1TIM/2TIM раскрыты как накопленная экспозиция; их U/judgments не переносились.
+- Различены God agency, Christ mediation и Spirit result; L-RES OPEN.
+- STOP не сработал.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 2 не разрешён. Ownership → Lead.
+
