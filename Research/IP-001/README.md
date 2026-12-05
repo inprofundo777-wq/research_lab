@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 05.12.2026 по [IP-001-D181](./DECISIONS.md#ip-001-d181--lead-полное-единое-назначение-researcher-на-stage-2-wave-1tim2timtit). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 05.12.2026 по [IP-001-D182](./DECISIONS.md#ip-001-d182--researcher-stage-2-wave-1tim2timtit-submitted--not-accepted--lead). Десять книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. По D180 Stage 1 1TIM/2TIM/TIT принят: 19/19 C → 25 U, judgments 6/11/5/3, 13 Q OPEN. По D181 назначена единая Stage 2-wave в порядке 1TIM → 2TIM → TIT с тремя самостоятельными rr-002. **STAGE 2 AUTHORIZED / NOT SUBMITTED; Stage 3 не активирован.**
+**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner в пределах Stage 0–3; 40 Q остаются OPEN / NOT VERIFIED. Researcher по D182 сдал Stage 2-wave 1TIM/2TIM/TIT: [1TIM rr-002](./Research/1TIM/rr-002_1TIM_Repetition_Stable_Evidence_Map.md) — R1/S2/NB1/NM1; [2TIM rr-002](./Research/2TIM/rr-002_2TIM_Repetition_Stable_Evidence_Map.md) — R2/S6/NB1/NM1; [TIT rr-002](./Research/TIT/rr-002_TIT_Repetition_Stable_Evidence_Map.md) — R0/S2/NB3/NM1. Полный охват 25 U / 19 C / 13 OPEN Q; совокупно R3/S10/NB5/NM3. Все три outputs **SUBMITTED / NOT ACCEPTED**; Lead должен принять, вернуть или остановить каждый отдельно. Stage 3 не активирован.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
