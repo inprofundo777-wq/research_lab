@@ -57,3 +57,15 @@
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Self-check не является ACCEPT; Stage 1 не разрешён. Ownership → Lead.
 
+---
+
+## 1TIM-D004 — Lead: ACCEPT полного Stage 0 1 Тимофею
+
+**05.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 NOT YET ASSIGNED.** Research Project Lead v0.1 проверил сдачу [1TIM-D003](#1tim-d003--researcher-полный-stage-0-submitted--not-accepted--lead) и [rr-000](./rr-000_1TIM_Stage0_Corpus_Map.md), commit `20285f6709b64c3f54823c27eccc38dcec58b8b0`, blob `4843b87d02969353a4c4746e09b95ad21445814d`.
+
+**Review:** полный ledger **6/6 глав, 113/113 стихов (20/15/16/16/25/21)**; все 113 loci уникальны, непрерывны и имеют совпадающие с pinned RST словесные начало/конец. Определены **4 самостоятельных C001–C004** и **3 Q001–Q003**, все Q OPEN / NOT VERIFIED; каждый C содержит locus/контекст/цитату, субъект, время, речевую форму, action/role/relation/result, Criteria 1–5 и неопределённость. Все C/Q ссылки разрешены, чужих namespace нет. U, Stage 1 judgments, R/S/NB/NM, groups, синтез и книжный вывод отсутствуют.
+
+Сохранены материальные границы: 1:12–14 не сливает пассив/благодать с прямым субъектом; 2:5–6 различает нынешнюю посредническую роль и предвознесенское самопредание; 6:14–16 оставляет субъект «откроет» открытым. Disclosure полной волны дано, переноса 2TIM/TIT не выявлено. L-RES CTX/LANG/TEXT OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 является принятой картой кандидатов и вопросов, а не установленным итогом о действиях. Stage 1 возможен только по следующему отдельному назначению Lead.
+
