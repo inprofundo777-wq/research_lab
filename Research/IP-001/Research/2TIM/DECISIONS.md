@@ -133,3 +133,19 @@ Authority/source/exposure defect, старый key, перенос 1TIM/TIT ил
 
 Self-check, immutable readback. Handoff: **2TIM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM и охватом 14 U/12 C/7 Q. Stage 3 только после ACCEPT. STOP при authority/input/exposure defect. Stage 3–4, Verification/synthesis/закрытие не разрешены.
 
+---
+
+## 2TIM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**05.12.2026 (Europe/Tallinn).** Создан [`rr-002_2TIM_Repetition_Stable_Evidence_Map.md`](./rr-002_2TIM_Repetition_Stable_Evidence_Map.md), commit `d12ba19f936f0cee2edbf24aef1ed7ac0a5c232f`, blob `de5725460ec9a0efa0558c48b402be6122751d33`.
+
+- Записи: **R 2 / S 6 / NB 1 / NM 1**.
+- Полный охват: **14/14 U; 12/12 C; 7/7 Q OPEN / NOT VERIFIED**.
+- Readback: 6 282 Unicode-символа; 9 128 UTF-8 bytes; 121 строка.
+- R001 различает два независимых locus избавления; 4:17–18 не посчитаны двумя occurrences автоматически. R002 сохраняет различие суда, награды и воздаяния.
+- Judgments не менялись; новых loci/Q/corrections нет.
+- rr-002 1TIM раскрыт как экспозиция и не использован как шаблон.
+- STOP не сработал; L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED.** Stage 3 не разрешён. Ownership → Lead.
+
