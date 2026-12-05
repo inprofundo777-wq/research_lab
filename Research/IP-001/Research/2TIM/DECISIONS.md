@@ -159,3 +159,21 @@ Self-check, immutable readback. Handoff: **2TIM-D009 — Researcher: полны�
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 3 только по отдельному назначению Lead.
 
+---
+
+## 2TIM-D011 — Lead: полное назначение Researcher на Stage 3
+
+**05.12.2026 (Europe/Tallinn). STAGE 3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171 и Stage 2 ACCEPT [2TIM-D010](#2tim-d010--lead-accept-полного-stage-2-2-тимофею). Адресат: Researcher v0.1 / Package C; предварительная внутрикнижная Classification 2TIM, не Verification.
+
+**Inputs:** [rr-002](./rr-002_2TIM_Repetition_Stable_Evidence_Map.md) commit `d12ba19f936f0cee2edbf24aef1ed7ac0a5c232f` / blob `de5725460ec9a0efa0558c48b402be6122751d33`, **R2/S6/NB1/NM1**; rr-001 blob `ddf0dc334da01e19e22fb6f449f4030911ee55fc` (**14 U / 12 C / 7 Q**); прежние inputs pinned.
+
+**Target:** `Research/IP-001/Research/2TIM/rr-003_2TIM_Preliminary_Research_Groups.md`. Сформировать `2TIM-G001…` **PRELIMINARY / NOT VERIFIED** с доказуемой внутренней связью и границами. Не создавать автоматически группу на record и не предрешать число групп.
+
+Каждая группа: определение и критерии включения/исключения; R/S/NB/NM→U/C/loci evidence; сходства/различия и ближайшие исключения; subject/time/speech/evidence type; alternative; Q-влияние. Все **10 records** получают группу или отдельную disposition с причиной; полная матрица **14 U → group/separate/C/Q**, 12 C recoverable, judgments неизменны.
+
+**Контроль:** R001 избавление/сохранение — два occurrences, причем 4:17–18 один кластер; R002 судебная функция различает суд, награду, воздаяние и открытый референт; S records молитвы, формулы верности/познания/presence не объединять по одному титулу; NB001 God agency; NM001 язык сохранения без доказанной общей функции. Не повышать BORDERLINE/CONTEXTUAL частотой.
+
+Очередь Q001–Q007 обязательна: priority по влиянию, спорное решение, affected groups/records/U, CTX/LANG/TEXT evidence и условие допустимой открытости. Не проводить Verification; L-RES OPEN.
+
+Disclosure после D182/D183 и rr-003 1TIM; не переносить groups. Readback. Handoff: **2TIM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с группами, полной трассой, Q priorities и limits. Snapshot/passport только после ACCEPT Lead. Stage 4/synthesis/закрытие запрещены; defect → STOP.
+
