@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 05.12.2026 по D178: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; Stage 0 1TIM/2TIM/TIT принят тремя самостоятельными решениями, и Researcher назначена единая Stage 1-wave с тремя самостоятельными rr-001. Stage 1 AUTHORIZED / NOT SUBMITTED; Stage 2 не активирован. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
+**Состояние:** Сверено 05.12.2026 по D181: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; Stage 1 1TIM/2TIM/TIT принят тремя самостоятельными решениями, и Researcher назначена единая Stage 2-wave с тремя самостоятельными rr-002. Stage 2 AUTHORIZED / NOT SUBMITTED; Stage 3 не активирован. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -3259,4 +3259,51 @@ R/S/NB/NM, Repetition Mapping, groups, книжный/межкнижный вы�
 Совокупно **19/19 C → 25 U; 6 INCLUDE / 11 BORDERLINE / 5 CONTEXTUAL / 3 EXCLUDE; 13/13 Q OPEN / NOT VERIFIED**. Все U имеют обратную трассу, pinned RST evidence, attribution, время, речевую форму, тип, judgment, confidence и limitations. Цитаты сверены с source; namespace раздельны. Новых loci/Q, silent correction rr-000/source, R/S/NB/NM, groups или Verification нет.
 
 **RETURN / STOP / PARTIAL STOP не применяются.** L-RES остаётся OPEN. Три ACCEPT открывают Stage 2-wave по D171; настоящее решение ещё не является назначением Stage 2.
+
+---
+
+## IP-001-D181 — Lead: полное единое назначение Researcher на Stage 2-wave 1TIM/2TIM/TIT
+
+**05.12.2026 (Europe/Tallinn). STAGE 2 ×3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D171, три Stage 1 ACCEPT [D180](#ip-001-d180--lead-три-самостоятельных-stage-1-accept-1tim2timtit) и WAVE-OC-v0.1. Research Project Lead v0.1 / Package C; единая волна внутрикнижной Repetition and Boundary Mapping.
+
+**Адресат:** Researcher v0.1 / Package C. Один Stage 2-заход в порядке **1TIM → 2TIM → TIT**, с тремя самостоятельными evidence maps и без межкнижного сравнения.
+
+| Книга | Полное местное назначение | Input | Target |
+|---|---|---|---|
+| 1TIM | [1TIM-D008](./Research/1TIM/DECISIONS.md#1tim-d008--lead-полное-назначение-researcher-на-stage-2), commit `f5fd790ea90e7b5fdfb5aaf524da9160d0e76e3f`, blob `c78e74bc902a3629ffcd54b3a043a0c111238eba` | 6 U / 4 C / 3 Q | `Research/IP-001/Research/1TIM/rr-002_1TIM_Repetition_Stable_Evidence_Map.md` |
+| 2TIM | [2TIM-D008](./Research/2TIM/DECISIONS.md#2tim-d008--lead-полное-назначение-researcher-на-stage-2), commit `80e357dec10773f7e6e64ed8a3521ac4d39ff590`, blob `b0d8ab1f6a7de9f6398bdcdf4d389cb55c509d55` | 14 U / 12 C / 7 Q | `Research/IP-001/Research/2TIM/rr-002_2TIM_Repetition_Stable_Evidence_Map.md` |
+| TIT | [TIT-D008](./Research/TIT/DECISIONS.md#tit-d008--lead-полное-назначение-researcher-на-stage-2), commit `98f27127e2c290175150c8ff88803f9fb1ba7380`, blob `02f8c4ef3c2b1e337d18078c947293aa846e6b12` | 5 U / 3 C / 3 Q | `Research/IP-001/Research/TIT/rr-002_TIT_Repetition_Stable_Evidence_Map.md` |
+
+### BATCH-WAVE-S2-OC-v0.1
+
+Для каждой книги сравнить U только внутри её корпуса, без заранее заданного набора глаголов, групп или межкнижного шаблона. Различать:
+
+- **R** — доказанное существенное повторение;
+- **S** — сильное единичное evidence, сохраняемое без искусственного повтора;
+- **NB** — адресное отрицательное/ограничивающее evidence;
+- **NM** — материальное сходство, которое нельзя объединить.
+
+Число записей и наличие R не предрешать. Каждая запись должна иметь русское название/функцию, входящие U/C/Q, loci/anchors и достаточный локальный текст, аргумент связи или несведения, альтернативу и границу. Все 25 U получают явную диспозицию; все 19 C восстановимы через U; все 13 Q связаны и сохраняют OPEN / NOT VERIFIED. Дать полные матрицы U→R/S/NB/NM/отдельная диспозиция/C/Q с исходными judgments. Не менять Stage 1 judgments ради повторов и не считать перекрытия U независимыми occurrences автоматически.
+
+### Волновая изоляция
+
+Порядок **1TIM → 2TIM → TIT**. Перед следующей книгой раскрывать возникшую экспозицию от предыдущего rr-002, но не переносить его записи, названия, схемы или выводы. Нулевая или малая численность R допустима; сила evidence не измеряется частотой.
+
+Новый существенный locus или ошибка принятого U/C/source → отдельная датированная записка Lead; immutable inputs не переписывать. Внешние переводы, греческий, комментарии, эксперты и Verification/MV не активированы; L-RES OPEN.
+
+### Handoff
+
+Для каждой книги выполнить полный self-check и immutable readback, затем записать местный **D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами.
+
+После трёх D009 записать одну следующую свободную проектную запись:
+
+**Researcher: Stage 2-wave 1TIM/2TIM/TIT SUBMITTED / NOT ACCEPTED → Lead**, с тремя раздельными разделами. Lead отдельно вынесет ACCEPT / RETURN / STOP. Stage 3-wave возможна только после трёх ACCEPT либо письменного PARTIAL STOP.
+
+### STOP и границы
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения Lead, неполная U/C/Q матрица или смешение namespace → сохранить evidence и **STOP затронутой книги → Lead**.
+
+Stage 3–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не разрешены.
+
+**Ownership → Researcher: единая Stage 2-wave 1TIM → 2TIM → TIT → три SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D181.**
 
