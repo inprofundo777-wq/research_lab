@@ -3244,3 +3244,19 @@ Stage 2–4, Verification/MV/capability/P0, назначение оценщик�
 
 R/S/NB/NM, Repetition Mapping, groups, книжный/межкнижный вывод и внешняя Verification не выполнялись. **Статус:** три Stage 1 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждый output. Stage 2-wave не разрешена до трёх ACCEPT либо письменного PARTIAL STOP. **Ownership → Research Project Lead.**
 
+---
+
+## IP-001-D180 — Lead: три самостоятельных Stage 1 ACCEPT 1TIM/2TIM/TIT
+
+**05.12.2026 (Europe/Tallinn). Research Project Lead v0.1 / BATCH-WAVE-S1 review.** После сдачи [D179](#ip-001-d179--researcher-stage-1-wave-1tim2timtit-submitted-not-accepted--lead) проведены три раздельных review Primary Observation Contract v0.2.
+
+| Книга | C → U | Judgments I/B/C/E | Q | Решение |
+|---|---:|---:|---:|---|
+| 1TIM | 4/4 → 6 U | 2 / 2 / 1 / 1 | 3/3 OPEN | [1TIM-D007](./Research/1TIM/DECISIONS.md#1tim-d007--lead-accept-полного-stage-1-1-тимофею), commit `9538b0a40f2c8bb7ead2f5a6322b9330b0296350`, blob `d4eb2736e25f7cf618cabc623a10c9073aff4bf2` — **ACCEPT** |
+| 2TIM | 12/12 → 14 U | 4 / 7 / 2 / 1 | 7/7 OPEN | [2TIM-D007](./Research/2TIM/DECISIONS.md#2tim-d007--lead-accept-полного-stage-1-2-тимофею), commit `c6ae7ab10c7293d84d4b904216df2b056a541c93`, blob `0c5415db433280213de6a6655dbe6efc685f98ff` — **ACCEPT** |
+| TIT | 3/3 → 5 U | 0 / 2 / 2 / 1 | 3/3 OPEN | [TIT-D007](./Research/TIT/DECISIONS.md#tit-d007--lead-accept-полного-stage-1-титу), commit `bf99934b2b9aed6aeed1a3f72b405855cc6d1a24`, blob `db89d13ce5d398d5dc1c6e8939cd8caff4c36a24` — **ACCEPT** |
+
+Совокупно **19/19 C → 25 U; 6 INCLUDE / 11 BORDERLINE / 5 CONTEXTUAL / 3 EXCLUDE; 13/13 Q OPEN / NOT VERIFIED**. Все U имеют обратную трассу, pinned RST evidence, attribution, время, речевую форму, тип, judgment, confidence и limitations. Цитаты сверены с source; namespace раздельны. Новых loci/Q, silent correction rr-000/source, R/S/NB/NM, groups или Verification нет.
+
+**RETURN / STOP / PARTIAL STOP не применяются.** L-RES остаётся OPEN. Три ACCEPT открывают Stage 2-wave по D171; настоящее решение ещё не является назначением Stage 2.
+
