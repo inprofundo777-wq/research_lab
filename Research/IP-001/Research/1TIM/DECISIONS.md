@@ -105,3 +105,15 @@ Self-check: диспозиция 4/4 C, все U и 3 исходных Q, пря
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 2 не разрешён. Ownership → Lead.
 
+---
+
+## 1TIM-D007 — Lead: ACCEPT полного Stage 1 1 Тимофею
+
+**05.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 NOT YET ASSIGNED.** Проверены [1TIM-D006](#1tim-d006--researcher-полный-stage-1-submitted--not-accepted--lead) и [rr-001](./rr-001_1TIM_Primary_Observations.md), commit `1aae5456efc5fa8df4da16c0f36542b48844944e`, blob `503bb1c34ae8b15558ead514512b86e173339890`.
+
+Полная C→U диспозиция: **4/4 C → 6 U**; обратная U→C/Q трасса присутствует. Judgments: **2 INCLUDE / 2 BORDERLINE / 1 CONTEXTUAL / 1 EXCLUDE**. Все U содержат pinned RST evidence, субъект/ясность, время, речевую форму, тип, мотивированный judgment, confidence, альтернативу и limitation. Девять процитированных стиховых строк дословно совпадают с source. **3/3 Q OPEN / NOT VERIFIED**, происхождение и ресурс сохранены; новых loci, Q или коррекции rr-000/source нет.
+
+Различены прямые действия 1:12, форма благодати 1:14, показ долготерпения 1:16, роль посредника и предвознесенское самопредание 2:5–6, будущее явление и субъект 6:14–16. R/S/NB/NM, groups, выводы и Verification отсутствуют; disclosure волны достаточен, L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 только по отдельному назначению Lead.
+
