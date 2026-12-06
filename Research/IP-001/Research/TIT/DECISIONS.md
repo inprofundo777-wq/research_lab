@@ -195,3 +195,15 @@ Disclosure после D182/D183 и rr-003 1TIM/2TIM; groups не перенос�
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 4 и книжное закрытие не разрешены. Ownership → Lead.
 
+---
+
+## TIT-D013 — Lead: ACCEPT полного Stage 3 Титу
+
+**06.12.2026 (Europe/Tallinn). STAGE 3 ACCEPT / NOT VERIFIED / BOOK NOT CLOSED.** Проверены [TIT-D012](#tit-d012--researcher-полный-stage-3-submitted--not-accepted--lead) и [rr-003](./rr-003_TIT_Preliminary_Research_Groups.md), commit `d80a17e7eb8666c2caa067e00b909b79d3d37504`, blob `102bf45c7d32dec461303a0b8d5dc8cfb9ae6ebc`.
+
+Приняты **3 группы** и **1 separately preserved boundary**, PRELIMINARY / NOT VERIFIED: будущее явление славы; избавление/очищение как цели самопредания; границы attribution в формулах Спасителя и посредничества. Полностью диспонированы **6/6 records, 5/5 U, 3/3 C, 3/3 Q**. R0 и INCLUDE0 сохранены; Father/God, Christ и Spirit не слиты; NM не превращён в EXCLUDE.
+
+Очередь Q001–Q003 принята: **2 HIGH / 1 MEDIUM**, OPEN / NOT VERIFIED, с disputed decisions, влиянием и CTX/LANG/TEXT evidence. Новых loci/Q/corrections, Stage 4 или Verification нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 0–3 TIT приняты. Следующий gate — snapshot/смысловой паспорт Lead; Researcher остановлен.
+
