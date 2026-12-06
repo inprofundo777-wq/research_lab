@@ -3466,3 +3466,19 @@ Stage 4, Verification/MV/capability/P0, назначение оценщиков,
 
 Corrections, новые loci/Q, Stage 4, Verification/MV, synthesis и книжные выводы отсутствуют. L-RES OPEN. **Статус:** три Stage 3 SUBMITTED / NOT ACCEPTED. Lead должен отдельно ACCEPT / RETURN / STOP каждый output. Только после трёх ACCEPT Lead создаёт immutable snapshots/semantic passports и package handoff Owner; Researcher этого не делает по D184. **Ownership → Research Project Lead.**
 
+---
+
+## IP-001-D186 — Lead: три самостоятельных Stage 3 ACCEPT 1TIM/2TIM/TIT
+
+**06.12.2026 (Europe/Tallinn). Research Project Lead v0.1 / BATCH-WAVE-S3 review.** После сдачи [D185](#ip-001-d185--researcher-stage-3-wave-1tim2timtit-submitted-not-accepted--lead) проведены три раздельных review preliminary Classification и verification-needs queues.
+
+| Книга | Classification | Coverage / Q queue | Решение |
+|---|---|---|---|
+| 1TIM | 4 groups | 5 records / 6 U / 4 C / 3 Q; HIGH 3 | [1TIM-D013](./Research/1TIM/DECISIONS.md#1tim-d013--lead-accept-полного-stage-3-1-тимофею), commit `796f444cfde0196e7dfba79334fccae680c16785`, blob `8522d82becc82f4028a310a7d8825ef51571b671` — **ACCEPT** |
+| 2TIM | 6 groups + 2 boundaries | 10 records / 14 U / 12 C / 7 Q; HIGH 5 / MEDIUM 2 | [2TIM-D013](./Research/2TIM/DECISIONS.md#2tim-d013--lead-accept-полного-stage-3-2-тимофею), commit `27a0afe1de89b049c4ffb0a8d789fac1d6a2e711`, blob `146f3d9a4fb7f5bd08f885f12a3105e9fdee6fdb` — **ACCEPT** |
+| TIT | 3 groups + 1 boundary | 6 records / 5 U / 3 C / 3 Q; HIGH 2 / MEDIUM 1 | [TIT-D013](./Research/TIT/DECISIONS.md#tit-d013--lead-accept-полного-stage-3-титу), commit `8f78ef0b09c1bc18b1631218effe0afe8bc82806`, blob `5d62e51da43473df4459115e178a71f86ee89ae8` — **ACCEPT** |
+
+Совокупно приняты **13 groups + 3 separately preserved boundaries**, disposition **21/21 records, 25/25 U, 19/19 C, 13/13 Q OPEN / NOT VERIFIED**; очередь **HIGH 10 / MEDIUM 3**. Groups имеют definitions, inclusion/exclusion, evidence, differences, alternatives, subject/time/form/type и Q-impact. Judgments не менялись; NM/EXCLUDE не универсализированы. Verification, Stage 4 и межкнижный синтез отсутствуют.
+
+**RETURN / STOP / PARTIAL STOP не применяются.** Stage 0–3 всех трёх книг приняты; Researcher остановлен. Ownership остаётся Lead для трёх immutable snapshots/semantic passports и единого package handoff Owner.
+
