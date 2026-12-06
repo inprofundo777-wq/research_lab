@@ -3586,3 +3586,16 @@ Research Lab Director v0.1 поручается выполнить только 
 Один отчёт допустим только с **пятью самостоятельными evidence sections и пятью verdict**: PHM, 2PET, 2JHN, 3JHN, JUD — PASS / PASS WITH CONDITIONS / RETURN / BLOCK / ESCALATE. Общий дефект и его влияние на каждую книгу укажи отдельно. Не исследуй содержание посланий, не создавай candidates/rr-000, не закрывай C-SRC/C-EXP/C-SEQ/C-AUTH и не назначай Researcher. Результат запиши цельным отчётом и верни **Auditor → Director route check → Owner**, передав отчёт и шесть exact objects. Только Owner может принять/вернуть пять установок и дать местный C-AUTH evidence-only readiness.
 
 **Статус: DIRECTOR COMPATIBILITY CHECK COMPLETE / INDEPENDENT AUDIT ASSIGNED / NOT YET AUDITED / RESEARCH NOT AUTHORIZED. Одна ссылка для аудиторской ветки — настоящее D191.**
+
+
+---
+
+## IP-001-D192 — Auditor: независимый Installation Audit PHM/2PET/2JHN/3JHN/JUD завершён; handoff Director
+
+**06.12.2026 (Europe/Tallinn).** Research Auditor v0.1, Scoped Active / Package C / Installation Audit only. Назначение [D191](#ip-001-d191--director-совместимость-установки-phm2pet2jhn3jhnjud-назначение-независимого-installation-audit). В отчёте раскрыта независимость от создания шести объектов, их интеграции и Director check. Шесть exact commit/blob по D190–D191 проверены и перечислены в §2 отчёта.
+
+**[Цельный отчёт Installation Audit](https://github.com/inprofundo777-wq/research_lab/blob/43732f7c09f3fb1e66e07b4f57cc95c7b10d9d9e/Research/IP-001/Review/IP-001-PHM-2PET-2JHN-3JHN-JUD-Installation-Audit-v0.1.md)**, commit `43732f7c09f3fb1e66e07b4f57cc95c7b10d9d9e`, blob `54d9577a865befad84ee1cd3da576a215aaf5414`. Пять самостоятельных вердиктов: **PHM — PASS WITH CONDITIONS; 2PET — PASS WITH CONDITIONS; 2JHN — PASS WITH CONDITIONS; 3JHN — PASS WITH CONDITIONS; JUD — PASS WITH CONDITIONS.**
+
+Условия к каждому допуску приведены в §§3–4 отчёта. Lead подтверждает отдельный полный RST/readback, экспозицию и фактическую последовательность до отбора. Для 3JHN отдельно доказываются границы и полнота при различии 14/15. Для 2PET/JUD и 2JHN/3JHN отдельно раскрывается накопленное чтение с запретом переноса наблюдений. Будущее адресное назначение явно ограничивает C-AUTH этого handoff этапом readiness и требует положительного местного допуска каждой книги при PARTIAL STOP. Общий дефект останавливает весь затронутый объём.
+
+**Handoff → Director для route check, затем → Owner.** Director сверяет независимость, шесть exact objects и пять решений с условиями. Owner решает по каждой установке и отдельно по C-AUTH evidence-only readiness. Все C-AUTH / C-SRC / C-EXP / C-SEQ и L-RES остаются OPEN. Researcher, readiness и Stage 0 не активированы. Статус: **INSTALLATION AUDIT COMPLETE / FIVE CONDITIONAL VERDICTS / DIRECTOR ROUTE CHECK PENDING**.
