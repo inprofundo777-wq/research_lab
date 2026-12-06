@@ -208,3 +208,13 @@ Disclosure после D182/D183 и предыдущих Stage 3 outputs волн
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 0–3 1TIM приняты. Следующий gate Lead — immutable snapshot и смысловой паспорт; Researcher остановлен.
 
+
+---
+
+## 1TIM-D014 — Lead: snapshot Stage 0–3 и смысловой паспорт закреплены
+
+**06.12.2026 (Europe/Tallinn). SNAPSHOT PINNED / NOT VERIFIED / BOOK NOT CLOSED.** После [1TIM-D013](#1tim-d013--lead-accept-полного-stage-3-1-тимофею) создан самостоятельный immutable [snapshot и смысловой паспорт](./1TIM_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-06.md), commit `72870e67bae189c92a3a0573103224ba9f37cbf1`, blob `c1b8b5f179e158346388d6a2d0bdd35453b56582`.
+
+Snapshot закрепляет точные source/rr-000/rr-001/rr-002/rr-003 pins, принятые границы, disposition и очередь Q001–Q003. Он не превращает preliminary groups в verified actions и не закрывает L-RES.
+
+**Статус:** 1TIM Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED. Researcher остановлен. Следующий разрешённый шаг — единый package handoff Owner; Stage 4, Verification/MV и synthesis не активированы.
