@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 06.12.2026 по [IP-001-D192](./DECISIONS.md#ip-001-d192--auditor-независимый-installation-audit-phm2pet2jhn3jhnjud-завершён-handoff-director). Тринадцать книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 06.12.2026 по [IP-001-D193](./DECISIONS.md#ip-001-d193--director-route-check-installation-audit-5-handoff-owner). Тринадцать книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** пакет 1TIM/2TIM/TIT принят Owner до Stage 3 и поставлен на рабочую паузу по D189; 13 Q остаются OPEN / NOT VERIFIED. Для следующего пакета PHM/2PET/2JHN/3JHN/JUD Lead подготовил [общий Stage-Wave Installation ×5](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Stage-Wave-Installation-v0.1.md) и пять местных карточек. WAVE ×5 признана осуществимой с условиями: ориентировочно ≈139 стихов/7 глав, но пять самостоятельных source/readiness, outputs, readbacks и решений не сокращаются. Актуальный маршрут: **независимый Installation Audit завершён, пять отдельных PASS WITH CONDITIONS → Director route check → Owner решает по каждой установке и отдельно по C-AUTH evidence-only readiness**. Researcher, readiness и Stage 0 нового пакета не активированы.
+**Текущий gate:** пакет 1TIM/2TIM/TIT принят Owner до Stage 3 и на рабочей паузе по D189; 13 Q остаются OPEN / NOT VERIFIED. Для PHM/2PET/2JHN/3JHN/JUD независимый [Installation Audit](./Review/IP-001-PHM-2PET-2JHN-3JHN-JUD-Installation-Audit-v0.1.md) дал пять отдельных PASS WITH CONDITIONS; Director по D193 проверил маршрут и передал Owner шесть закреплённых объектов и отчёт. Следующий шаг — отдельное решение Owner по пяти установкам и C-AUTH только на evidence-only readiness. Researcher, readiness и Stage 0 нового пакета не активированы. D127 о границе 22 книг остаётся PROPOSED / NOT IN FORCE.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
