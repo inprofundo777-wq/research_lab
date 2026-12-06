@@ -3516,3 +3516,18 @@ Pins source и rr-000–rr-003 сохранены внутри каждого sn
 **Handoff:** Owner может принять пакет и поставить его на паузу, вернуть точный процедурный пробел либо отдельным будущим решением активировать verification-needs/resources или следующий пакет. Ничто не активируется автоматически.
 
 **Статус:** 1TIM/2TIM/TIT PACKAGE STAGE 0–3 COMPLETE / THREE SNAPSHOTS PINNED / OWNER DECISION. Researcher остановлен. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены. Ownership → Owner.
+
+
+---
+
+## IP-001-D189 — Owner: пакет 1TIM/2TIM/TIT принят до Stage 3 и поставлен на паузу; подготовить пять коротких посланий
+
+**06.12.2026 (Europe/Tallinn).** Owner рассмотрел [цельный handoff D188](#ip-001-d188--lead-цельный-пакет-1tim2timtit-stage-03-передан-owner) и [пакетный отчёт](./Reports/IP-001-1TIM-2TIM-TIT-Stage0-3-Package-Handoff-2026-12-06.md), commit `ae79947bf5d66fd1d96412da69a9e95d63345545`, blob `4b754bde4a0273a0f2ad6ed5439d169c10eb1ec8`. Три самостоятельных Stage 3 ACCEPT D186, три immutable snapshots D187 и их pins согласованы с handoff. **PACKAGE STAGE 0–3 ACCEPTED AS COMPLETED / WORKING PAUSE.** 1TIM, 2TIM и TIT приняты только в пределах собственных Stage 0–3. Все **13 Q OPEN / NOT VERIFIED** (HIGH 10 / MEDIUM 3), L-RES OPEN. Researcher остановлен; Stage 4, Verification/MV, книжное закрытие и межкнижный синтез не активированы. Дополнительного возврата этих Stage 0–3 сейчас не требуется.
+
+**Оставшийся охват:** действующая R1/A карта содержит 27 самостоятельных книг; Stage 0–3 приняты по 13; **14 книг не прошли этот цикл**: MAT, MRK, LUK, JHN; JAS, 1PET, 2PET, 1JHN, 2JHN, 3JHN, JUD; PHM, HEB, REV. В предложенной, но **не вступившей в силу** границе D127 (22 книги: Деяния + 21 послание) осталось 9 посланий. Ни широкий остаток, ни число принятых книг не означают, что эти книги прошли Verification или формальное книжное закрытие.
+
+**Следующий выбор Owner:** открыть только подготовку одной установки для **пяти небольших посланий PHM / 2PET / 2JHN / 3JHN / JUD** по [Director brief](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Five-Book-Director-Brief-v0.1.md), commit `413a3edce24d250e62e98a1084149c5f691c284d`, blob `101a29e02601a96b4b2696cfbd6393583b0bfdb7`. Ориентировочная суммарная длина — около **139 стихов** в семи главах, меньше завершённой тройки в 242 стиха, при пяти отдельных gates вместо трёх. Это оценка нагрузки до полного source/readback, не удостоверенный корпус. Выбор из действующего R1/A не вводит D127 в силу; R1 не устанавливает обязательной очереди запуска. Взаимная экспозиция 2PET/JUD и 2JHN/3JHN требует отдельного disclosure и запрета переноса наблюдений.
+
+**Адресное поручение Lead через Director:** подготовить общий лист Installation ×5 и пять местных карточек с применимыми версиями норм, независимыми targets, source/exposure gates и договором одного захода Researcher на каждый одинаковый этап пяти книг при пяти самостоятельных outputs/ACCEPT. Lead должен проверить осуществимость полной проверки пяти книг за волну и вернуть обоснованное разбиение, если полнота не удерживается. Далее Director compatibility check → независимый Installation Audit с пятью отдельными verdict → отдельное решение Owner о каждой установке и C-AUTH readiness. До этого Researcher, readiness и Stage 0 нового пакета **NOT ACTIVATED**. Следующий пакет не получает полномочие D171 автоматически. D127 остаётся PROPOSED / NOT IN FORCE.
+
+**Ownership → Research Project Lead для подготовки установки → Director/Auditor для проверки → Owner для решения о допуске. Одна ссылка Lead — настоящее D189.**
