@@ -3531,3 +3531,37 @@ Pins source и rr-000–rr-003 сохранены внутри каждого sn
 **Адресное поручение Lead через Director:** подготовить общий лист Installation ×5 и пять местных карточек с применимыми версиями норм, независимыми targets, source/exposure gates и договором одного захода Researcher на каждый одинаковый этап пяти книг при пяти самостоятельных outputs/ACCEPT. Lead должен проверить осуществимость полной проверки пяти книг за волну и вернуть обоснованное разбиение, если полнота не удерживается. Далее Director compatibility check → независимый Installation Audit с пятью отдельными verdict → отдельное решение Owner о каждой установке и C-AUTH readiness. До этого Researcher, readiness и Stage 0 нового пакета **NOT ACTIVATED**. Следующий пакет не получает полномочие D171 автоматически. D127 остаётся PROPOSED / NOT IN FORCE.
 
 **Ownership → Research Project Lead для подготовки установки → Director/Auditor для проверки → Owner для решения о допуске. Одна ссылка Lead — настоящее D189.**
+
+---
+
+## IP-001-D190 — Lead: установка PHM/2PET/2JHN/3JHN/JUD подготовлена; handoff Director
+
+**06.12.2026 (Europe/Tallinn). INSTALLATION ×5 PREPARED / NOT AUDITED / RESEARCH NOT AUTHORIZED.** Во исполнение Owner [D189](#ip-001-d189--owner-пакет-1tim2timtit-принят-до-stage-3-и-поставлен-на-паузу-подготовить-пять-коротких-посланий) и [Director brief](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Five-Book-Director-Brief-v0.1.md), commit `413a3edce24d250e62e98a1084149c5f691c284d`, blob `101a29e02601a96b4b2696cfbd6393583b0bfdb7`, Research Project Lead v0.1 подготовил шесть самостоятельных установочных объектов:
+
+| Объект | Commit | Blob |
+|---|---|---|
+| [Общий Stage-Wave Installation ×5](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Stage-Wave-Installation-v0.1.md) | `5ba6efe6004f256ebd5e8694c2a0698f42453126` | `4591f605f1f8ebe41d01ce93089d278eb7b328e5` |
+| [PHM card](./Planning/PHM-Local-Installation-Card-v0.1.md) | `6ee201f97d0c23869fd0753a469bcf4cc9ba32ac` | `b8ba5b7ebdfadf98abb4eddc3ea7aeaa9ec2b049` |
+| [2PET card](./Planning/2PET-Local-Installation-Card-v0.1.md) | `1d195e1a1bcf7782223f3f6c553265f361d193c8` | `1b0b991bb419d988367d5edfe5aa96c6136128a4` |
+| [2JHN card](./Planning/2JHN-Local-Installation-Card-v0.1.md) | `f75d3949b2e23b5ab5b58e9d46a5d21f63f7a3bf` | `7f964bc97a8cb93f1bb071808bdad67232b0010e` |
+| [3JHN card](./Planning/3JHN-Local-Installation-Card-v0.1.md) | `3a48b99700ba9ee0a7aa3b9469294707980c4274` | `6e339de8ad1d957cd2c3562cbbb8144d02ba00f7` |
+| [JUD card](./Planning/JUD-Local-Installation-Card-v0.1.md) | `b9e6370d64b3f85c1177093de939d62581e53c1b` | `0b53d01b1878c1d3a331eaff889e21f1ebd87c96` |
+
+### Feasibility и contract
+
+**Lead judgment: WAVE ×5 FEASIBLE WITH CONDITIONS.** Ориентировочная нагрузка ≈139 стихов/7 глав меньше завершённой тройки в 242 стиха; четыре корпуса одноглавые. Пять gates вместо трёх не снижают полноту: по каждой книге обязательны собственные source/readiness, namespace, rr-000–003, readback и ACCEPT/RETURN. При невозможности полного договора действует STOP, а не сокращение evidence. Следующая полная wave требует пяти ACCEPT либо письменного PARTIAL STOP с доказанной независимостью.
+
+Фиксированный порядок будущей работы: **PHM → 2PET → 2JHN → 3JHN → JUD**. До каждого отбора обновляется накопленная exposure; отдельно контролируются 2PET↔JUD и 2JHN↔3JHN. Спорная цифровая нумерация 3JHN — source gate, не исправляемый памятью. Числа стихов остаются design estimates до фактического полного source/readback.
+
+WAVE-OC-5-v0.1 организует одно адресное задание на одинаковый этап пяти книг, но не создаёт общего корпуса и не меняет R1/A или Protocol. D127 остаётся PROPOSED / NOT IN FORCE. Все **C-AUTH / C-SRC / C-EXP / C-SEQ OPEN** по каждой книге. L-RES OPEN.
+
+### Адресное поручение Director
+
+Research Lab Director v0.1 поручается выполнить только **compatibility and route check** шести закреплённых объектов относительно D189, R1/A, действующих норм и границ Installation. Проверить осуществимость WAVE ×5, раздельность corpus/targets/gates, exposure order, STOP/PARTIAL STOP и отсутствие скрытого изменения Protocol.
+
+Если совместимо, Director выдаёт полное назначение **отдельной независимой ветке Research Auditor v0.1 / Installation Audit only**. Auditor сначала подтверждает независимость от создания общего листа, пяти cards и Director check, затем проверяет шесть exact objects по §9 общего листа и выдаёт **пять раздельных verdict**; один отчёт допустим только с раздельными evidence/conditions для PHM, 2PET, 2JHN, 3JHN, JUD. Существенный общий defect раскрывается отдельно с влиянием на все verdict.
+
+Возврат Auditor → Director route check → Owner: принять/вернуть каждую установку и отдельно решить C-AUTH evidence-only readiness. До Owner gate **Researcher, readiness и Stage 0 NOT ACTIVATED**. Следующий пакет не наследует D171 authority. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие вне handoff.
+
+**Ownership → Director compatibility check → independent Installation Audit → Owner decision. Одна ссылка Director — настоящее D190.**
+
