@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 06.12.2026 по [IP-001-D189](./DECISIONS.md#ip-001-d189--owner-пакет-1tim2timtit-принят-до-stage-3-и-поставлен-на-паузу-подготовить-пять-коротких-посланий). Тринадцать книг прошли самостоятельные Stage 0–3. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 06.12.2026 по [IP-001-D190](./DECISIONS.md#ip-001-d190--lead-установка-phm2pet2jhn3jhnjud-подготовлена-handoff-director). Тринадцать книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** 1TIM/2TIM/TIT приняты Owner по D189 как завершённые в пределах Stage 0–3 и поставлены на рабочую паузу; все 13 Q OPEN / NOT VERIFIED. Из 27 книг действующей карты Stage 0–3 прошли 13, остаются 14. Открыта только подготовка установки следующего пакета пяти коротких посланий **PHM / 2PET / 2JHN / 3JHN / JUD** по [Director brief](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Five-Book-Director-Brief-v0.1.md). Researcher, readiness и Stage 0 новой пятёрки не активированы; нужен Director check, пять независимых Installation verdict и отдельное решение Owner. D127 о границе 22 книг остаётся PROPOSED / NOT IN FORCE.
+**Текущий gate:** пакет 1TIM/2TIM/TIT принят Owner до Stage 3 и поставлен на рабочую паузу по D189; 13 Q остаются OPEN / NOT VERIFIED. Для следующего пакета PHM/2PET/2JHN/3JHN/JUD Lead подготовил [общий Stage-Wave Installation ×5](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Stage-Wave-Installation-v0.1.md) и пять местных карточек. WAVE ×5 признана осуществимой с условиями: ориентировочно ≈139 стихов/7 глав, но пять самостоятельных source/readiness, outputs, readbacks и решений не сокращаются. Актуальный маршрут: **Director compatibility check → independent Installation Audit с пятью verdict → Owner decision по каждой установке и C-AUTH readiness**. Researcher, readiness и Stage 0 нового пакета не активированы.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
