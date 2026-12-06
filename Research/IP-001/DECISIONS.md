@@ -3482,3 +3482,19 @@ Corrections, новые loci/Q, Stage 4, Verification/MV, synthesis и книж�
 
 **RETURN / STOP / PARTIAL STOP не применяются.** Stage 0–3 всех трёх книг приняты; Researcher остановлен. Ownership остаётся Lead для трёх immutable snapshots/semantic passports и единого package handoff Owner.
 
+
+---
+
+## IP-001-D187 — Lead: три snapshots Stage 0–3 и смысловые паспорта закреплены
+
+**06.12.2026 (Europe/Tallinn). SNAPSHOTS PINNED / PACKAGE HANDOFF NEXT.** После трёх ACCEPT по [D186](#ip-001-d186--lead-три-самостоятельных-stage-3-accept-1tim2timtit) закреплены три самостоятельных immutable snapshot и смысловых паспорта.
+
+| Книга | Закреплённый snapshot | Состав самостоятельного прохода |
+|---|---|---|
+| 1TIM | [snapshot/passport](./Research/1TIM/1TIM_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-06.md), commit `72870e67bae189c92a3a0573103224ba9f37cbf1`, blob `c1b8b5f179e158346388d6a2d0bdd35453b56582`; [1TIM-D014](./Research/1TIM/DECISIONS.md#1tim-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 113 стихов; 4 C / 3 Q; 6 U; 5 Stage 2 records; 4 groups; Q HIGH 3 |
+| 2TIM | [snapshot/passport](./Research/2TIM/2TIM_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-06.md), commit `59caa0d37345d9517c3d08a30fb5e8efc0543302`, blob `39410de8c65ec56a329ffb7c260a466a12403297`; [2TIM-D014](./Research/2TIM/DECISIONS.md#2tim-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 83 стиха; 12 C / 7 Q; 14 U; 10 records; 6 groups + 2 boundaries; Q HIGH 5 / MEDIUM 2 |
+| TIT | [snapshot/passport](./Research/TIT/TIT_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-06.md), commit `b9cc20d81182e3d3aa3e1dfc6ce54255c4c7952e`, blob `2f493e6da72b50a10951cb05cf8e27b6a10e3112`; [TIT-D014](./Research/TIT/DECISIONS.md#tit-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 46 стихов; 3 C / 3 Q; 5 U; 6 records; 3 groups + 1 boundary; Q HIGH 2 / MEDIUM 1 |
+
+Pins source и rr-000–rr-003 сохранены внутри каждого snapshot. Совокупные числа допустимы только как административная сверка, не как межкнижный синтез. Все 13 Q остаются OPEN / NOT VERIFIED; L-RES остаётся OPEN по каждой книге.
+
+**Статус:** 1TIM/2TIM/TIT Stage 0–3 ACCEPT / SNAPSHOTS PINNED; NOT VERIFIED / BOOKS NOT CLOSED. Researcher остановлен. Ownership → Lead только для цельного package handoff Owner; Stage 4, Verification/MV, synthesis и новый пакет не активированы.
