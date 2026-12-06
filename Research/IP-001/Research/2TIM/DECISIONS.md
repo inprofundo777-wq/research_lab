@@ -194,3 +194,15 @@ Disclosure после D182/D183 и rr-003 1TIM; не переносить groups
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 4 и книжное закрытие не разрешены. Ownership → Lead.
 
+---
+
+## 2TIM-D013 — Lead: ACCEPT полного Stage 3 2 Тимофею
+
+**06.12.2026 (Europe/Tallinn). STAGE 3 ACCEPT / NOT VERIFIED / BOOK NOT CLOSED.** Проверены [2TIM-D012](#2tim-d012--researcher-полный-stage-3-submitted--not-accepted--lead) и [rr-003](./rr-003_2TIM_Preliminary_Research_Groups.md), commit `b2989defa22c65e3055d2b264aa6702bf98e09f1`, blob `510fae4eeefecaaaac1235865519a80fc3c37801`.
+
+Приняты **6 групп** и **2 separately preserved boundaries**, все PRELIMINARY / NOT VERIFIED: поддержка/избавление/сохранение Павла; будущий суд/награда/воздаяние; победа над смертью; дарование разумения в молитвенной форме; отношения взаимности/верности/знания; присутствие со духом Тимофея. Полностью диспонированы **10/10 records, 14/14 U, 12/12 C, 7/7 Q**; overlap 4:17–18 и judgments сохранены.
+
+Очередь Q001–Q007 принята: **5 HIGH / 2 MEDIUM**, OPEN / NOT VERIFIED, с точными affected groups/records/U, влиянием и CTX/LANG/TEXT evidence. Новых loci/Q/corrections, Stage 4 или Verification нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 0–3 2TIM приняты. Следующий gate — snapshot/смысловой паспорт Lead; Researcher остановлен.
+
