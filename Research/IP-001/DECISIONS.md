@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** Сверено 05.12.2026 по D184: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; Stage 2 1TIM/2TIM/TIT принят тремя самостоятельными решениями, и Researcher назначена единая Stage 3-wave с тремя самостоятельными rr-003. Stage 3 AUTHORIZED / NOT SUBMITTED; Stage 4 и Verification не активированы. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
+**Состояние:** Сверено 06.12.2026 по D188: пакет COL/1TH/2TH Stage 0–3 принят Owner и находится на рабочей паузе; пакет 1TIM/2TIM/TIT завершён в пределах Stage 0–3, три snapshots закреплены и цельный handoff передан Owner. Researcher остановлен; Stage 4, Verification/MV, synthesis и следующий пакет не активированы. Прежние паузы и D127 PROPOSED / NOT IN FORCE сохранены. Решения ниже append-only.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -3498,3 +3498,21 @@ Corrections, новые loci/Q, Stage 4, Verification/MV, synthesis и книж�
 Pins source и rr-000–rr-003 сохранены внутри каждого snapshot. Совокупные числа допустимы только как административная сверка, не как межкнижный синтез. Все 13 Q остаются OPEN / NOT VERIFIED; L-RES остаётся OPEN по каждой книге.
 
 **Статус:** 1TIM/2TIM/TIT Stage 0–3 ACCEPT / SNAPSHOTS PINNED; NOT VERIFIED / BOOKS NOT CLOSED. Researcher остановлен. Ownership → Lead только для цельного package handoff Owner; Stage 4, Verification/MV, synthesis и новый пакет не активированы.
+
+---
+
+## IP-001-D188 — Lead: цельный пакет 1TIM/2TIM/TIT Stage 0–3 передан Owner
+
+**06.12.2026 (Europe/Tallinn). PACKAGE COMPLETE / OWNER DECISION.** Во исполнение [D185](#ip-001-d185--researcher-stage-3-wave-1tim2timtit-submitted--not-accepted--lead) после трёх раздельных ACCEPT [D186](#ip-001-d186--lead-три-самостоятельных-stage-3-accept-1tim2timtit) и закрепления трёх snapshots [D187](#ip-001-d187--lead-три-snapshots-stage-03-и-смысловые-паспорта-закреплены) подготовлен и передан Owner единый [Stage 0–3 Package Handoff](./Reports/IP-001-1TIM-2TIM-TIT-Stage0-3-Package-Handoff-2026-12-06.md), commit `ae79947bf5d66fd1d96412da69a9e95d63345545`, blob `4b754bde4a0273a0f2ad6ed5439d169c10eb1ec8`.
+
+Пакет содержит три самостоятельных результата и точные immutable pins:
+
+- 1TIM snapshot: commit `72870e67bae189c92a3a0573103224ba9f37cbf1`, blob `c1b8b5f179e158346388d6a2d0bdd35453b56582`;
+- 2TIM snapshot: commit `59caa0d37345d9517c3d08a30fb5e8efc0543302`, blob `39410de8c65ec56a329ffb7c260a466a12403297`;
+- TIT snapshot: commit `b9cc20d81182e3d3aa3e1dfc6ce54255c4c7952e`, blob `2f493e6da72b50a10951cb05cf8e27b6a10e3112`.
+
+Административная сверка: 242 стиха; 19 C; 13 Q; 25 U; 21 Stage 2 records; 13 preliminary groups + 3 separately preserved boundaries; Verification queue HIGH 10 / MEDIUM 3. Эти суммы не являются межкнижным синтезом. Все 13 Q и L-RES по трём книгам остаются OPEN / NOT VERIFIED.
+
+**Handoff:** Owner может принять пакет и поставить его на паузу, вернуть точный процедурный пробел либо отдельным будущим решением активировать verification-needs/resources или следующий пакет. Ничто не активируется автоматически.
+
+**Статус:** 1TIM/2TIM/TIT PACKAGE STAGE 0–3 COMPLETE / THREE SNAPSHOTS PINNED / OWNER DECISION. Researcher остановлен. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены. Ownership → Owner.
