@@ -3645,3 +3645,123 @@ Researcher по каждой книге предъявляет полный не
 Исследователь сдаёт пять самостоятельных пар как **SUBMITTED / SELECTION NOT AUTHORIZED**. Lead по каждой книге сопоставляет сохранённый полный текст с источником и readback, проверяет disclosure и реальный порядок, затем отдельно ACCEPT/RETURN/STOP и документально решает C-SRC, C-EXP, C-SEQ и местный допуск. Один commit или проектный подсчёт стихов недостаточен. PARTIAL STOP допустим лишь при письменном указании затронутых книг и положительных местных допусках и независимости всех продолжаемых книг; общий дефект останавливает затронутый пакет.
 
 **Граница полномочия:** это решение разрешает только readiness. Stage 0–3 не активированы и условное полномочие Lead на их последовательное назначение **не выдано**; вопрос об этом — отдельное последующее решение Owner после предъявления местного readiness. D171 не переносится на этот пакет. Stage 4, Verification/MV, оценщики, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не разрешены; L-RES OPEN. D127 остаётся PROPOSED / NOT IN FORCE. **Статус: FIVE INSTALLATIONS ACCEPTED WITH CONDITIONS / READINESS ×5 AUTHORIZED FOR ASSIGNMENT / RESEARCHER NOT YET ASSIGNED / STAGE 0 CLOSED. Ownership → Research Project Lead. Одна ссылка Lead — настоящее D194.**
+
+ 
+---
+
+## IP-001-D195 — Lead: полное назначение Researcher на evidence-only readiness-wave PHM/2PET/2JHN/3JHN/JUD
+
+**06.12.2026 (Europe/Tallinn). READINESS ×5 AUTHORIZED / EVIDENCE-ONLY ASSIGNMENT ISSUED / STAGE 0 CLOSED.** Основание — Owner [D194](#ip-001-d194--owner-пять-установок-приняты-с-условиями-evidence-only-readiness-wave-разрешена), пять независимых Installation Audit verdict **PASS WITH CONDITIONS**, Director route check [D193](#ip-001-d193--director-route-check-installation-audit-5-handoff-owner) и принятый WAVE-OC-5-v0.1. Research Project Lead v0.1 / Package C; активные режимы — bounded Installation и Stage Coordination. Второстепенная роль не активирована.
+
+**Адресат:** Researcher v0.1 / Package C, одна действующая либо адресно восстановленная ветка. Выполнить один evidence-only readiness-заход в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**, сохраняя пять самостоятельных корпусов, каталогов, sources, disclosures, immutable pins, readbacks и handoff. Это не Corpus Mapping, не предметная Verification и не разрешение Stage 0–3.
+
+### 1. Role Configuration Lock и authority
+
+- **Primary Role:** Researcher.
+- **Role Version:** v0.1, Scoped Active только в пределах настоящего bounded assignment.
+- **Package:** C.
+- **Secondary Role:** не активирована.
+- **Mode:** evidence-only readiness / pre-selection corpus and exposure preparation.
+- **Branch:** текущая проектная ветка `main` либо адресно восстановленная рабочая ветка с возвратом результата в `main`; фактическую ветку и порядок коммитов раскрыть.
+- **Protocol / contract:** действующие R1/A, Methodology v0.4, Protocol v0.2 + принятое дополнение, Criteria v0.2, Installation Standard, Researcher v0.1 и WAVE-OC-5-v0.1 в узком объёме readiness.
+- **Authority envelope:** получить, сохранить и проверить полный Синодальный source и составить readiness/disclosure каждой книги; записать пять сдач как SUBMITTED / SELECTION NOT AUTHORIZED. Отбор и исследовательские judgments запрещены.
+- **Return route:** Researcher → Research Project Lead для пяти отдельных readiness decisions; конфликт нормы/authority → Lead → Director/Owner.
+- **Output Contract:** десять самостоятельных файлов по §3, пять immutable readbacks и одна проектная сдача с пятью раздельными разделами.
+- **Ownership:** передаётся Researcher только на настоящий readiness-output и возвращается Lead после сдачи либо STOP.
+
+**C-AUTH-PHM / C-AUTH-2PET / C-AUTH-2JHN / C-AUTH-3JHN / C-AUTH-JUD CLOSED только для evidence-only readiness.**  
+**C-SRC / C-EXP / C-SEQ каждой книги OPEN** до отдельного письменного решения Lead. Исследователь не может закрыть их самостоятельно. D171 не переносится на этот пакет; перспективного полномочия Stage 0–3 нет.
+
+### 2. Exact inputs
+
+- [Owner D194](#ip-001-d194--owner-пять-установок-приняты-с-условиями-evidence-only-readiness-wave-разрешена);
+- [общий Stage-Wave Installation ×5 / WAVE-OC-5-v0.1](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Stage-Wave-Installation-v0.1.md), commit `5ba6efe6004f256ebd5e8694c2a0698f42453126`, blob `4591f605f1f8ebe41d01ce93089d278eb7b328e5`;
+- [PHM card](./Planning/PHM-Local-Installation-Card-v0.1.md), commit `6ee201f97d0c23869fd0753a469bcf4cc9ba32ac`, blob `b8ba5b7ebdfadf98abb4eddc3ea7aeaa9ec2b049`;
+- [2PET card](./Planning/2PET-Local-Installation-Card-v0.1.md), commit `1d195e1a1bcf7782223f3f6c553265f361d193c8`, blob `1b0b991bb419d988367d5edfe5aa96c6136128a4`;
+- [2JHN card](./Planning/2JHN-Local-Installation-Card-v0.1.md), commit `f75d3949b2e23b5ab5b58e9d46a5d21f63f7a3bf`, blob `7f964bc97a8cb93f1bb071808bdad67232b0010e`;
+- [3JHN card](./Planning/3JHN-Local-Installation-Card-v0.1.md), commit `3a48b99700ba9ee0a7aa3b9469294707980c4274`, blob `6e339de8ad1d957cd2c3562cbbb8144d02ba00f7`;
+- [JUD card](./Planning/JUD-Local-Installation-Card-v0.1.md), commit `b9e6370d64b3f85c1177093de939d62581e53c1b`, blob `0b53d01b1878c1d3a331eaff889e21f1ebd87c96`;
+- [Installation Audit ×5](./Review/IP-001-PHM-2PET-2JHN-3JHN-JUD-Installation-Audit-v0.1.md), commit `43732f7c09f3fb1e66e07b4f57cc95c7b10d9d9e`, blob `54d9577a865befad84ee1cd3da576a215aaf5414`;
+- Director [D191](#ip-001-d191--director-совместимость-установки-phm2pet2jhn3jhnjud-назначение-независимого-installation-audit) / [D193](#ip-001-d193--director-route-check-installation-audit-5-handoff-owner), общий R1/A и D029, действующие D078, Constitution v0.2, Methodology v0.4, Protocol v0.2 с дополнением, Installation Standard и Researcher v0.1.
+
+Exact pins D190–D194 остаются неизменными. Изменённый input не подменяется молча и требует STOP затронутого объёма.
+
+### 3. Инвентаризация поколений и десять обязательных targets
+
+До назначения проверено текущее дерево `main` только по именам и путям, без открытия возможного старого содержимого как ключа. Для кодов PHM/2PET/2JHN/3JHN/JUD обнаружены только пять local cards, общий Installation, Director brief и Audit. Каталоги `Research/IP-001/Research/PHM`, `2PET`, `2JHN`, `3JHN`, `JUD`, а также source/readiness/rr-файлы этих кодов отсутствуют; конфликт поколений или альтернативных canonical targets по текущему дереву не выявлен. Это не доказывает отсутствие прежних чатов, внешних файлов, памяти или исторических keys; Researcher раскрывает их отдельно, не открывая старое содержимое ради поиска свежести.
+
+| Порядок | Корпус | Полный source | Readiness / disclosure |
+|---|---|---|---|
+| 1 | Филимону 1 | `Research/IP-001/Research/PHM/source_PHM_RST_<actual-date>.md` | `Research/IP-001/Planning/PHM-Readiness-<actual-date>.md` |
+| 2 | 2 Петра 1–3 | `Research/IP-001/Research/2PET/source_2PET_RST_<actual-date>.md` | `Research/IP-001/Planning/2PET-Readiness-<actual-date>.md` |
+| 3 | 2 Иоанна 1 | `Research/IP-001/Research/2JHN/source_2JHN_RST_<actual-date>.md` | `Research/IP-001/Planning/2JHN-Readiness-<actual-date>.md` |
+| 4 | 3 Иоанна 1 | `Research/IP-001/Research/3JHN/source_3JHN_RST_<actual-date>.md` | `Research/IP-001/Planning/3JHN-Readiness-<actual-date>.md` |
+| 5 | Иуды 1 | `Research/IP-001/Research/JUD/source_JUD_RST_<actual-date>.md` | `Research/IP-001/Planning/JUD-Readiness-<actual-date>.md` |
+
+`<actual-date>` — фактическая дата получения соответствующего source/disclosure. Нельзя объединять книги в общий source, readiness, каталог или decision. Минимальные каталоги создаются только для этих targets; никакие `rr-000`–`rr-003` сейчас не создаются.
+
+### 4. Общее задание Researcher: только evidence-only readiness
+
+Для **каждой книги отдельно**:
+
+1. До чтения зафиксировать local Lock и инвентаризацию доступных прежних чатов, файлов, карт, loci, research decisions и keys по имени/происхождению. Не открывать старый содержательный output ради доказательства свежести. Если конкретный старый ключ уже известен или неизбежно открыт, описать его и **STOP затронутой книги → Lead**.
+2. Получить полный непрерывный Синодальный текст всех названных глав из идентифицированного носителя. Зафиксировать носитель, URL/способ получения, обозначение перевода, известную редакцию либо честное `UNKNOWN`, дату и время доступа.
+3. Сохранить фактическую нумерацию и словесные границы; подтвердить число глав, число стихов по каждой главе, общий итог, начало и конец каждой главы, порядок, отсутствие пропусков, дублей, перестановок и усечения. Проектные counts и память не являются доказательством.
+4. Не смешивать с source навигацию, краткие содержания, примечания, параллели, варианты переводов и комментарии. Всё видимое на носителе раскрыть в readiness как экспозицию.
+5. Создать отдельный source, получить его целиком обратно по immutable commit, проверить строковое тождество и передать commit/blob вместе с измеримым readback: Unicode-символы, UTF-8 bytes, строки и стиховые строки.
+6. **До любого отбора** создать отдельный датированный readiness/disclosure. Различить установленный факт, неизвестность и непроверенную историю. Раскрыть прежнюю библейскую знакомость, чаты/файлы/карты/loci/keys, общую память IP-001, узнаваемые подсказки local card, новое полное чтение, видимые редакционные элементы, фактическое знание других книг и накопленную экспозицию внутри этой волны. Абсолютную слепоту не заявлять.
+7. Полностью прочитать обратно оба файла и передать exact pins. Фактический порядок чтения, получения и коммитов записать раздельно, если они различаются.
+8. Установочные формулировки использовать только как guardrails различения субъектов, времени, речевых форм и evidence types. Они не являются готовыми loci, кандидатами, основаниями отсева, judgments или списком Q.
+
+### 5. Местные условия пяти книг
+
+- **PHM:** подтвердить полный текст 1/1 и конечную словесную границу; раскрыть прежнее знание сюжета Онисима, ходатайства, молитвенных и благословительных формул. PHM должна быть первым фактическим содержательным чтением волны. Знакомая формула не разрешает отбор.
+- **2PET:** подтвердить все 3/3 главы и их непрерывность. Раскрыть предшествующее чтение PHM, прежнее знание JUD и всё фактически увиденное по JUD, если оно уже прочитано/известно. Сходство 2PET/JUD не переносит loci, субъектов, атрибуцию или judgments.
+- **2JHN:** подтвердить полный текст 1/1; раскрыть PHM/2PET и фактическое знание 3JHN. Формулировки карточки о человеческих повелениях не предрешают будущую disposition и не исключают пограничное или отрицательное evidence.
+- **3JHN:** закрепить полный завершающий текст главы. При различии нумерации **14/15** документировать оба воспроизводимых счёта/носителя настолько, насколько это нужно для границ, и установить, отличается ли только разбивка или состав текста. Содержательная текстологическая Verification не проводится. Если полнота конца или тождество состава не установлены, **STOP 3JHN**. Отдельно раскрыть уже прочитанное и известные решения по 2JHN.
+- **JUD:** подтвердить полный текст 1/1; раскрыть всю предшествующую wave-экспозицию и адресно 2PET. Формулы и решения 2PET не являются evidence JUD. На readiness не создавать Q и не разрешать атрибуцию или переводческую зависимость.
+
+Фактическая последовательность должна быть **PHM → 2PET → 2JHN → 3JHN → JUD**. Перед каждой следующей книгой disclosure включает уже прочитанные книги и известные решения. Если техническое пакетное получение создаёт более раннюю экспозицию к последующей книге, скрывать или нормализовать её нельзя: записать точную хронологию и вернуть C-SEQ Lead.
+
+### 6. Что запрещено
+
+На readiness нельзя создавать или предварительно составлять:
+
+- PHM-C/Q, 2PET-C/Q, 2JHN-C/Q, 3JHN-C/Q, JUD-C/Q;
+- U и INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments;
+- R/S/NB/NM, группы, сравнительную карту, синтез или книжный вывод;
+- `rr-000` либо любой Stage 0–3 output;
+- предметную CTX/LANG/TEXT Verification, назначение оценщиков или закрытие L-RES;
+- решение ACCEPT, закрытие C-SRC/C-EXP/C-SEQ или самостоятельный допуск к отбору.
+
+Не перечитывать результаты соседних книг как содержательный ключ и не переносить namespace, loci, evidence или схему. Нельзя начинать Stage 0 на основании D194 или D195.
+
+### 7. Handoff Researcher → Lead
+
+После готовности пяти самостоятельных пар Researcher записывает в проектный журнал следующую свободную запись:
+
+**Researcher: readiness-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / SELECTION NOT AUTHORIZED → Lead.**
+
+В записи должны быть **пять раздельных разделов**, каждый с:
+
+- source и readiness commit/blob;
+- фактическим носителем, URL/способом, датой/временем и переводом/редакцией либо UNKNOWN;
+- главами, стихами по главам, общим итогом и словесными границами;
+- результатами полноты, непрерывности и immutable readback;
+- disclosure прежней, установочной и возникшей в волне экспозиции;
+- точной хронологией чтения/получения/коммитов;
+- неизвестным, ограничениями, STOP или его отсутствием.
+
+Для 3JHN отдельно передать доказательство полноты завершающего текста и диспозицию 14/15. Для пар 2PET/JUD и 2JHN/3JHN отдельно указать, что было прочитано и какие решения были известны до readiness каждой книги.
+
+Lead затем сопоставляет каждый сохранённый полный текст с носителем и readback, проверяет disclosure и реальный порядок и выносит **пять самостоятельных ACCEPT / RETURN / STOP**, отдельно диспонируя C-SRC/C-EXP/C-SEQ. Один успешный source, один commit или общий self-check не доказывает готовность остальных.
+
+### 8. STOP / PARTIAL STOP и границы
+
+Недоступная или неполная глава, разрыв/дубль/усечение, неидентифицированный корпус, недоказанный readback, смена носителя без раскрытия, конкретный существенный старый key, неконтролируемая экспозиция, перенос наблюдений, смешение files/namespaces, конфликт exact input, нормы или authority → сохранить evidence и **STOP затронутой книги → Lead**.
+
+Researcher не объявляет PARTIAL STOP и не переходит самовольно к следующему исследовательскому этапу. Lead может письменно локализовать дефект и определить допустимый состав продолжения readiness только с положительным местным основанием независимости каждой продолжаемой книги. Общий дефект authority, нормы, ветки, source method, изоляции или прослеживаемости останавливает весь затронутый объём.
+
+После readiness даже пять ACCEPT **не открывают Stage 0 автоматически**: D194 не выдал условного полномочия Stage 0–3. Lead возвращает Owner пять местных решений и запрашивает отдельное решение о будущем маршруте. Stage 0–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не активированы. L-RES CTX/LANG/TEXT остаётся OPEN. D127 остаётся PROPOSED / NOT IN FORCE.
+
+**Статус: READINESS ×5 ASSIGNED / RESEARCHER MAY BEGIN EVIDENCE-ONLY READINESS / SELECTION AND STAGE 0 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / SELECTION NOT AUTHORIZED → Lead. Одна ссылка Researcher — настоящее D195.**
