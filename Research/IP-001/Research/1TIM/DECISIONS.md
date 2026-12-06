@@ -196,3 +196,15 @@ Disclosure после D182/D183 и предыдущих Stage 3 outputs волн
 
 **Статус: SUBMITTED / NOT ACCEPTED.** Stage 4 и книжное закрытие не разрешены. Ownership → Lead.
 
+---
+
+## 1TIM-D013 — Lead: ACCEPT полного Stage 3 1 Тимофею
+
+**06.12.2026 (Europe/Tallinn). STAGE 3 ACCEPT / NOT VERIFIED / BOOK NOT CLOSED.** Проверены [1TIM-D012](#1tim-d012--researcher-полный-stage-3-submitted--not-accepted--lead) и [rr-003](./rr-003_1TIM_Preliminary_Research_Groups.md), commit `6d63305da85dc6726e102c0b212177f0c3e07513`, blob `16f9cc96b0f477b76826c374136ebdfa8bc5a00f`.
+
+Приняты **4 группы PRELIMINARY / NOT VERIFIED**: действия Христа в истории Павла; посредническая роль и временная граница; будущее явление при открытом агенте; границы direct attribution в опыте Павла. Все **5/5 Stage 2 records, 6/6 U, 4/4 C и 3/3 Q** имеют disposition; judgments сохранены, NM/EXCLUDE не универсализированы. Для групп даны definition, inclusion/exclusion, records/U/C/loci, evidence, differences, subject/time/form/type, competing explanation и Q-impact.
+
+Очередь Q001–Q003 принята: **3 HIGH**, все OPEN / NOT VERIFIED, с disputed decision, influence, CTX/LANG/TEXT evidence и условиями допустимой открытости. Новых loci/Q/corrections, Stage 4 или Verification нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 0–3 1TIM приняты. Следующий gate Lead — immutable snapshot и смысловой паспорт; Researcher остановлен.
+
