@@ -206,3 +206,13 @@ Disclosure после D182/D183 и rr-003 1TIM; не переносить groups
 
 **Verdict: ACCEPT. RETURN/STOP не применяются.** Stage 0–3 2TIM приняты. Следующий gate — snapshot/смысловой паспорт Lead; Researcher остановлен.
 
+
+---
+
+## 2TIM-D014 — Lead: snapshot Stage 0–3 и смысловой паспорт закреплены
+
+**06.12.2026 (Europe/Tallinn). SNAPSHOT PINNED / NOT VERIFIED / BOOK NOT CLOSED.** После [2TIM-D013](#2tim-d013--lead-accept-полного-stage-3-2-тимофею) создан самостоятельный immutable [snapshot и смысловой паспорт](./2TIM_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-06.md), commit `59caa0d37345d9517c3d08a30fb5e8efc0543302`, blob `39410de8c65ec56a329ffb7c260a466a12403297`.
+
+Snapshot закрепляет точные source/rr-000/rr-001/rr-002/rr-003 pins, принятые группы и boundaries, disposition и очередь Q001–Q007. Он не превращает preliminary groups в verified actions и не закрывает L-RES.
+
+**Статус:** 2TIM Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED. Researcher остановлен. Следующий разрешённый шаг — единый package handoff Owner; Stage 4, Verification/MV и synthesis не активированы.
