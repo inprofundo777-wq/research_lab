@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 06.12.2026 по [IP-001-D193](./DECISIONS.md#ip-001-d193--director-route-check-installation-audit-5-handoff-owner). Тринадцать книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 06.12.2026 по [IP-001-D194](./DECISIONS.md#ip-001-d194--owner-пять-установок-приняты-с-условиями-evidence-only-readiness-wave-разрешена). Тринадцать книг прошли самостоятельные Stage 0–3 и находятся на рабочих паузах. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** пакет 1TIM/2TIM/TIT принят Owner до Stage 3 и на рабочей паузе по D189; 13 Q остаются OPEN / NOT VERIFIED. Для PHM/2PET/2JHN/3JHN/JUD независимый [Installation Audit](./Review/IP-001-PHM-2PET-2JHN-3JHN-JUD-Installation-Audit-v0.1.md) дал пять отдельных PASS WITH CONDITIONS; Director по D193 проверил маршрут и передал Owner шесть закреплённых объектов и отчёт. Следующий шаг — отдельное решение Owner по пяти установкам и C-AUTH только на evidence-only readiness. Researcher, readiness и Stage 0 нового пакета не активированы. D127 о границе 22 книг остаётся PROPOSED / NOT IN FORCE.
+**Текущий gate:** PHM/2PET/2JHN/3JHN/JUD — пять местных Installation ACCEPT WITH CONDITIONS по D194; Owner отдельно разрешил Lead назначить одну evidence-only readiness-wave ×5. C-SRC/C-EXP/C-SEQ по каждой книге остаются OPEN; Researcher ещё не назначен, Stage 0–3 не активированы. После сдачи пяти source/readiness Lead принимает или возвращает каждую книгу отдельно; условное полномочие на Stage 0–3 требует отдельного решения Owner. Пакеты COL/1TH/2TH и 1TIM/2TIM/TIT остаются на рабочих паузах. D127 о границе 22 книг остаётся PROPOSED / NOT IN FORCE.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
