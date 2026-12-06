@@ -1,8 +1,8 @@
 # IP-001 — действия воскресшего Христа
 
-**Сверено:** 06.12.2026 по [IP-001-D188](./DECISIONS.md#ip-001-d188--lead-цельный-пакет-1tim2timtit-stage-03-передан-owner). Тринадцать книг прошли самостоятельные Stage 0–3. Ни одна книга не прошла Verification или формальное книжное закрытие.
+**Сверено:** 06.12.2026 по [IP-001-D189](./DECISIONS.md#ip-001-d189--owner-пакет-1tim2timtit-принят-до-stage-3-и-поставлен-на-паузу-подготовить-пять-коротких-посланий). Тринадцать книг прошли самостоятельные Stage 0–3. Ни одна книга не прошла Verification или формальное книжное закрытие.
 
-**Текущий gate:** [пакет COL/1TH/2TH](./Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner и находится на рабочей паузе. По 1TIM/2TIM/TIT проведены три самостоятельных Stage 3 review с ACCEPT, закреплены три [immutable snapshots](./DECISIONS.md#ip-001-d187--lead-три-snapshots-stage-03-и-смысловые-паспорта-закреплены), и единый [Stage 0–3 package handoff](./Reports/IP-001-1TIM-2TIM-TIT-Stage0-3-Package-Handoff-2026-12-06.md) передан Owner. Все 13 Q остаются OPEN / NOT VERIFIED; Researcher остановлен. Решение Owner ожидается; Verification, Stage 4, synthesis и следующий пакет не активированы.
+**Текущий gate:** 1TIM/2TIM/TIT приняты Owner по D189 как завершённые в пределах Stage 0–3 и поставлены на рабочую паузу; все 13 Q OPEN / NOT VERIFIED. Из 27 книг действующей карты Stage 0–3 прошли 13, остаются 14. Открыта только подготовка установки следующего пакета пяти коротких посланий **PHM / 2PET / 2JHN / 3JHN / JUD** по [Director brief](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Five-Book-Director-Brief-v0.1.md). Researcher, readiness и Stage 0 новой пятёрки не активированы; нужен Director check, пять независимых Installation verdict и отдельное решение Owner. D127 о границе 22 книг остаётся PROPOSED / NOT IN FORCE.
 
 **Журнал проекта:** [DECISIONS.md](./DECISIONS.md). **Навигационное правило:** [журналы решений](../../Processes/Documentation_and_Decision_Records.md).
 
