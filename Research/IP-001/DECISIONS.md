@@ -3891,3 +3891,29 @@ Researcher не объявляет PARTIAL STOP и не переходит са�
 До решения Owner Researcher остановлен. Stage 0–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не активированы. L-RES остаётся OPEN. D127 остаётся PROPOSED / NOT IN FORCE.
 
 **Статус: FIVE READINESS ACCEPT / C-SRC-C-EXP-C-SEQ CLOSED PER BOOK / STAGE 0 CLOSED / OWNERSHIP → OWNER. Одна ссылка Owner — настоящее D197.**
+
+ 
+---
+
+## IP-001-D198 — Owner: readiness-пакет ×5 принят; разрешён последовательный Stage 0–3 wave-route
+
+**07.12.2026 (Europe/Tallinn).** Owner принял [D197 — пять самостоятельных readiness ACCEPT](#ip-001-d197--lead-пять-readiness-accept-phm2pet2jhn3jhnjud-handoff-owner) и подтвердил действующее операционное правило: если завершённый gate принят без RETURN/STOP, существенной переделки и реальной развилки Owner, Lead закрывает текущий пакет и сразу открывает следующий допустимый пакет; к Owner возвращаются только материальные выборы между альтернативами с объяснением цены и значения решения.
+
+**Решение Owner:** принять readiness-пакет PHM/2PET/2JHN/3JHN/JUD и разрешить Research Project Lead v0.1 / Package C последовательно назначать единые wave-задания Stage 0, Stage 1, Stage 2 и Stage 3 без дополнительной остановки у Owner между этапами, но только после пяти самостоятельных местных ACCEPT соответствующего предыдущего этапа.
+
+### Условия полномочия
+
+1. На каждом этапе сохраняются пять самостоятельных корпусов, namespaces, files, evidence traces, readbacks, handoff и Lead decisions.
+2. Один заход Researcher допустим только для одинакового этапа в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**.
+3. Следующий полный wave-stage открывается автоматически после пяти ACCEPT. При локальном RETURN/STOP Lead письменно определяет область дефекта; продолжение остальных допустимо только через доказанный PARTIAL STOP и положительный местный допуск каждой продолжаемой книги.
+4. Общий authority/norm/source method/exposure/traceability defect останавливает весь затронутый объём.
+5. Перед каждым новым этапом обновляется disclosure накопленной экспозиции; 2PET/JUD и 2JHN/3JHN не служат evidence или шаблоном друг для друга.
+6. Lead не обязан возвращать Owner формальный gate без альтернатив. Owner получает вопрос только при изменении scope/ресурса/архитектуры, конфликте норм, материальной развилке, необходимости выбрать между маршрутами или перед Stage 4/Verification/межкнижным синтезом/книжным закрытием.
+
+### Немедленный следующий шаг
+
+Пять readiness ACCEPT и закрытые C-SRC/C-EXP/C-SEQ разрешают Lead немедленно подготовить и записать одно полное назначение Researcher на **Stage 0-wave ×5** с пятью самостоятельными rr-000 и местными assignments. После пяти Stage 0 ACCEPT Lead сразу назначает Stage 1-wave; аналогично Stage 2 и Stage 3. После пяти Stage 3 ACCEPT Lead создаёт пять immutable snapshots/semantic passports и один package handoff Owner, если до этого не возникнет материальной развилки.
+
+Stage 4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, окончательное книжное закрытие и следующий корпусный пакет этим решением не разрешены. L-RES остаётся OPEN. D127 остаётся PROPOSED / NOT IN FORCE.
+
+**Статус: READINESS PACKAGE ×5 ACCEPTED / CONDITIONAL STAGE 0–3 WAVE AUTHORITY GRANTED / STAGE 0 READY FOR LEAD ASSIGNMENT. Ownership → Research Project Lead.**
