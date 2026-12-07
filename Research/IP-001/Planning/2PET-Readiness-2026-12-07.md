@@ -1,7 +1,7 @@
 # 2PET — evidence-only readiness / disclosure
 
 **Дата:** 07.12.2026 (Europe/Tallinn)  
-**Lock:** 08:27 EET, непосредственно перед содержательным чтением 2PET.  
+**Lock:** 08:17 EET, непосредственно перед содержательным чтением 2PET.  
 **Роль:** Researcher v0.1 / Package C  
 **Основание:** IP-001-D195; readiness only.  
 **Статус:** SUBMITTED / SELECTION NOT AUTHORIZED.
@@ -12,9 +12,9 @@
 - WAVE-OC-5 commit `5ba6efe6004f256ebd5e8694c2a0698f42453126`, blob `4591f605f1f8ebe41d01ce93089d278eb7b328e5`.
 - 2PET card commit `1d195e1a1bcf7782223f3f6c553265f361d193c8`, blob `1b0b991bb419d988367d5edfe5aa96c6136128a4`.
 - Audit ×5 commit `43732f7c09f3fb1e66e07b4f57cc95c7b10d9d9e`, blob `54d9577a865befad84ee1cd3da576a215aaf5414`.
-- [`source_2PET_RST_2026-12-07.md`](../Research/2PET/source_2PET_RST_2026-12-07.md), commit `a91ac66c96929973c50860fea46bc74f8778ce58`, blob `2c7fc7a62c7026f784aa8e8d200b56fac7b44e87`.
+- [`source_2PET_RST_2026-12-07.md`](../Research/2PET/source_2PET_RST_2026-12-07.md), commit `71436bd3c3396ef60ceaa83dc784a57eabf795e2`, blob `137568b950120257f4e59ba1cf472ddb17131999`.
 
-Носитель: bible.by, https://bible.by/syn/47/1/ ; https://bible.by/syn/47/2/ ; https://bible.by/syn/47/3/, SYN/RST; доступ 07.12.2026 08:27 EET. Точная цифровая редакция UNKNOWN.
+Носитель: bible.by, https://bible.by/syn/47/1/ ; https://bible.by/syn/47/2/ ; https://bible.by/syn/47/3/, SYN/RST; доступ 07.12.2026 08:17 EET. Точная цифровая редакция UNKNOWN.
 
 Проверено: 3/3 главы, 61/61 стих (21 + 22 + 18), границы 1:1–3:18; без пропусков, дублей, перестановок и усечения. Source readback: 8 514 Unicode-символов, 15 026 UTF-8 bytes, 95 строк, 61 стиховая строка.
 
