@@ -4358,3 +4358,20 @@ Stage 3–4, Verification/MV/capability/P0, назначение оценщик�
 Все **16/16 U, 16/16 C и 13/13 Q** восстановимы через полные матрицы. Все Q остаются OPEN / NOT VERIFIED. Фактический порядок соблюдён; каждый следующий rr-002 создавался после immutable readback и D009 предыдущей книги. Cross-exposure раскрыта, но не стала evidence или record-template. L-RES остаётся OPEN. STOP / PARTIAL STOP не применяются.
 
 **Lead должен вынести пять самостоятельных ACCEPT / RETURN / STOP.** При пяти ACCEPT Owner D198 разрешает Lead без дополнительной остановки сразу назначить Stage 3-wave. До этих решений Stage 3 закрыт. Stage 4, Verification/MV, preliminary groups, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
+
+
+---
+
+## IP-001-D207 — Lead: пять самостоятельных Stage 2 ACCEPT PHM/2PET/2JHN/3JHN/JUD
+
+**07.12.2026 (Europe/Tallinn). STAGE 2 WAVE ACCEPTED / FIVE INDEPENDENT VERDICTS / STAGE 3 READY.** Research Project Lead v0.1 / Package C проверил полную сдачу [IP-001-D206](#ip-001-d206--researcher-полная-сдача-stage-2-wave-phm2pet2jhn3jhnjud), пять местных handoff D009 и пять immutable rr-002. Для каждой книги вынесено самостоятельное решение:
+
+- **PHM — ACCEPT:** [PHM-D010](./Research/PHM/DECISIONS.md#phm-d010--lead-accept-полного-stage-2), commit de78fe2cb714b9c36fc291670ad0ed9ee2672037, blob 1131a9c7ce80bf28693255a2d4d94c3e5d0efd72; R 0 / S 0 / NB 0 / NM 1; полный охват 2 U / 2 C / 2 Q.
+- **2PET — ACCEPT:** [2PET-D010](./Research/2PET/DECISIONS.md#2pet-d010--lead-accept-полного-stage-2), commit 9444a7d317b629d600945c02eebc77875ac22eba, blob 344f378af035d101283ac65d9891fe4dcc8c06c4; R 1 / S 4 / NB 2 / NM 0; полный охват 8 U / 8 C / 5 Q.
+- **2JHN — ACCEPT:** [2JHN-D010](./Research/2JHN/DECISIONS.md#2jhn-d010--lead-accept-полного-stage-2), commit 33e7b87031d6a6d32f9f3abce55c1fc2d8c7aab2, blob 32426c7867cc6902a341a15063a129ceeb598ecd; R 0 / S 0 / NB 0 / NM 1; полный охват 2 U / 2 C / 2 Q.
+- **3JHN — ACCEPT:** [3JHN-D010](./Research/3JHN/DECISIONS.md#3jhn-d010--lead-accept-полного-stage-2), commit d5ef87725ec07a8fcb9c158ba4e12206c1e9648b, blob c1857dc698511e8142908ef92a25c0f9bcde9a19; допустимый zero-result R 0 / S 0 / NB 0 / NM 0; охват 0 U / 0 C / 0 Q с трассой к полному ledger 15/15.
+- **JUD — ACCEPT:** [JUD-D010](./Research/JUD/DECISIONS.md#jud-d010--lead-accept-полного-stage-2), commit 53014d1882ee78bb18e92f4e5078e260cc61838f, blob cb31d78dbb2e9b0b697667c09587afb49e534dcb; R 0 / S 3 / NB 1 / NM 0; полный охват 4 U / 4 C / 4 Q.
+
+**Сводный результат:** R 1 / S 7 / NB 3 / NM 2; **13 Stage 2 records**, полностью покрывающих **16/16 U, 16/16 C и 13/13 Q**. Все исходные Stage 1 judgments сохранены. Межкнижные repeats, synthesis, Verification/MV и книжные выводы не создавались. PHM и 2JHN удержали существенные сходства как NM; 2PET сохранила доказанный внутренний repeat и отдельные boundary records; 3JHN сохранила проверяемый zero-result; JUD не слила будущий суд и ожидаемую милость.
+
+**Verdicts:** пять **ACCEPT**. RETURN и STOP не применяются ни к одной книге. L-RES CTX/LANG/TEXT остаётся OPEN. На основании постоянного условного полномочия Owner [IP-001-D198](#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route) Lead обязан без дополнительной остановки открыть единый Stage 3-wave. Это решение не является Stage 3 assignment и не разрешает Stage 4, Verification/MV, NT-T или межкнижный синтез.
