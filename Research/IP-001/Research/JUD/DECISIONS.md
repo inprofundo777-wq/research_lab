@@ -44,3 +44,21 @@
 Полностью прочитать обратно rr-000, проверить 1/1 и 25/25, локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **JUD-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
 
 Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP JUD → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## JUD-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / Stage 0 Corpus Mapping.** Исполнено JUD-D002 в составе IP-001-D199.
+
+Создан полный [`rr-000_JUD_Stage0_Corpus_Map.md`](./rr-000_JUD_Stage0_Corpus_Map.md), commit `6cef31190a33acb63b90ef4c859a1b37c9eef203`, blob `3db88ab3dde7654519ffca4140ecbe26379b2719`.
+
+- Coverage: **1/1 глава, 25/25 стихов**; полный ledger непрерывен.
+- Counts: **4 C** (`JUD-C001–C004`), **4 Q** (`JUD-Q001–Q004`), все Q **OPEN / NOT VERIFIED**.
+- Readback: 13 908 Unicode-символов, 23 360 UTF-8 bytes, 167 строк; 25 ledger rows, 4 candidate sections, 4 question sections.
+- Exposure: раскрыты полный и уже размеченный 2PET и завершённые PHM/2JHN/3JHN rr-000; сходные формулы не использованы как evidence или решения JUD.
+- Ограничения: субъект и время 1:5, референт 1:14–15, связь 1:1 и статус милости 1:21 оставлены открытыми. Направление зависимости 2PET/JUD не решалось. L-RES CTX/LANG/TEXT OPEN.
+- U, judgments, R/S/NB/NM, groups, synthesis и Verification отсутствуют. STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Stage 1 не открыт.**
