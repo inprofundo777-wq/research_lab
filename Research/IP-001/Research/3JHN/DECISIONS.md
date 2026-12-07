@@ -103,3 +103,19 @@ U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синт�
 Self-check: полная диспозиция 0/0 C, все созданные U и 0/0 исходных Q, прямые/обратные связи, цитаты, субъект/время/речь/тип, сильное и ограничивающее evidence; затем полный immutable readback. Handoff: **3JHN-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, числом U и judgments, Q/новыми находками, disclosure и пределами. Stage 2 только после отдельного ACCEPT и нового назначения.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение rr-000 без решения или невозможность Contract → STOP 3JHN → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## 3JHN-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено 3JHN-D005 / IP-001-D202. Создан отдельный zero-result [`rr-001_3JHN_Primary_Observations.md`](./rr-001_3JHN_Primary_Observations.md), commit `829de166627aca58f56f1c167395e2b0a2ba1c53`, blob `94aceffb8e61211ef40368bbe7bcd7962f63a798`.
+
+- Трасса: принятый rr-000, **15/15 ledger, 0 C / 0 Q → 0 U / 0 judgments**.
+- Readback: 1 937 Unicode-символов, 2 616 UTF-8 bytes, 37 строк; 0 U-sections, 0 Q-sections.
+- Новых loci, C, Q, U или corrections нет; 1:7, 1:11 и split 14/15 не переоткрыты.
+- Exposure: завершённые PHM/2PET/2JHN rr-001 раскрыты; 2JHN не использован как ключ.
+- Это самостоятельный Stage 1 result, не пропуск, книжный вывод или закрытие.
+- R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
