@@ -3917,3 +3917,73 @@ Researcher не объявляет PARTIAL STOP и не переходит са�
 Stage 4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, окончательное книжное закрытие и следующий корпусный пакет этим решением не разрешены. L-RES остаётся OPEN. D127 остаётся PROPOSED / NOT IN FORCE.
 
 **Статус: READINESS PACKAGE ×5 ACCEPTED / CONDITIONAL STAGE 0–3 WAVE AUTHORITY GRANTED / STAGE 0 READY FOR LEAD ASSIGNMENT. Ownership → Research Project Lead.**
+
+ 
+---
+
+## IP-001-D199 — Lead: полное единое назначение Researcher на Stage 0-wave PHM/2PET/2JHN/3JHN/JUD
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 ×5 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner [D198](#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route), пять readiness ACCEPT [D197](#ip-001-d197--lead-пять-readiness-accept-phm2pet2jhn3jhnjud-handoff-owner) и WAVE-OC-5-v0.1. Research Project Lead v0.1 / Package C; единая волна полного Corpus Mapping. Второстепенная роль не активирована.
+
+**Адресат:** Researcher v0.1 / Package C, одна действующая либо адресно восстановленная ветка. Выполнить один Stage 0-заход в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**, сохраняя пять самостоятельных корпусов, namespaces, evidence traces, files, readbacks и handoff. Никакая книга не служит содержательным ключом другой.
+
+### 1. Пять полных местных назначений и targets
+
+| Книга | Полное местное назначение | Pinned input | Target |
+|---|---|---|---|
+| PHM | [PHM-D002](./Research/PHM/DECISIONS.md#phm-d002--lead-полное-назначение-researcher-на-stage-0), commit `bc6754c394cc305ead34f4880db6e6b22f99b1df`, blob `0ca7cb62f1131f4d13374caea7b652f5ea5dd208` | 1 глава / 25 стихов | `Research/IP-001/Research/PHM/rr-000_PHM_Stage0_Corpus_Map.md` |
+| 2PET | [2PET-D002](./Research/2PET/DECISIONS.md#2pet-d002--lead-полное-назначение-researcher-на-stage-0), commit `10afd7e3ba82dbb4bbb832a56de7a1860f2bfd1b`, blob `e709e0f386d7428208ff962c0b9afcf14c97b0f1` | 3 главы / 61 стих | `Research/IP-001/Research/2PET/rr-000_2PET_Stage0_Corpus_Map.md` |
+| 2JHN | [2JHN-D002](./Research/2JHN/DECISIONS.md#2jhn-d002--lead-полное-назначение-researcher-на-stage-0), commit `1595a3d8609532f88bf77ecafaf2ce32f47eb239`, blob `97e2ca12e83d9742ff5fb5570c393684be4b158c` | 1 глава / 13 стихов | `Research/IP-001/Research/2JHN/rr-000_2JHN_Stage0_Corpus_Map.md` |
+| 3JHN | [3JHN-D002](./Research/3JHN/DECISIONS.md#3jhn-d002--lead-полное-назначение-researcher-на-stage-0), commit `59458cdf4b5f82436698e61c933db2513a926bfb`, blob `0e07612a41918ed50301298eb0be17d82a656555` | 1 глава / 15 стихов SYN/RST | `Research/IP-001/Research/3JHN/rr-000_3JHN_Stage0_Corpus_Map.md` |
+| JUD | [JUD-D002](./Research/JUD/DECISIONS.md#jud-d002--lead-полное-назначение-researcher-на-stage-0), commit `a865dfc8cb3ed279415f380c535dd543668dea88`, blob `b87d1eb259d6c59db0072584af43ea22714dec27` | 1 глава / 25 стихов | `Research/IP-001/Research/JUD/rr-000_JUD_Stage0_Corpus_Map.md` |
+
+Общий [Stage-Wave Installation / WAVE-OC-5-v0.1](./Planning/IP-001-PHM-2PET-2JHN-3JHN-JUD-Stage-Wave-Installation-v0.1.md) закреплён commit `5ba6efe6004f256ebd5e8694c2a0698f42453126`, blob `4591f605f1f8ebe41d01ce93089d278eb7b328e5`. Применяются действующие D078, R1/A, Methodology v0.4, Protocol v0.2 + addendum, Criteria v0.2, Registry/Researcher v0.1 и Installation Standard.
+
+### 2. BATCH-WAVE-S0-OC-5-v0.1
+
+Для каждой книги отдельно:
+
+1. До первого отбора датировать local Lock и обновить exposure disclosure: полная readiness-wave, уже завершённые Stage 0 outputs текущего захода и узнаваемые установочные guardrails. Не заявлять абсолютной слепоты.
+2. Создать полный ledger каждого стиха с проверяемыми словесными границами и кандидатом либо мотивированным существенным неотбором.
+3. Использовать только собственные PHM-C/Q, 2PET-C/Q, 2JHN-C/Q, 3JHN-C/Q, JUD-C/Q. Каждый C содержит locus, связный локальный контекст, цитату по соответствующему pinned RST, субъект, время, речевую/жанровую форму, action/role/relation/result, Criteria 1–5, основание и существенную неопределённость.
+4. Создавать Q только при материальной зависимости: locus/C, конкурирующие варианты, возможное влияние, требуемая проверка и **OPEN / NOT VERIFIED**.
+5. Сохранять сильные единичные, пограничные, отрицательные и ограничивающие случаи. Не предрешать и не выравнивать число C/Q между книгами; нулевой положительный результат допустим.
+6. Не создавать U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE, R/S/NB/NM, groups, межкнижный синтез или книжный вывод. Не привлекать другие переводы, греческий текст, комментарии, экспертов или внешнюю Verification; возникшую зависимость фиксировать Q.
+
+Жанровые guardrails и точные ограничения находятся в местных D002. Они предотвращают смешение субъектов, времени, речевых форм и соседних формул, но не задают готовые loci.
+
+### 3. Изоляция внутри волны
+
+Stage 0 выполняется строго **PHM → 2PET → 2JHN → 3JHN → JUD**. Перед началом каждой следующей книги раскрыть возникшую экспозицию от предыдущих rr-000, но не открывать их как шаблон и не переносить IDs, loci, основания, Q или judgments.
+
+Особый контроль:
+
+- 2PET и JUD: завершённый rr-000 2PET становится раскрываемой экспозицией JUD, но не evidence JUD; обратное прежнее знание также раскрывается;
+- 2JHN и 3JHN: завершённый rr-000 2JHN становится раскрываемой экспозицией 3JHN, но не определяет её ledger или disposition;
+- 3JHN использует закреплённую нумерацию 1:1–1:15; закрытое различие 14/15 не превращается в кандидат;
+- отсутствие положительных C в любой книге допустимо и не исправляется ради симметрии.
+
+Если одна книга получает STOP, прекратить её работу и переход к следующему исследовательскому этапу. Текущий Stage 0 остальных книг можно продолжить только при локализованном дефекте и письменном PARTIAL STOP Lead; Researcher сам его не объявляет. Общий дефект authority, нормы, ветки, source method, exposure или раздельной трассы останавливает всю затронутую wave.
+
+### 4. Self-check и handoff
+
+Для каждого rr-000:
+
+- подтвердить полный ledger: PHM 1/1 и 25/25; 2PET 3/3 и 61/61 (21/22/18); 2JHN 1/1 и 13/13; 3JHN 1/1 и 15/15 SYN/RST; JUD 1/1 и 25/25;
+- сверить непрерывность, anchors, цитаты с pinned source, локальные C/Q и взаимные ссылки;
+- полностью получить файл обратно по immutable commit, подтвердить строковое равенство и передать commit/blob;
+- записать местный **D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием.
+
+После пяти самостоятельных местных сдач записать в проектный журнал одну следующую свободную запись:
+
+**Researcher: Stage 0-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / NOT ACCEPTED → Lead**, с пятью отдельными разделами и ссылками на местные D003. Self-check не является ACCEPT.
+
+Lead затем принимает, возвращает или останавливает каждую карту отдельно. По Owner D198 после пяти ACCEPT Lead без дополнительной остановки у Owner сразу оформляет единое назначение Stage 1-wave. При RETURN/STOP одной книги следующий состав определяется только письменным PARTIAL STOP с доказанной независимостью продолжаемых книг.
+
+### 5. STOP и границы
+
+Неполный ledger, дефект или смена source, конкретный существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, смешение IDs/files, внешний предметный ресурс или конфликт нормы/authority → сохранить evidence и **STOP затронутой книги → Lead**. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий корпусный пакет этим назначением не разрешены.
+
+**Статус: STAGE 0 ×5 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 1 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D199.**
