@@ -114,3 +114,18 @@ Self-check: полная диспозиция 2/2 C, все созданные U
 - R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
+
+
+---
+
+## PHM-D007 — Lead: ACCEPT полного Stage 1
+
+**07.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил [PHM-D006](#phm-d006--researcher-полный-stage-1-submitted--not-accepted--lead) и [rr-001](./rr-001_PHM_Primary_Observations.md), commit 9238d92708d052f4ba4f029778a0a494dda28e8f, blob d74a19751b4cd4433dffbdae0d7a4909e100c977.
+
+**Review:** полная disposition **2/2 C → 2 U**; judgments **0 INCLUDE / 2 BORDERLINE / 0 CONTEXTUAL / 0 EXCLUDE**; исходные Q **2/2 OPEN / NOT VERIFIED**. Все U имеют обратную U→C/Q трассу, pinned RST evidence, субъект/ясность, время, речевую форму, action/role/relation/result, мотивированный judgment, confidence, альтернативу и limitation.
+
+Обе формулы благодати сохранены как BORDERLINE relation/source/result; жанр приветствия и бенедикции не превращён в прямое действие.
+
+Новых loci, Q или corrections rr-000/source нет. R/S/NB/NM, groups, книжный/межкнижный вывод и Verification отсутствуют. Disclosure волны достаточно; переноса соседних evidence или judgment-схемы не выявлено. Immutable readback и blob совпадают с D203. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
