@@ -173,3 +173,18 @@ Self-check и immutable readback. Handoff: **2PET-D009 — Researcher: полн�
 - Stage 3/groups/Verification отсутствуют; STOP не сработал.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 3 не открыт.**
+
+
+---
+
+## 2PET-D010 — Lead: ACCEPT полного Stage 2
+
+**07.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил [2PET-D009](#2pet-d009--researcher-полный-stage-2-submitted--not-accepted--lead) и [rr-002](./rr-002_2PET_Repetition_Stable_Evidence_Map.md), commit b42a2788ba73c00c77006fe669c8e0942dc1c075, blob 8c244cddbfe00a45797a1660ea9a763091d2cef1.
+
+**Review:** records **R 1 / S 4 / NB 2 / NM 0**; полный охват **8 U / 8 C / 5 Q**. Все U имеют явную Stage 2 disposition, все C восстановимы через U, все исходные Q связаны и остаются OPEN / NOT VERIFIED. Исходные Stage 1 judgments сохранены.
+
+R001 связывает U007/U008 по общей субъектно-временной и спасительной конфигурации, сохраняя две propositions и Q005; S и NB удерживают отдельные субъектные, временные и role/action границы.
+
+Новых loci/Q/corrections, Stage 3 groups, межкнижного сравнения или Verification нет. Disclosure волны достаточно; переноса соседних records/схем не выявлено. Immutable readback и blob совпадают с D206. L-RES остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-002 принят как Repetition / Stable Evidence map, не окончательная классификация или книжный вывод. Stage 3 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
