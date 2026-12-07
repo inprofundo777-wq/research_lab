@@ -4073,3 +4073,77 @@ L-RES CTX/LANG/TEXT остаётся OPEN. Точная цифровая ред�
 Пять Stage 0 ACCEPT закрывают gate полной Stage 1-wave в пределах Owner D198. По действующему правилу Owner дополнительная остановка не требуется: следующее действие Lead — немедленно записать пять местных Stage 1 assignments и одно единое назначение Researcher на Stage 1-wave.
 
 **Статус: STAGE 0 ×5 ACCEPT / STAGE 1 READY FOR IMMEDIATE ASSIGNMENT. Ownership → Research Project Lead.**
+
+ 
+---
+
+## IP-001-D202 — Lead: полное единое назначение Researcher на Stage 1-wave PHM/2PET/2JHN/3JHN/JUD
+
+**07.12.2026 (Europe/Tallinn). STAGE 1 ×5 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D198, пять Stage 0 ACCEPT [D201](#ip-001-d201--lead-пять-самостоятельных-stage-0-accept-phm2pet2jhn3jhnjud) и WAVE-OC-5-v0.1. Research Project Lead v0.1 / Package C; единая волна контролируемого Primary Observation.
+
+**Адресат:** Researcher v0.1 / Package C. Один Stage 1-заход в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**, с пятью самостоятельными rr-001, namespaces, judgment sets и handoff. Соседние книги не являются evidence или шаблоном решений.
+
+### 1. Пять местных назначений и targets
+
+| Книга | Полное местное назначение | Stage 0 input | Target |
+|---|---|---|---|
+| PHM | [PHM-D005](./Research/PHM/DECISIONS.md#phm-d005--lead-полное-назначение-researcher-на-stage-1), commit `b4bec83b0f5d37c547685e3e8a79ab305f6124c6`, blob `7eab0c59b8c780bf4719d5eba77ef79dba6cc2e5` | 2 C / 2 Q | `Research/IP-001/Research/PHM/rr-001_PHM_Primary_Observations.md` |
+| 2PET | [2PET-D005](./Research/2PET/DECISIONS.md#2pet-d005--lead-полное-назначение-researcher-на-stage-1), commit `c7a6e268efc86ee695950fc84a20df7fcba874aa`, blob `eb7d70d9a8c0adfee4aadba46b6cd4ad96cc0abc` | 8 C / 5 Q | `Research/IP-001/Research/2PET/rr-001_2PET_Primary_Observations.md` |
+| 2JHN | [2JHN-D005](./Research/2JHN/DECISIONS.md#2jhn-d005--lead-полное-назначение-researcher-на-stage-1), commit `52b9ea58213e2d36246a69862510d7a3f2a563ec`, blob `6d28f59bca07f823644f0d5fd80f082021799660` | 2 C / 2 Q | `Research/IP-001/Research/2JHN/rr-001_2JHN_Primary_Observations.md` |
+| 3JHN | [3JHN-D005](./Research/3JHN/DECISIONS.md#3jhn-d005--lead-полное-назначение-researcher-на-stage-1), commit `f522dd8a14624231996acfefbcacaa7ca46b340b`, blob `1f5797a1a7009b4eb36c99ca2bd3c5bada37da5d` | 0 C / 0 Q | `Research/IP-001/Research/3JHN/rr-001_3JHN_Primary_Observations.md` |
+| JUD | [JUD-D005](./Research/JUD/DECISIONS.md#jud-d005--lead-полное-назначение-researcher-на-stage-1), commit `a69cf0bba0aa6cdfaf531e648b1de57c46202719`, blob `b82626dfebaabb5d15b731d1687b5910cdf1932b` | 4 C / 4 Q | `Research/IP-001/Research/JUD/rr-001_JUD_Primary_Observations.md` |
+
+Действуют Primary Observation Output Contract v0.2, общий WAVE-OC-5-v0.1, D078, R1/A, Methodology v0.4, Protocol v0.2 + addendum и Criteria v0.2.
+
+### 2. BATCH-WAVE-S1-OC-5-v0.1
+
+Для каждой книги отдельно:
+
+1. До работы датировать local Lock и раскрыть полную экспозицию после D200/D201 и уже завершённых rr-001 текущего захода.
+2. Дать явную disposition каждого принятого C в одну или несколько самостоятельных U; каждый U имеет обратную трассу к C/Q и pinned RST.
+3. Для каждого U зафиксировать русское название, locus/контекст/цитату, субъект и ясность, время, речевую форму, action/role/relation/result, мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**, confidence, альтернативу, limitation и связанные Q.
+4. Все 13 исходных Q сохраняют происхождение, варианты, влияние, требуемый CTX/LANG/TEXT ресурс и **OPEN / NOT VERIFIED**, если ресурс не активирован.
+5. Число U и распределение judgments не предрешать и не выравнивать между книгами. Один C может породить несколько U только при доказуемом различии propositions; перекрывающиеся формулировки не считать независимыми evidence автоматически.
+6. Не создавать R/S/NB/NM, preliminary groups, книжный или межкнижный вывод. Не исправлять rr-000/source молча и не проводить внешнюю Verification.
+
+Совокупный вход — **16 C / 13 Q**, но совокупный подсчёт не создаёт общего корпуса. Каждая книга остаётся самостоятельной.
+
+### 3. Особый zero-result route 3JHN
+
+3JHN имеет принятую карту **0 C / 0 Q**. Researcher создаёт отдельный rr-001 zero-result output, который:
+
+- закрепляет полную трассу к принятому rr-000 и 15/15 ledger;
+- подтверждает отсутствие C, Q, U и judgments;
+- не создаёт новые loci ради заполнения этапа;
+- не переоткрывает 1:7, 1:11 или split 14/15;
+- раскрывает exposure от PHM/2PET/2JHN, но не использует 2JHN как ключ.
+
+Это самостоятельный Stage 1 result, а не пропуск книги и не книжное закрытие.
+
+### 4. Волновая изоляция
+
+Порядок **PHM → 2PET → 2JHN → 3JHN → JUD**. Перед следующей книгой раскрывать возникшую экспозицию от предыдущего rr-001, но не переносить его U, названия, judgments или Q-disposition.
+
+Особенно:
+
+- 2PET/JUD: сходство и уже известные карты не разрешают субъект, время или literary dependence;
+- 2JHN/3JHN: relation/source и object-relation 2JHN не создают observations в 3JHN;
+- нулевой результат 3JHN не исправляется ради симметрии.
+
+### 5. Handoff
+
+Для каждой книги выполнить полный self-check и immutable readback, затем записать местный **D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с числом U, judgments, охватом C/Q, disclosure, новыми loci/Q/corrections либо их отсутствием и пределами.
+
+После пяти D006 записать одну следующую свободную проектную запись:
+
+**Researcher: Stage 1-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / NOT ACCEPTED → Lead**, с пятью раздельными разделами. Lead отдельно вынесет ACCEPT / RETURN / STOP.
+
+По Owner D198 после пяти ACCEPT Lead без дополнительной остановки сразу назначает Stage 2-wave. При локальном RETURN/STOP состав продолжения определяется только письменным PARTIAL STOP с доказанной независимостью.
+
+### 6. STOP и границы
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение принятого C/Q или rr-000 без решения, неполная C/Q disposition, смешение namespace или невозможность Output Contract → сохранить evidence и **STOP затронутой книги → Lead**.
+
+Stage 2–4, Verification/MV/capability/P0, назначение оценщиков, R/S/NB/NM, groups, межкнижный синтез, NT-T и книжное закрытие этим назначением не разрешены. L-RES остаётся OPEN.
+
+**Статус: STAGE 1 ×5 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 2 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D202.**
