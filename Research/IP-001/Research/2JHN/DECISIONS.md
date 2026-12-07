@@ -62,3 +62,18 @@
 - U, judgments, R/S/NB/NM, groups, synthesis и Verification отсутствуют. STOP-trigger не обнаружен.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Stage 1 не открыт.**
+
+
+---
+
+## 2JHN-D004 — Lead: ACCEPT полного Stage 0
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил местную сдачу [2JHN-D003](#2jhn-d003--researcher-полный-stage-0-submitted--not-accepted--lead) и [rr-000](./rr-000_2JHN_Stage0_Corpus_Map.md), commit 23d706d4a301bf7180f6b32e81d4fa43b359c569, blob ba3d6cb59c1ba9439e33af73b5b8dbf17543f535.
+
+**Review:** полный непрерывный ledger **1/1 глава, 13/13 стихов**; каждый locus уникален и расположен в правильном порядке, словесные anchors восстановимы к pinned RST. Приняты **2 C / 2 Q**; все Q OPEN / NOT VERIFIED. Каждый C содержит locus, связный контекст, цитату, субъект, время, речевую форму, action/role/relation/result, Criteria 1–5 и существенную неопределённость. Локальные IDs и ссылки разрешены.
+
+Приветственная relation/source 1:3 и объектная relation 1:9 сохранены без предрешения действия; человеческие повеления и воплощение не смешаны с поствознесенской атрибуцией. 3JHN не использован как шаблон.
+
+U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синтез, книжный вывод и внешняя Verification отсутствуют. Disclosure полной волны дано; переноса соседних evidence/namespace не выявлено. Immutable readback и blob совпадают с D200. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 является принятой картой кандидатов, вопросов и существенных неотборов, а не установленным выводом о действиях. Stage 1 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
