@@ -129,3 +129,31 @@ Self-check: полная диспозиция 8/8 C, все созданные U
 Новых loci, Q или corrections rr-000/source нет. R/S/NB/NM, groups, книжный/межкнижный вывод и Verification отсутствуют. Disclosure волны достаточно; переноса соседних evidence или judgment-схемы не выявлено. Immutable readback и blob совпадают с D203. L-RES CTX/LANG/TEXT остаётся OPEN.
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
+
+
+---
+
+## 2PET-D008 — Lead: полное назначение Researcher на Stage 2
+
+**07.12.2026 (Europe/Tallinn). STAGE 2 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner IP-001-D198 и Stage 1 ACCEPT [2PET-D007](#2pet-d007--lead-accept-полного-stage-1). Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — внутрикнижная Repetition and Boundary Mapping только 2PET.
+
+**Immutable inputs:** [rr-001](./rr-001_2PET_Primary_Observations.md) commit c8c19ec8912c1151805d489085ea0bb930b0094d / blob 8210b4f3471428aa39a3e92c911ca1045c14af11, **8 U; judgments I/B/C/E 0/6/1/1; 8 C; 5 Q**; accepted rr-000 и pinned source из предыдущих решений.
+
+**Target:** Research/IP-001/Research/2PET/rr-002_2PET_Repetition_Stable_Evidence_Map.md. До работы датировать local Lock и disclosure после D203/D204 и уже завершённых Stage 2 outputs текущей wave. Сравнивать U только внутри 2PET; соседние книги не являются evidence или repetition-template.
+
+Различать:
+
+- **R** — доказанное существенное повторение;
+- **S** — сильное единичное evidence, сохраняемое без искусственного повтора;
+- **NB** — адресное отрицательное/ограничивающее evidence;
+- **NM** — материальное сходство, которое нельзя объединить.
+
+Число записей и наличие R не предрешать. Каждая запись должна иметь русское название/функцию, входящие U/C/Q, loci/anchors и достаточный локальный текст, аргумент связи или несведения, альтернативу и границу. Все **8/8 U** получают явную disposition; все 8 C восстановимы через U; все 5 Q связаны и сохраняют OPEN / NOT VERIFIED. Дать полную матрицу U→R/S/NB/NM/отдельная disposition/C/Q с исходными judgments. Не менять Stage 1 judgments ради повторов и не считать перекрывающиеся U независимыми occurrences автоматически.
+
+**Местный контроль:** Не сливать U007/U008 автоматически по слову «долготерпение»: различать action/disposition и relation/result при общей Q005. U002/U004 сохраняют разные временные границы; U003 — future event; U005 — judicial role с неясным субъектом; U006 — CONTEXTUAL relation. JUD не использовать для создания повторов.
+
+Новый существенный locus или ошибка принятого U/C/source → отдельная датированная записка Lead; immutable inputs не переписывать. Внешние переводы, греческий, комментарии, эксперты и Verification/MV не активированы; L-RES OPEN.
+
+Self-check и immutable readback. Handoff: **2PET-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами. Stage 3 только после ACCEPT.
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q матрица или смешение namespace → STOP 2PET → Lead. Stage 3–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
