@@ -28,3 +28,24 @@
 ### Verdict и следующий gate
 
 **ACCEPT READINESS 3JHN.** Книга имеет положительный местный readiness-допуск, но **Stage 0 не разрешён**: D194/D195 не передали Lead перспективного полномочия Stage 0–3. Книга остаётся на паузе вместе с остальным пакетом до отдельного решения Owner. Stage 0–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+
+---
+
+## 3JHN-D002 — Lead: полное назначение Researcher на Stage 0
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner [IP-001-D198](../../DECISIONS.md#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route), readiness ACCEPT [3JHN-D001](#3jhn-d001--lead-readiness-3-иоанна-принята-до-отбора), общий WAVE-OC-5-v0.1 и BATCH-WAVE-S0-OC-5-v0.1. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — полный Corpus Mapping только 3 Иоанна.
+
+**Immutable inputs:** [source](./source_3JHN_RST_2026-12-07.md) commit 33c028c04bc380faea3fc9fb81efc940435317a6 / blob 296e95239469636589bbd0283b7663447e8f1bdb, **1/1 глав, 15/15 SYN/RST стихов**; [readiness](../../Planning/3JHN-Readiness-2026-12-07.md) commit 5ff2af1c544c419cd6bb25462e1a5044e7aafdf8 / blob f1815b2b2d79f6b829277fc310aade93c9242f79; местная [card](../../Planning/3JHN-Local-Installation-Card-v0.1.md) commit 3a48b99700ba9ee0a7aa3b9469294707980c4274 / blob 6e339de8ad1d957cd2c3562cbbb8144d02ba00f7. C-SRC/C-EXP/C-SEQ закрыты 3JHN-D001; L-RES OPEN.
+
+**Target:** Research/IP-001/Research/3JHN/rr-000_3JHN_Stage0_Corpus_Map.md. До первого отбора датировать local Lock и обновить disclosure полной экспозиции после всей readiness-wave PHM/2PET/2JHN/3JHN/JUD. Соседние книги и их будущие rr-000 не являются evidence или шаблоном.
+
+Составить полный ledger **15/15 SYN/RST стихов** с проверяемыми словесными границами и для каждого стиха кандидатом либо мотивированным существенным неотбором. Для самостоятельных кандидатов использовать 3JHN-C001…: locus, связный локальный контекст, цитата по pinned RST, субъект, время, речевая/жанровая форма, action/role/relation/result, Criteria 1–5, основание и существенная неопределённость. 3JHN-Q001… создавать только при материальной зависимости: locus/C, конкурирующие варианты, возможное влияние, требуемая проверка и **OPEN / NOT VERIFIED**.
+
+**Местный guardrail:** Использовать закреплённую SYN/RST нумерацию 1:1–1:15; 14/15 уже закрыто как split-only и не является новым кандидатом. Различать человеческие действия, отношение, молитву и формулы; 2JHN не служит шаблоном. Допустим нулевой положительный результат.
+
+Не создавать U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, межкнижный синтез или книжный вывод. Не привлекать другие переводы, греческий текст, комментарии, экспертов или внешнюю Verification; возникшую зависимость фиксировать Q.
+
+Полностью прочитать обратно rr-000, проверить 1/1 и 15/15 SYN/RST, локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **3JHN-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
+
+Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP 3JHN → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
