@@ -129,3 +129,31 @@ Self-check: полная диспозиция 2/2 C, все созданные U
 Новых loci, Q или corrections rr-000/source нет. R/S/NB/NM, groups, книжный/межкнижный вывод и Verification отсутствуют. Disclosure волны достаточно; переноса соседних evidence или judgment-схемы не выявлено. Immutable readback и blob совпадают с D203. L-RES CTX/LANG/TEXT остаётся OPEN.
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
+
+
+---
+
+## PHM-D008 — Lead: полное назначение Researcher на Stage 2
+
+**07.12.2026 (Europe/Tallinn). STAGE 2 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner IP-001-D198 и Stage 1 ACCEPT [PHM-D007](#phm-d007--lead-accept-полного-stage-1). Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — внутрикнижная Repetition and Boundary Mapping только PHM.
+
+**Immutable inputs:** [rr-001](./rr-001_PHM_Primary_Observations.md) commit 9238d92708d052f4ba4f029778a0a494dda28e8f / blob d74a19751b4cd4433dffbdae0d7a4909e100c977, **2 U; judgments I/B/C/E 0/2/0/0; 2 C; 2 Q**; accepted rr-000 и pinned source из предыдущих решений.
+
+**Target:** Research/IP-001/Research/PHM/rr-002_PHM_Repetition_Stable_Evidence_Map.md. До работы датировать local Lock и disclosure после D203/D204 и уже завершённых Stage 2 outputs текущей wave. Сравнивать U только внутри PHM; соседние книги не являются evidence или repetition-template.
+
+Различать:
+
+- **R** — доказанное существенное повторение;
+- **S** — сильное единичное evidence, сохраняемое без искусственного повтора;
+- **NB** — адресное отрицательное/ограничивающее evidence;
+- **NM** — материальное сходство, которое нельзя объединить.
+
+Число записей и наличие R не предрешать. Каждая запись должна иметь русское название/функцию, входящие U/C/Q, loci/anchors и достаточный локальный текст, аргумент связи или несведения, альтернативу и границу. Все **2/2 U** получают явную disposition; все 2 C восстановимы через U; все 2 Q связаны и сохраняют OPEN / NOT VERIFIED. Дать полную матрицу U→R/S/NB/NM/отдельная disposition/C/Q с исходными judgments. Не менять Stage 1 judgments ради повторов и не считать перекрывающиеся U независимыми occurrences автоматически.
+
+**Местный контроль:** U001 и U002 имеют общий мотив благодати, но различаются приветствием и бенедикцией, составом даров и формой relation/result. Не объявлять R только по слову «благодать»; допустимы R, S или NM при доказуемой границе.
+
+Новый существенный locus или ошибка принятого U/C/source → отдельная датированная записка Lead; immutable inputs не переписывать. Внешние переводы, греческий, комментарии, эксперты и Verification/MV не активированы; L-RES OPEN.
+
+Self-check и immutable readback. Handoff: **PHM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами. Stage 3 только после ACCEPT.
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q матрица или смешение namespace → STOP PHM → Lead. Stage 3–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
