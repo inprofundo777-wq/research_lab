@@ -23,3 +23,24 @@
 ### Verdict и следующий gate
 
 **ACCEPT READINESS 2PET.** Книга имеет положительный местный readiness-допуск, но **Stage 0 не разрешён**: D194/D195 не передали Lead перспективного полномочия Stage 0–3. Книга остаётся на паузе вместе с остальным пакетом до отдельного решения Owner. Stage 0–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+
+---
+
+## 2PET-D002 — Lead: полное назначение Researcher на Stage 0
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner [IP-001-D198](../../DECISIONS.md#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route), readiness ACCEPT [2PET-D001](#2pet-d001--lead-readiness-2-петра-принята-до-отбора), общий WAVE-OC-5-v0.1 и BATCH-WAVE-S0-OC-5-v0.1. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — полный Corpus Mapping только 2 Петра.
+
+**Immutable inputs:** [source](./source_2PET_RST_2026-12-07.md) commit 71436bd3c3396ef60ceaa83dc784a57eabf795e2 / blob 137568b950120257f4e59ba1cf472ddb17131999, **3/3 глав, 61/61 (21/22/18) стихов**; [readiness](../../Planning/2PET-Readiness-2026-12-07.md) commit 45d71fed2c1daee6d980baf5aef17e280e5e3fe0 / blob df60d2426fafda378483040b88bf95f47f3fd220; местная [card](../../Planning/2PET-Local-Installation-Card-v0.1.md) commit 1d195e1a1bcf7782223f3f6c553265f361d193c8 / blob 1b0b991bb419d988367d5edfe5aa96c6136128a4. C-SRC/C-EXP/C-SEQ закрыты 2PET-D001; L-RES OPEN.
+
+**Target:** Research/IP-001/Research/2PET/rr-000_2PET_Stage0_Corpus_Map.md. До первого отбора датировать local Lock и обновить disclosure полной экспозиции после всей readiness-wave PHM/2PET/2JHN/3JHN/JUD. Соседние книги и их будущие rr-000 не являются evidence или шаблоном.
+
+Составить полный ledger **61/61 (21/22/18) стихов** с проверяемыми словесными границами и для каждого стиха кандидатом либо мотивированным существенным неотбором. Для самостоятельных кандидатов использовать 2PET-C001…: locus, связный локальный контекст, цитата по pinned RST, субъект, время, речевая/жанровая форма, action/role/relation/result, Criteria 1–5, основание и существенная неопределённость. 2PET-Q001… создавать только при материальной зависимости: locus/C, конкурирующие варианты, возможное влияние, требуемая проверка и **OPEN / NOT VERIFIED**.
+
+**Местный guardrail:** Различать апостольское свидетельство, прошлые события, нынешние роли и будущее пришествие/суд. Полный текст JUD теперь известен как exposure, но сходство 2PET/JUD не является evidence, locus или основанием атрибуции.
+
+Не создавать U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, межкнижный синтез или книжный вывод. Не привлекать другие переводы, греческий текст, комментарии, экспертов или внешнюю Verification; возникшую зависимость фиксировать Q.
+
+Полностью прочитать обратно rr-000, проверить 3/3 и 61/61 (21/22/18), локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **2PET-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
+
+Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP 2PET → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
