@@ -23,3 +23,24 @@
 ### Verdict и следующий gate
 
 **ACCEPT READINESS 2JHN.** Книга имеет положительный местный readiness-допуск, но **Stage 0 не разрешён**: D194/D195 не передали Lead перспективного полномочия Stage 0–3. Книга остаётся на паузе вместе с остальным пакетом до отдельного решения Owner. Stage 0–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+
+---
+
+## 2JHN-D002 — Lead: полное назначение Researcher на Stage 0
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner [IP-001-D198](../../DECISIONS.md#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route), readiness ACCEPT [2JHN-D001](#2jhn-d001--lead-readiness-2-иоанна-принята-до-отбора), общий WAVE-OC-5-v0.1 и BATCH-WAVE-S0-OC-5-v0.1. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — полный Corpus Mapping только 2 Иоанна.
+
+**Immutable inputs:** [source](./source_2JHN_RST_2026-12-07.md) commit 884448efe4a1d54ec9c650cb2212e23bb124963f / blob 2f3a07c8fa45c27002f9ce7f1da253e039786921, **1/1 глав, 13/13 стихов**; [readiness](../../Planning/2JHN-Readiness-2026-12-07.md) commit 0651f2721f1bb8f720e7aa1369f85634370cf72a / blob e79f88c0f39f79cfd009339fed1d66fb2681b328; местная [card](../../Planning/2JHN-Local-Installation-Card-v0.1.md) commit f75d3949b2e23b5ab5b58e9d46a5d21f63f7a3bf / blob 7f964bc97a8cb93f1bb071808bdad67232b0010e. C-SRC/C-EXP/C-SEQ закрыты 2JHN-D001; L-RES OPEN.
+
+**Target:** Research/IP-001/Research/2JHN/rr-000_2JHN_Stage0_Corpus_Map.md. До первого отбора датировать local Lock и обновить disclosure полной экспозиции после всей readiness-wave PHM/2PET/2JHN/3JHN/JUD. Соседние книги и их будущие rr-000 не являются evidence или шаблоном.
+
+Составить полный ledger **13/13 стихов** с проверяемыми словесными границами и для каждого стиха кандидатом либо мотивированным существенным неотбором. Для самостоятельных кандидатов использовать 2JHN-C001…: locus, связный локальный контекст, цитата по pinned RST, субъект, время, речевая/жанровая форма, action/role/relation/result, Criteria 1–5, основание и существенная неопределённость. 2JHN-Q001… создавать только при материальной зависимости: locus/C, конкурирующие варианты, возможное влияние, требуемая проверка и **OPEN / NOT VERIFIED**.
+
+**Местный guardrail:** Различать приветствие, исповедание, отношение, человеческие повеления и прямое действие. Полный 3JHN уже известен как exposure; его формулы и решения не переносятся. Категорическая установка о человеческом действии не предрешает пограничное или отрицательное evidence.
+
+Не создавать U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, межкнижный синтез или книжный вывод. Не привлекать другие переводы, греческий текст, комментарии, экспертов или внешнюю Verification; возникшую зависимость фиксировать Q.
+
+Полностью прочитать обратно rr-000, проверить 1/1 и 13/13, локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **2JHN-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
+
+Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP 2JHN → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
