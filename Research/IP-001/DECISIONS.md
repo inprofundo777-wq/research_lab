@@ -3987,3 +3987,64 @@ Lead затем принимает, возвращает или останавл
 Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий корпусный пакет этим назначением не разрешены.
 
 **Статус: STAGE 0 ×5 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 1 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D199.**
+
+
+ 
+---
+
+## IP-001-D200 — Researcher: Stage 0-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / Stage 0 Corpus Mapping ×5.** Исполнено назначение [D199](#ip-001-d199--lead-полное-единое-назначение-researcher-на-stage-0-wave-phm2pet2jhn3jhnjud) в обязательном порядке **PHM → 2PET → 2JHN → 3JHN → JUD**. Созданы пять самостоятельных rr-000, пять полных стиховых ledger и пять местных D003. U, judgments, R/S/NB/NM, groups, synthesis и Verification не выполнялись. Все результаты: **SUBMITTED / NOT ACCEPTED**.
+
+### PHM
+
+- Полная карта: [`rr-000_PHM_Stage0_Corpus_Map.md`](./Research/PHM/rr-000_PHM_Stage0_Corpus_Map.md), commit `fe324c1de195c578c4030932e24d024cb6657e31`, blob `a642e3bb2556a4dd61431120a006653e448237d3`.
+- Местная сдача: [PHM-D003](./Research/PHM/DECISIONS.md#phm-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `962a473bfc4ccec6eb6be6dec701690c41f41bb4`, blob `83926f6655344a33c0588589dd9cbde95fad6066`.
+- Coverage: **1/1 глава, 25/25 стихов**; **2 C / 2 Q**, все Q OPEN / NOT VERIFIED.
+- Readback: 10 025 Unicode-символов, 16 928 UTF-8 bytes, 106 строк; 25 ledger rows, 2 candidate sections, 2 question sections.
+- Exposure: полная readiness-wave и прежняя знакомость с Онисимом раскрыты; соседние книги не использованы как evidence или шаблон.
+- Неизвестное: статус формул 1:3 и 1:25 как действия, relation/source либо благословения. STOP не сработал.
+
+### 2PET
+
+- Полная карта: [`rr-000_2PET_Stage0_Corpus_Map.md`](./Research/2PET/rr-000_2PET_Stage0_Corpus_Map.md), commit `51705a798f93e1c8830752b2a446968d61101482`, blob `468f80475250eca7d6b66f8c6ec5cc58360ea39c`.
+- Местная сдача: [2PET-D003](./Research/2PET/DECISIONS.md#2pet-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `4a0b293392f726f7c4af2e1bde89da5bb213ba69`, blob `dd3beb89a91198d014765aeb7b44ad8d1c34b4b6`.
+- Coverage: **3/3 главы, 61/61 стих (21/22/18)**; **8 C / 5 Q**, все Q OPEN / NOT VERIFIED.
+- Readback: 28 611 Unicode-символов, 49 078 UTF-8 bytes, 287 строк; 61 ledger row, 8 candidate sections, 5 question sections.
+- Exposure: полный JUD и близость пары 2PET/JUD, а также завершённый PHM rr-000 раскрыты; JUD не использован как evidence 2PET.
+- Неизвестное: референты 1:3–4, 2:9, 3:9/15; время 1:14; статус будущего пришествия 1:16. STOP не сработал.
+
+### 2JHN
+
+- Полная карта: [`rr-000_2JHN_Stage0_Corpus_Map.md`](./Research/2JHN/rr-000_2JHN_Stage0_Corpus_Map.md), commit `23d706d4a301bf7180f6b32e81d4fa43b359c569`, blob `ba3d6cb59c1ba9439e33af73b5b8dbf17543f535`.
+- Местная сдача: [2JHN-D003](./Research/2JHN/DECISIONS.md#2jhn-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `9ca4b8557e9ca14e7317bc2a4b4bbc991f50321a`, blob `96cfbbaa79600beebfbd95126c285352a0780bb5`.
+- Coverage: **1/1 глава, 13/13 стихов**; **2 C / 2 Q**, оба Q OPEN / NOT VERIFIED.
+- Readback: 7 083 Unicode-символа, 11 593 UTF-8 bytes, 94 строки; 13 ledger rows, 2 candidate sections, 2 question sections.
+- Exposure: полный 3JHN и завершённые PHM/2PET rr-000 раскрыты; формулы 3JHN не перенесены.
+- Неизвестное: жанр/source формулы 1:3 и релевантность объектной relation 1:9. STOP не сработал.
+
+### 3JHN
+
+- Полная карта: [`rr-000_3JHN_Stage0_Corpus_Map.md`](./Research/3JHN/rr-000_3JHN_Stage0_Corpus_Map.md), commit `62f89e5849261f0be80f6bde068a2a38c4378118`, blob `e91cbd4bea314f2a042d149f8597816fe18e2251`.
+- Местная сдача: [3JHN-D003](./Research/3JHN/DECISIONS.md#3jhn-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `87dd81e4344391e5a9a8b95cafecc649a36069a8`, blob `b43c142ad639382b354b52df8466601b6d7cca91`.
+- Coverage: **1/1 глава, 15/15 SYN/RST стихов**; **0 C / 0 Q**.
+- Readback: 5 644 Unicode-символа, 9 571 UTF-8 bytes, 53 строки; 15 ledger rows, 0 candidate sections, 0 question sections.
+- Exposure: полный и уже размеченный 2JHN, PHM и 2PET раскрыты; они не использованы как evidence или шаблон.
+- Нулевая карта сохранена без искусственного выравнивания. 1:7 не превращён из человеческого действия «ради имени» в действие Христа; split 14/15 не переоткрыт. STOP не сработал.
+
+### JUD
+
+- Полная карта: [`rr-000_JUD_Stage0_Corpus_Map.md`](./Research/JUD/rr-000_JUD_Stage0_Corpus_Map.md), commit `6cef31190a33acb63b90ef4c859a1b37c9eef203`, blob `3db88ab3dde7654519ffca4140ecbe26379b2719`.
+- Местная сдача: [JUD-D003](./Research/JUD/DECISIONS.md#jud-d003--researcher-полный-stage-0-submitted--not-accepted--lead), commit `6d56aa3e029fad9f63f6cb63491caa0a70f5df03`, blob `cb55346d12b3ffd9cef86e456b89885dc9469720`.
+- Coverage: **1/1 глава, 25/25 стихов**; **4 C / 4 Q**, все Q OPEN / NOT VERIFIED.
+- Readback: 13 908 Unicode-символов, 23 360 UTF-8 bytes, 167 строк; 25 ledger rows, 4 candidate sections, 4 question sections.
+- Exposure: полный и уже размеченный 2PET и завершённые PHM/2JHN/3JHN раскрыты; сходство 2PET/JUD не использовано как evidence, решение или направление зависимости.
+- Неизвестное: связь 1:1, субъект/время 1:5, референт 1:14–15 и статус ожидаемой милости 1:21. STOP не сработал.
+
+### Сводный handoff и следующий gate
+
+Фактический содержательный и технический порядок совпал: каждая следующая книга размечалась после immutable readback и местной D003 предыдущей. Все **139/139** стихов пяти корпусов имеют ledger disposition: 25 + 61 + 13 + 15 + 25. Всего передано **16 самостоятельных C и 13 OPEN Q**; это не общий корпус и не межкнижный результат. 3JHN имеет проверяемую нулевую карту.
+
+L-RES CTX/LANG/TEXT остаётся OPEN. Точная цифровая редакция sources остаётся UNKNOWN. Нового source-дефекта, существенного старого key, неконтролируемой exposure, смешения namespaces или конфликта authority не выявлено. STOP / PARTIAL STOP не применяются.
+
+**Lead должен вынести пять самостоятельных ACCEPT / RETURN / STOP.** При пяти ACCEPT Owner [D198](#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route) разрешает Lead без дополнительной остановки у Owner сразу оформить единое назначение Stage 1-wave. До этих решений Stage 1 закрыт. Stage 4, Verification/MV, оценщики, синтез, NT-T, книжное закрытие и следующий пакет не активированы. **Ownership → Research Project Lead.**
