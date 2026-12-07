@@ -3830,3 +3830,64 @@ Researcher не объявляет PARTIAL STOP и не переходит са�
 Фактическая последовательность чтения и технической фиксации совпала; книги не читались параллельно, каждая следующая открывалась после readiness предыдущей. Branch: `main`. Во всех пяти sources точная цифровая редакция остаётся **UNKNOWN**; прежняя память не может быть восстановлена исчерпывающе и раскрыта без заявления абсолютной слепоты. Конкретный старый answer key, source defect, конфликт exact input или неконтролируемая exposure не выявлены.
 
 **C-SRC / C-EXP / C-SEQ всех пяти книг остаются OPEN для Lead.** Настоящая сдача не является ACCEPT и не разрешает selection. Lead обязан сопоставить каждый source с носителем/readback, проверить disclosure и фактический порядок, вынести пять самостоятельных **ACCEPT / RETURN / STOP** и отдельно диспонировать C-SRC/C-EXP/C-SEQ. Даже пять ACCEPT не открывают Stage 0 автоматически: D194/D195 дали полномочие только readiness; после местных решений требуется отдельное решение Owner о будущем маршруте. Stage 0–4, Verification/MV, оценщики, синтез, NT-T и следующий пакет не активированы. **Ownership → Research Project Lead.**
+
+ 
+---
+
+## IP-001-D197 — Lead: пять readiness ACCEPT PHM/2PET/2JHN/3JHN/JUD; handoff Owner
+
+**07.12.2026 (Europe/Tallinn). Research Project Lead v0.1 / Package C / readiness review only.** После полной сдачи Researcher [D196](#ip-001-d196--researcher-readiness-wave-phm2pet2jhn3jhnjud-submitted-selection-not-authorized--lead) Lead получил обратно и проверил десять закреплённых файлов, exact blobs, заявленную полноту, последовательность стихов, измеримые readbacks, disclosure и фактическую хронологию. Сохранённые sources сопоставлены с указанными страницами носителя. Stage 0 и предметный отбор не выполнялись.
+
+### Пять самостоятельных решений
+
+| Книга | Corpus evidence | Местное решение | Verdict | Conditions |
+|---|---:|---|---|---|
+| PHM | 1/1; 25/25 | [PHM-D001](./Research/PHM/DECISIONS.md#phm-d001--lead-readiness-филимону-принята-до-отбора), commit `f3d9172d556749e4af469aa6c9922c52ceaac673`, blob `db88c8f0102b9ddc005f23a26dc33ea2ecbf3912` | **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+| 2PET | 3/3; 61/61 (21/22/18) | [2PET-D001](./Research/2PET/DECISIONS.md#2pet-d001--lead-readiness-2-петра-принята-до-отбора), commit `4d051dbd57b5086a306190ce730c589f1ac028ed`, blob `fb6bc6752422c8b3d1dcc001c675e4a9f87ac5f3` | **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+| 2JHN | 1/1; 13/13 | [2JHN-D001](./Research/2JHN/DECISIONS.md#2jhn-d001--lead-readiness-2-иоанна-принята-до-отбора), commit `8abfd0ccd2bb8de4257f48fd4b82c610be20b1cf`, blob `635d24dbf81a456ad73261fd4d24d63ebb4caef7` | **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+| 3JHN | 1/1; 15/15 SYN/RST | [3JHN-D001](./Research/3JHN/DECISIONS.md#3jhn-d001--lead-readiness-3-иоанна-принята-до-отбора), commit `9013edaaaf8578e925762b270eb28b630d9aba1b`, blob `3814a8372c176b4a17a0607268c8f09b75b4068d` | **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED; 14/15 split-only |
+| JUD | 1/1; 25/25 | [JUD-D001](./Research/JUD/DECISIONS.md#jud-d001--lead-readiness-иуды-принята-до-отбора), commit `60551379091ac09a39723ddd8817fd2d3e22ab1c`, blob `b7175bbb0930475807bdc40bb16041db3869c73b` | **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+
+**RETURN: ни по одной книге не применяется. STOP: ни по одной книге не применяется. PARTIAL STOP: не требуется.**
+
+### Диспозиция C-SRC
+
+Каждая книга имеет собственный идентифицированный SYN/RST source bible.by, immutable pin и полный readback:
+
+- PHM source commit `085c5573f53a730607ff18639658708d85afeaaf`, blob `275fa62b2d26fcc9b34eaec00fe783b6da448dea`; 3 047 Unicode / 5 205 UTF-8 bytes / 51 строка / 25 стиховых строк;
+- 2PET source commit `71436bd3c3396ef60ceaa83dc784a57eabf795e2`, blob `137568b950120257f4e59ba1cf472ddb17131999`; 8 514 Unicode / 15 026 UTF-8 bytes / 95 строк / 61 стиховая строка;
+- 2JHN source commit `884448efe4a1d54ec9c650cb2212e23bb124963f`, blob `2f3a07c8fa45c27002f9ce7f1da253e039786921`; 2 407 Unicode / 4 102 UTF-8 bytes / 39 строк / 13 стиховых строк;
+- 3JHN source commit `33c028c04bc380faea3fc9fb81efc940435317a6`, blob `296e95239469636589bbd0283b7663447e8f1bdb`; 3 266 Unicode / 5 599 UTF-8 bytes / 46 строк / 15 стиховых строк;
+- JUD source commit `25f1e1112ae60a726f4f43ab61dea6bcefdb847d`, blob `a0417b56b646f486f8b7fee74f8570981b75dd02`; 4 066 Unicode / 7 115 UTF-8 bytes / 51 строка / 25 стиховых строк.
+
+Все главы имеют непрерывную нумерацию и подтверждённые начальные/конечные словесные границы. Пропусков, дублей, перестановок, смешения корпусов, редакционной навигации или Stage 0-разметки не обнаружено. Точная редакция цифрового текста остаётся UNKNOWN и не считается доказанной; L-RES CTX/LANG/TEXT OPEN.
+
+Для 3JHN основной SYN/RST содержит полный заключительный материал в 1:14–1:15. Контроль 14/15 показал тот же состав текста при английской/KJV разбивке в один 1:14. Различие признано **split-only**, content gap отсутствует; специальный source gate закрыт без предметной текстологической Verification.
+
+### Диспозиция C-EXP
+
+Пять readiness/disclosure закреплены отдельно:
+
+- PHM commit `5f64400a0795f2f85cb4661ce6fb5f15312546f8`, blob `ae85ce8e8111442854623b1fd0aa810e58698b51`;
+- 2PET commit `45d71fed2c1daee6d980baf5aef17e280e5e3fe0`, blob `df60d2426fafda378483040b88bf95f47f3fd220`;
+- 2JHN commit `0651f2721f1bb8f720e7aa1369f85634370cf72a`, blob `e79f88c0f39f79cfd009339fed1d66fb2681b328`;
+- 3JHN commit `5ff2af1c544c419cd6bb25462e1a5044e7aafdf8`, blob `f1815b2b2d79f6b829277fc310aade93c9242f79`;
+- JUD commit `ecd1448609c9bd63037ae399b500d4f28a29df3a`, blob `f3d094de69c9903168a72c3569d7cc03c5d6d0f1`.
+
+Раскрыты общая память IP-001, прежняя библейская знакомость, установочные guardrails, новые полные чтения, видимые редакционные элементы и накопленная экспозиция внутри wave. Абсолютная слепота не заявлена. Конкретных старых corpus maps, списков C/Q/U, judgments или готовых keys по пяти книгам не выявлено.
+
+Для 2PET/JUD раскрыты известная заранее близость пары и полный 2PET к моменту JUD, включая конкретно узнаваемые параллельные блоки; направление зависимости и решения не устанавливались. Для 2JHN/3JHN раскрыты полный 2JHN к моменту 3JHN и уже известные формулы пары. Эта экспозиция контролируема на readiness, но перед каждым будущим отбором должна быть обновлена; ни одна соседняя книга не становится evidence или шаблоном.
+
+### Диспозиция C-SEQ
+
+Фактический содержательный и технический порядок совпал: **PHM → 2PET → 2JHN → 3JHN → JUD**. Каждая следующая книга открывалась после source commit/readback и readiness предыдущей. Параллельного чтения или скрытого пакетного получения не было. Поэтому C-SEQ закрыт отдельно по каждой книге.
+
+### Gate, полномочие и handoff Owner
+
+Пять книг имеют **READINESS ACCEPT** и положительный местный допуск по C-SRC/C-EXP/C-SEQ. C-AUTH D194/D195 исчерпано в разрешённом readiness-объёме. Настоящее решение **не открывает Stage 0**: Owner в D194 прямо не выдал Lead перспективного полномочия Stage 0–3, а D171 к этому пакету не переносится.
+
+**Требуемое решение Owner:** либо разрешить ограниченный будущий Stage 0–3 wave-route для PHM/2PET/2JHN/3JHN/JUD по модели отдельных outputs и пяти местных ACCEPT/RETURN на каждом этапе, либо оставить пакет на паузе/вернуть конкретные условия. При разрешении следующий немедленный шаг — одно полное назначение Lead на Stage 0-wave ×5 с пятью самостоятельными rr-000, полными ledger, локальными namespace и обновлённым disclosure до отбора. Один заход не создаёт общего корпуса или общего решения.
+
+До решения Owner Researcher остановлен. Stage 0–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не активированы. L-RES остаётся OPEN. D127 остаётся PROPOSED / NOT IN FORCE.
+
+**Статус: FIVE READINESS ACCEPT / C-SRC-C-EXP-C-SEQ CLOSED PER BOOK / STAGE 0 CLOSED / OWNERSHIP → OWNER. Одна ссылка Owner — настоящее D197.**
