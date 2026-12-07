@@ -77,3 +77,24 @@
 U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синтез, книжный вывод и внешняя Verification отсутствуют. Disclosure полной волны дано; переноса соседних evidence/namespace не выявлено. Immutable readback и blob совпадают с D200. L-RES CTX/LANG/TEXT остаётся OPEN.
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 является принятой картой кандидатов, вопросов и существенных неотборов, а не установленным выводом о действиях. Stage 1 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
+
+
+---
+
+## 2PET-D005 — Lead: полное назначение Researcher на Stage 1
+
+**07.12.2026 (Europe/Tallinn). STAGE 1 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner IP-001-D198, Stage 0 ACCEPT [2PET-D004](#2pet-d004--lead-accept-полного-stage-0) и общий BATCH-WAVE-S1-OC-5-v0.1. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — контролируемое Primary Observation только 2PET.
+
+**Immutable inputs:** [rr-000](./rr-000_2PET_Stage0_Corpus_Map.md) commit 51705a798f93e1c8830752b2a446968d61101482 / blob 468f80475250eca7d6b66f8c6ec5cc58360ea39c, **8 C / 5 Q**; соответствующий pinned source и readiness из 2PET-D001; [Primary Observation Output Contract v0.2](../../IP-001_Primary_Observation_Output_Contract_v0.2.md), commit f2190f0d17aa1715da661d9eb856af8fe27efb7c, blob 9c22803752a2a99076f27dff97d086d411356eb3. Действуют D078, Methodology v0.4, Protocol v0.2 + addendum и Criteria v0.2.
+
+**Target:** Research/IP-001/Research/2PET/rr-001_2PET_Primary_Observations.md. До работы датировать local Lock и disclosure после D200/D201 и всех пяти Stage 0 maps. Собственный rr-000 — разрешённый input; соседние карты не evidence и не схема judgments.
+
+Все **8/8 C** получают явную C→U диспозицию; каждый созданный U имеет обратную U→C/Q трассировку. Число U и доля judgments не предрешены. Каждая U должна содержать: русское название; точный locus/контекст/цитату pinned RST; субъект и степень ясности; время и речевую форму; action/role/relation/result; мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**; confidence, альтернативы, ограничения и связанные Q. Все **5/5 Q** сохраняют происхождение, варианты, влияние, нужную CTX/LANG/TEXT проверку и OPEN / NOT VERIFIED, если ресурс не активирован.
+
+**Местный контроль без предрешения:** C001 — референты/агент дарования; C002 и C004 — временная граница; C003 — будущее пришествие против человеческого свидетельства; C005/C007/C008 — неясный «Господь» и нынешнее/будущее действие; C006 — принадлежность заповеди против действия. Не закрывать Q001–Q005 памятью или JUD.
+
+Не строить R/S/NB/NM, groups, книжный или межкнижный вывод. Существенный новый locus или необходимость исправить rr-000/source → отдельная датированная записка Lead, не silent rewrite. Другие переводы, греческий, комментарии, эксперты и Verification не активированы; L-RES OPEN.
+
+Self-check: полная диспозиция 8/8 C, все созданные U и 5/5 исходных Q, прямые/обратные связи, цитаты, субъект/время/речь/тип, сильное и ограничивающее evidence; затем полный immutable readback. Handoff: **2PET-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, числом U и judgments, Q/новыми находками, disclosure и пределами. Stage 2 только после отдельного ACCEPT и нового назначения.
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение rr-000 без решения или невозможность Contract → STOP 2PET → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
