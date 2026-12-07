@@ -119,3 +119,18 @@ Self-check: полная диспозиция 0/0 C, все созданные U
 - R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
+
+
+---
+
+## 3JHN-D007 — Lead: ACCEPT полного Stage 1
+
+**07.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил [3JHN-D006](#3jhn-d006--researcher-полный-stage-1-submitted--not-accepted--lead) и [rr-001](./rr-001_3JHN_Primary_Observations.md), commit 829de166627aca58f56f1c167395e2b0a2ba1c53, blob 94aceffb8e61211ef40368bbe7bcd7962f63a798.
+
+**Review:** полная disposition **15/15 ledger; 0 C / 0 Q → 0 U**; judgments **0 / 0 / 0 / 0**; исходные Q **0/0 OPEN / NOT VERIFIED**. Все U имеют обратную U→C/Q трассу, pinned RST evidence, субъект/ясность, время, речевую форму, action/role/relation/result, мотивированный judgment, confidence, альтернативу и limitation.
+
+Zero-result output принят: новых loci нет, 1:7, 1:11 и split 14/15 не переоткрыты; это не пропуск этапа и не книжное закрытие.
+
+Новых loci, Q или corrections rr-000/source нет. R/S/NB/NM, groups, книжный/межкнижный вывод и Verification отсутствуют. Disclosure волны достаточно; переноса соседних evidence или judgment-схемы не выявлено. Immutable readback и blob совпадают с D203. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
