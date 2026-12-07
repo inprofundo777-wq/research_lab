@@ -4234,3 +4234,65 @@ Zero-result 3JHN принят как самостоятельный Stage 1 resu
 **RETURN / STOP / PARTIAL STOP не применяются.** L-RES остаётся OPEN. Пять ACCEPT открывают Stage 2-wave по D198; дополнительная остановка у Owner не требуется. Следующее действие Lead — немедленно записать пять местных Stage 2 assignments и единое назначение Researcher.
 
 **Статус: STAGE 1 ×5 ACCEPT / STAGE 2 READY FOR IMMEDIATE ASSIGNMENT. Ownership → Research Project Lead.**
+
+ 
+---
+
+## IP-001-D205 — Lead: полное единое назначение Researcher на Stage 2-wave PHM/2PET/2JHN/3JHN/JUD
+
+**07.12.2026 (Europe/Tallinn). STAGE 2 ×5 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner D198, пять Stage 1 ACCEPT [D204](#ip-001-d204--lead-пять-самостоятельных-stage-1-accept-phm2pet2jhn3jhnjud) и WAVE-OC-5-v0.1. Research Project Lead v0.1 / Package C; единая волна внутрикнижной Repetition and Boundary Mapping.
+
+**Адресат:** Researcher v0.1 / Package C. Один Stage 2-заход в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**, с пятью самостоятельными evidence maps и без межкнижного сравнения.
+
+| Книга | Полное местное назначение | Stage 1 input | Target |
+|---|---|---|---|
+| PHM | [PHM-D008](./Research/PHM/DECISIONS.md#phm-d008--lead-полное-назначение-researcher-на-stage-2), commit `5e03348928768ec81375d3436ebeda318f5aa3ae`, blob `6e777491a7352203a329556c5f7a1427d88e5034` | 2 U / 2 C / 2 Q | `Research/IP-001/Research/PHM/rr-002_PHM_Repetition_Stable_Evidence_Map.md` |
+| 2PET | [2PET-D008](./Research/2PET/DECISIONS.md#2pet-d008--lead-полное-назначение-researcher-на-stage-2), commit `cc960dd6d5b635474d3101f9862549f6eca877be`, blob `8df0035dc129ad61f6067798f05ac27b77cda574` | 8 U / 8 C / 5 Q | `Research/IP-001/Research/2PET/rr-002_2PET_Repetition_Stable_Evidence_Map.md` |
+| 2JHN | [2JHN-D008](./Research/2JHN/DECISIONS.md#2jhn-d008--lead-полное-назначение-researcher-на-stage-2), commit `d19a79b1a91fbb38814fe421d2449b22093f00ea`, blob `239bb0416efeffe107216524a9f6d413094984c2` | 2 U / 2 C / 2 Q | `Research/IP-001/Research/2JHN/rr-002_2JHN_Repetition_Stable_Evidence_Map.md` |
+| 3JHN | [3JHN-D008](./Research/3JHN/DECISIONS.md#3jhn-d008--lead-полное-назначение-researcher-на-stage-2), commit `f1534e8b39e9cc3cb2d58af8a8cbeeb875171237`, blob `8e23b212f187e6dcbb0d1cde4c806ac6fe4f6cff` | 0 U / 0 C / 0 Q | `Research/IP-001/Research/3JHN/rr-002_3JHN_Repetition_Stable_Evidence_Map.md` |
+| JUD | [JUD-D008](./Research/JUD/DECISIONS.md#jud-d008--lead-полное-назначение-researcher-на-stage-2), commit `c5e1da0b293cee09a1ad051036e0aec5c791fbcd`, blob `31d41bb139f702214af94feccc691b6afa58b5ea` | 4 U / 4 C / 4 Q | `Research/IP-001/Research/JUD/rr-002_JUD_Repetition_Stable_Evidence_Map.md` |
+
+### BATCH-WAVE-S2-OC-5-v0.1
+
+Для каждой книги сравнить U только внутри её корпуса, без заранее заданного набора глаголов, групп или межкнижного шаблона. Различать:
+
+- **R** — доказанное существенное повторение;
+- **S** — сильное единичное evidence;
+- **NB** — адресное отрицательное/ограничивающее evidence;
+- **NM** — материальное сходство, которое нельзя объединить.
+
+Число записей и наличие R не предрешать. Каждая запись содержит русское название/функцию, входящие U/C/Q, loci/anchors и достаточный локальный текст, аргумент связи или несведения, альтернативу и границу. Все **16 U** получают явную disposition; все **16 C** восстановимы через U; все **13 Q** связаны и сохраняют OPEN / NOT VERIFIED. Дать пять полных матриц U→R/S/NB/NM/отдельная disposition/C/Q с исходными judgments. Не менять Stage 1 judgments ради повторов и не считать перекрытия U независимыми occurrences автоматически.
+
+### Zero-result route 3JHN
+
+3JHN создаёт самостоятельный rr-002, фиксирующий **0 U / 0 C / 0 Q → 0 R / 0 S / 0 NB / 0 NM** с трассой к принятым rr-001, rr-000 и 15/15 ledger. Новые records или loci ради заполнения этапа запрещены. Это не пропуск, не книжное закрытие и не основание переносить 2JHN.
+
+### Волновая изоляция
+
+Порядок **PHM → 2PET → 2JHN → 3JHN → JUD**. Перед следующей книгой раскрывать возникшую экспозицию от предыдущего rr-002, но не переносить его records, названия, схемы или выводы.
+
+- PHM: сходство двух формул благодати не считается R автоматически.
+- 2PET: U007/U008 не сливаются только по слову «долготерпение»; JUD не является repeat-key.
+- 2JHN: две разные relation-формы не объединяются по одному упоминанию Сына.
+- 3JHN: zero result сохраняется.
+- JUD: future/boundary records не строятся по параллелям 2PET.
+
+Нулевая или малая численность R допустима; сила evidence не измеряется частотой.
+
+### Handoff
+
+Для каждой книги выполнить полный self-check и immutable readback, затем записать местный **D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами.
+
+После пяти D009 записать одну следующую свободную проектную запись:
+
+**Researcher: Stage 2-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / NOT ACCEPTED → Lead**, с пятью раздельными разделами. Lead отдельно вынесет ACCEPT / RETURN / STOP.
+
+По Owner D198 после пяти ACCEPT Lead без дополнительной остановки сразу назначает Stage 3-wave. При локальном RETURN/STOP состав продолжения определяется только письменным PARTIAL STOP с доказанной независимостью.
+
+### STOP и границы
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q матрица или смешение namespace → сохранить evidence и **STOP затронутой книги → Lead**.
+
+Stage 3–4, Verification/MV/capability/P0, назначение оценщиков, preliminary groups, межкнижный синтез, NT-T и книжное закрытие этим назначением не разрешены. L-RES остаётся OPEN.
+
+**Статус: STAGE 2 ×5 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 3 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D205.**
