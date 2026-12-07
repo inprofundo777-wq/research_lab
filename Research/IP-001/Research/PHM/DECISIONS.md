@@ -23,3 +23,24 @@
 ### Verdict и следующий gate
 
 **ACCEPT READINESS PHM.** Книга имеет положительный местный readiness-допуск, но **Stage 0 не разрешён**: D194/D195 не передали Lead перспективного полномочия Stage 0–3. Книга остаётся на паузе вместе с остальным пакетом до отдельного решения Owner. Stage 0–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+
+---
+
+## PHM-D002 — Lead: полное назначение Researcher на Stage 0
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner [IP-001-D198](../../DECISIONS.md#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route), readiness ACCEPT [PHM-D001](#phm-d001--lead-readiness-филимону-принята-до-отбора), общий WAVE-OC-5-v0.1 и BATCH-WAVE-S0-OC-5-v0.1. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — полный Corpus Mapping только Филимону.
+
+**Immutable inputs:** [source](./source_PHM_RST_2026-12-07.md) commit 085c5573f53a730607ff18639658708d85afeaaf / blob 275fa62b2d26fcc9b34eaec00fe783b6da448dea, **1/1 глав, 25/25 стихов**; [readiness](../../Planning/PHM-Readiness-2026-12-07.md) commit 5f64400a0795f2f85cb4661ce6fb5f15312546f8 / blob ae85ce8e8111442854623b1fd0aa810e58698b51; местная [card](../../Planning/PHM-Local-Installation-Card-v0.1.md) commit 6ee201f97d0c23869fd0753a469bcf4cc9ba32ac / blob b8ba5b7ebdfadf98abb4eddc3ea7aeaa9ec2b049. C-SRC/C-EXP/C-SEQ закрыты PHM-D001; L-RES OPEN.
+
+**Target:** Research/IP-001/Research/PHM/rr-000_PHM_Stage0_Corpus_Map.md. До первого отбора датировать local Lock и обновить disclosure полной экспозиции после всей readiness-wave PHM/2PET/2JHN/3JHN/JUD. Соседние книги и их будущие rr-000 не являются evidence или шаблоном.
+
+Составить полный ledger **25/25 стихов** с проверяемыми словесными границами и для каждого стиха кандидатом либо мотивированным существенным неотбором. Для самостоятельных кандидатов использовать PHM-C001…: locus, связный локальный контекст, цитата по pinned RST, субъект, время, речевая/жанровая форма, action/role/relation/result, Criteria 1–5, основание и существенная неопределённость. PHM-Q001… создавать только при материальной зависимости: locus/C, конкурирующие варианты, возможное влияние, требуемая проверка и **OPEN / NOT VERIFIED**.
+
+**Местный guardrail:** Различать действия Павла, Филимона, Онисима и иных людей; молитву, пожелание, благословение, отношение «во Христе» и прямое действие Христа. Знакомый сюжет Онисима не задаёт готовых loci.
+
+Не создавать U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, межкнижный синтез или книжный вывод. Не привлекать другие переводы, греческий текст, комментарии, экспертов или внешнюю Verification; возникшую зависимость фиксировать Q.
+
+Полностью прочитать обратно rr-000, проверить 1/1 и 25/25, локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **PHM-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
+
+Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP PHM → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
