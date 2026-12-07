@@ -157,3 +157,19 @@ Self-check: полная диспозиция 2/2 C, все созданные U
 Self-check и immutable readback. Handoff: **2JHN-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами. Stage 3 только после ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q матрица или смешение namespace → STOP 2JHN → Lead. Stage 3–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## 2JHN-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено 2JHN-D008 / IP-001-D205. Создан [`rr-002_2JHN_Repetition_Stable_Evidence_Map.md`](./rr-002_2JHN_Repetition_Stable_Evidence_Map.md), commit `c1b08c25d88d88195d5754c180100f75cf7a4179`, blob `28b43cb91ea530332b809f1a6f37cdf98a131c20`.
+
+- Охват: **2/2 U, 2/2 C, 2/2 Q**.
+- Records: **R 0 / S 0 / NB 0 / NM 1**.
+- Readback: 2 774 Unicode-символа, 3 926 UTF-8 bytes, 53 строки; один NM-record.
+- Source-relation 1:3 и object-relation 1:9 сопоставлены, но не объединены в повтор действия; judgments не изменены.
+- Все Q OPEN / NOT VERIFIED; новых loci/Q/corrections нет. 3JHN не использован как repeat-key.
+- Stage 3/groups/Verification отсутствуют; STOP не сработал.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 3 не открыт.**
