@@ -1,7 +1,7 @@
 # JUD — evidence-only readiness / disclosure
 
 **Дата:** 07.12.2026 (Europe/Tallinn)  
-**Lock:** 08:51 EET, непосредственно перед содержательным чтением JUD.  
+**Lock:** 08:22 EET, непосредственно перед содержательным чтением JUD.  
 **Роль:** Researcher v0.1 / Package C  
 **Основание:** IP-001-D195; readiness only.  
 **Статус:** SUBMITTED / SELECTION NOT AUTHORIZED.
@@ -12,9 +12,9 @@
 - WAVE-OC-5 commit `5ba6efe6004f256ebd5e8694c2a0698f42453126`, blob `4591f605f1f8ebe41d01ce93089d278eb7b328e5`.
 - JUD card commit `b9e6370d64b3f85c1177093de939d62581e53c1b`, blob `0b53d01b1878c1d3a331eaff889e21f1ebd87c96`.
 - Audit ×5 commit `43732f7c09f3fb1e66e07b4f57cc95c7b10d9d9e`, blob `54d9577a865befad84ee1cd3da576a215aaf5414`.
-- [`source_JUD_RST_2026-12-07.md`](../Research/JUD/source_JUD_RST_2026-12-07.md), commit `460637533d028de0a1f81779ee749271d07586ef`, blob `c2421a342dd4113a3a4324a35f2894a9245d77b9`.
+- [`source_JUD_RST_2026-12-07.md`](../Research/JUD/source_JUD_RST_2026-12-07.md), commit `25f1e1112ae60a726f4f43ab61dea6bcefdb847d`, blob `a0417b56b646f486f8b7fee74f8570981b75dd02`.
 
-Носитель: bible.by, https://bible.by/syn/51/1/, SYN/RST; доступ 07.12.2026 08:51 EET. Точная цифровая редакция UNKNOWN.
+Носитель: bible.by, https://bible.by/syn/51/1/, SYN/RST; доступ 07.12.2026 08:22 EET. Точная цифровая редакция UNKNOWN.
 
 Проверено: 1/1 глава, 25/25 стихов, границы 1:1–1:25; без пропусков, дублей, перестановок и усечения. Source readback: 4 066 Unicode-символов, 7 115 UTF-8 bytes, 51 строка, 25 стиховых строк.
 
