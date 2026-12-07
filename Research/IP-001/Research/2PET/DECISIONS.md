@@ -188,3 +188,36 @@ R001 связывает U007/U008 по общей субъектно-време�
 Новых loci/Q/corrections, Stage 3 groups, межкнижного сравнения или Verification нет. Disclosure волны достаточно; переноса соседних records/схем не выявлено. Immutable readback и blob совпадают с D206. L-RES остаётся OPEN.
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-002 принят как Repetition / Stable Evidence map, не окончательная классификация или книжный вывод. Stage 3 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
+
+
+---
+
+## 2PET-D011 — Lead: полное назначение Researcher на Stage 3
+
+**07.12.2026 (Europe/Tallinn). STAGE 3 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner IP-001-D198, сводное решение Lead IP-001-D207 и местный Stage 2 ACCEPT [2PET-D010](#2pet-d010--lead-accept-полного-stage-2). Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — Preliminary Research Groups только 2PET.
+
+**Immutable input:** принятый rr-002 из 2PET-D010; R 1 / S 4 / NB 2 / NM 0; 8 U / 8 C / 5 Q. Принятые rr-001, rr-000, pinned source и readiness используются только для обратной трассировки. Соседние книги и их группы не являются evidence, group-template или основанием для объединения.
+
+**Target:** Research/IP-001/Research/2PET/rr-003_2PET_Preliminary_Research_Groups.md. До работы датировать local Lock и раскрыть полную экспозицию после IP-001-D206/D207 и доступных Stage 3 outputs этой wave.
+
+Построить только предварительные внутрикнижные research groups. Все Stage 2 records должны получить явную disposition: включён в одну или несколько названных групп с указанием функции либо сохранён отдельно с мотивированной причиной. Для каждой группы дать:
+
+- русское название и ограниченное рабочее определение;
+- критерии включения и исключения;
+- точный состав records → U → C → loci/anchors и достаточное pinned evidence;
+- доказанное сходство и существенные различия;
+- ближайшие исключения и boundary evidence;
+- субъект, время, речевую форму и тип evidence;
+- сильнейшую альтернативу и предел вывода;
+- влияние NB/NM и связанных Q;
+- явный статус **PRELIMINARY / NOT VERIFIED**.
+
+Дать полные матрицы records/U/C/Q → groups или separate disposition. Каждую исходную Q сохранить OPEN / NOT VERIFIED и включить в адресную future verification queue: приоритет, точное решение, которое требуется, затронутые groups/records/U/C/loci, возможное изменение результата, нужный ресурс CTX/LANG/TEXT и условие допустимого сохранения открытости. Новые Q допустимы только при материальной зависимости и не закрываются без разрешённого ресурса.
+
+**Местный контроль:** R001, S001–S004 и NB001–NB002 получают явную disposition. Один record нельзя молча дублировать между группами; если он поддерживает более одной, указать основную и вторичную функцию. Все 5 Q входят в verification queue.
+
+Не менять Stage 1 judgments и Stage 2 records, не создавать межкнижный синтез, итоговую книжную классификацию, Verification/MV или NT-T. Существенная ошибка immutable input, новый locus или необходимость переписать record → отдельная датированная correction note Lead; silent rewrite запрещён. Внешние переводы, греческий текст, комментарии, эксперты и Verification не активированы; L-RES остаётся OPEN.
+
+Self-check: полная disposition всех records/U/C/Q, доказательная трасса каждой группы и полная verification queue; затем immutable readback с commit/blob и counts. Handoff: **2PET-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead**. Self-check не является ACCEPT.
+
+Конфликт authority/нормы, source/exposure defect, перенос соседней схемы, изменение immutable judgments/records без решения, неполная disposition или искусственная группа → сохранить evidence и STOP 2PET → Lead. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
