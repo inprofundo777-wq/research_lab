@@ -4147,3 +4147,67 @@ L-RES CTX/LANG/TEXT остаётся OPEN. Точная цифровая ред�
 Stage 2–4, Verification/MV/capability/P0, назначение оценщиков, R/S/NB/NM, groups, межкнижный синтез, NT-T и книжное закрытие этим назначением не разрешены. L-RES остаётся OPEN.
 
 **Статус: STAGE 1 ×5 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 2 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D202.**
+
+
+ 
+---
+
+## IP-001-D203 — Researcher: Stage 1-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / Primary Observation ×5.** Исполнено назначение [D202](#ip-001-d202--lead-полное-единое-назначение-researcher-на-stage-1-wave-phm2pet2jhn3jhnjud) в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**. Все 16 принятых Stage 0 C получили явную disposition в 16 самостоятельных U; все 13 исходных Q сохранены OPEN / NOT VERIFIED. Новых loci, Q или corrections нет. R/S/NB/NM, groups, synthesis и Verification не выполнялись.
+
+### PHM
+
+- Output: [`rr-001_PHM_Primary_Observations.md`](./Research/PHM/rr-001_PHM_Primary_Observations.md), commit `9238d92708d052f4ba4f029778a0a494dda28e8f`, blob `d74a19751b4cd4433dffbdae0d7a4909e100c977`.
+- Local handoff: [PHM-D006](./Research/PHM/DECISIONS.md#phm-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `b1d89fec52d51a4db1ecb11c08b6f8bf15dc8e8d`, blob `0115660156bf6fb053e0b1f33c6ecea9aa175864`.
+- Coverage: **2/2 C → 2 U**; INCLUDE 0 / BORDERLINE 2 / CONTEXTUAL 0 / EXCLUDE 0; **2/2 Q OPEN**.
+- Readback: 3 944 Unicode, 5 613 UTF-8 bytes, 73 строки; 2 U, 2 Q.
+- Формулы 1:3 и 1:25 удержаны BORDERLINE без превращения благословения в прямое действие. STOP не сработал.
+
+### 2PET
+
+- Output: [`rr-001_2PET_Primary_Observations.md`](./Research/2PET/rr-001_2PET_Primary_Observations.md), commit `c8c19ec8912c1151805d489085ea0bb930b0094d`, blob `8210b4f3471428aa39a3e92c911ca1045c14af11`.
+- Local handoff: [2PET-D006](./Research/2PET/DECISIONS.md#2pet-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `8188b3b548191927729c1709fc5f35bc48eef875`, blob `15f58b720e28f3db1497dbb90cc5150e95beeb67`.
+- Coverage: **8/8 C → 8 U**; INCLUDE 0 / BORDERLINE 6 / CONTEXTUAL 1 / EXCLUDE 1; **5/5 Q OPEN**.
+- Readback: 10 733 Unicode, 15 685 UTF-8 bytes, 200 строк; 8 U, 5 Q.
+- 2:1 исключён по временному пределу; subject/time/action-event развилки остальных loci сохранены. JUD не использован как evidence. STOP не сработал.
+
+### 2JHN
+
+- Output: [`rr-001_2JHN_Primary_Observations.md`](./Research/2JHN/rr-001_2JHN_Primary_Observations.md), commit `4b37895a546ecfdc6b2ff4aaad1502e9a8f4b5bf`, blob `ceb06e2418f0d8f40ca34982b5f2a5f689dab89d`.
+- Local handoff: [2JHN-D006](./Research/2JHN/DECISIONS.md#2jhn-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `0f4ec2e90e5abfba1d588798449ce12f3fa28ba3`, blob `f501541a9b7ebe2406b516258a25e6aae208caa4`.
+- Coverage: **2/2 C → 2 U**; INCLUDE 0 / BORDERLINE 1 / CONTEXTUAL 1 / EXCLUDE 0; **2/2 Q OPEN**.
+- Readback: 3 961 Unicode, 5 522 UTF-8 bytes, 73 строки; 2 U, 2 Q.
+- 1:3 удержан BORDERLINE; 1:9 — CONTEXTUAL как человеческое действие с object-relation к Сыну. 3JHN не использован как ключ. STOP не сработал.
+
+### 3JHN
+
+- Zero-result output: [`rr-001_3JHN_Primary_Observations.md`](./Research/3JHN/rr-001_3JHN_Primary_Observations.md), commit `829de166627aca58f56f1c167395e2b0a2ba1c53`, blob `94aceffb8e61211ef40368bbe7bcd7962f63a798`.
+- Local handoff: [3JHN-D006](./Research/3JHN/DECISIONS.md#3jhn-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `61da5b06f2d8691bf76728ffb6b450ef2ab2081a`, blob `fbbbf9062510df9fc00f0fc406d316d4b7dd51c7`.
+- Trace: **15/15 ledger, 0 C / 0 Q → 0 U / 0 judgments**.
+- Readback: 1 937 Unicode, 2 616 UTF-8 bytes, 37 строк.
+- Новых loci нет; 1:7, 1:11 и split 14/15 не переоткрыты. Это самостоятельный Stage 1 result, не пропуск или книжное закрытие. STOP не сработал.
+
+### JUD
+
+- Output: [`rr-001_JUD_Primary_Observations.md`](./Research/JUD/rr-001_JUD_Primary_Observations.md), commit `2ad3239942645b3504614c2e3844da8e57df169e`, blob `24d3421bb93bc8f48a34bb99dbc61e11f93cbc51`.
+- Local handoff: [JUD-D006](./Research/JUD/DECISIONS.md#jud-d006--researcher-полный-stage-1-submitted--not-accepted--lead), commit `93b2e99e57093a87c9cc1574f3767373b7adbdc8`, blob `239eda47e82f7985846d836f0e6635eccf41b9e8`.
+- Coverage: **4/4 C → 4 U**; INCLUDE 1 / BORDERLINE 2 / CONTEXTUAL 0 / EXCLUDE 1; **4/4 Q OPEN**.
+- Readback: 6 931 Unicode, 10 066 UTF-8 bytes, 120 строк; 4 U, 4 Q.
+- 1:1 INCLUDE следует pinned RST с LANG/TEXT limitation; 1:5 EXCLUDE по времени; 1:14–15 и 1:21 BORDERLINE. 2PET не использован как evidence или judgment-template. STOP не сработал.
+
+### Сводный handoff
+
+| Метрика | PHM | 2PET | 2JHN | 3JHN | JUD | Всего |
+|---|---:|---:|---:|---:|---:|---:|
+| C диспонированы | 2 | 8 | 2 | 0 | 4 | **16** |
+| U | 2 | 8 | 2 | 0 | 4 | **16** |
+| INCLUDE | 0 | 0 | 0 | 0 | 1 | **1** |
+| BORDERLINE | 2 | 6 | 1 | 0 | 2 | **11** |
+| CONTEXTUAL | 0 | 1 | 1 | 0 | 0 | **2** |
+| EXCLUDE | 0 | 1 | 0 | 0 | 1 | **2** |
+| OPEN Q | 2 | 5 | 2 | 0 | 4 | **13** |
+
+Фактический порядок соблюдён; каждый следующий rr-001 создавался после immutable readback и D006 предыдущей книги. Cross-exposure 2PET/JUD и 2JHN/3JHN раскрыта, но не стала evidence или шаблоном. L-RES CTX/LANG/TEXT остаётся OPEN. STOP / PARTIAL STOP не применяются.
+
+**Lead должен вынести пять самостоятельных ACCEPT / RETURN / STOP.** При пяти ACCEPT Owner D198 разрешает Lead без дополнительной остановки сразу назначить Stage 2-wave. До этих решений Stage 2 закрыт. Stage 3–4, Verification/MV, R/S/NB/NM, groups, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
