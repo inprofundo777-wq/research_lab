@@ -157,3 +157,19 @@ Self-check: полная диспозиция 2/2 C, все созданные U
 Self-check и immutable readback. Handoff: **PHM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами. Stage 3 только после ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q матрица или смешение namespace → STOP PHM → Lead. Stage 3–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## PHM-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено PHM-D008 / IP-001-D205. Создан [`rr-002_PHM_Repetition_Stable_Evidence_Map.md`](./rr-002_PHM_Repetition_Stable_Evidence_Map.md), commit `afcd2fea7d829a7edaec5054fc71eba6e1c6af1d`, blob `40f42a6a558f383c49d471a93334b582669253be`.
+
+- Охват: **2/2 U, 2/2 C, 2/2 Q**.
+- Records: **R 0 / S 0 / NB 0 / NM 1**.
+- Readback: 2 922 Unicode-символа, 4 274 UTF-8 bytes, 53 строки; один NM-record.
+- Обе формулы благодати сопоставлены в PHM-NM001, но не признаны повтором автоматически; judgments не изменены.
+- Все Q OPEN / NOT VERIFIED; новых loci/Q/corrections нет.
+- Соседние rr-002 не использовались; Stage 3/groups/Verification отсутствуют; STOP не сработал.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 3 не открыт.**
