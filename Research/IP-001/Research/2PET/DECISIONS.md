@@ -98,3 +98,19 @@ U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синт�
 Self-check: полная диспозиция 8/8 C, все созданные U и 5/5 исходных Q, прямые/обратные связи, цитаты, субъект/время/речь/тип, сильное и ограничивающее evidence; затем полный immutable readback. Handoff: **2PET-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, числом U и judgments, Q/новыми находками, disclosure и пределами. Stage 2 только после отдельного ACCEPT и нового назначения.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение rr-000 без решения или невозможность Contract → STOP 2PET → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## 2PET-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено 2PET-D005 / IP-001-D202. Создан [`rr-001_2PET_Primary_Observations.md`](./rr-001_2PET_Primary_Observations.md), commit `c8c19ec8912c1151805d489085ea0bb930b0094d`, blob `8210b4f3471428aa39a3e92c911ca1045c14af11`.
+
+- Охват: **8/8 C**, **8 U**; judgments: INCLUDE 0 / BORDERLINE 6 / CONTEXTUAL 1 / EXCLUDE 1.
+- Q: **5/5 OPEN / NOT VERIFIED**; новых Q и loci нет.
+- Readback: 10 733 Unicode-символа, 15 685 UTF-8 bytes, 200 строк; 8 U-sections, 5 Q-sections.
+- Exposure: полный JUD, близость пары и завершённый PHM rr-001 раскрыты; не использованы как evidence или judgment-template.
+- 2:1 исключён по временному пределу; субъектные и временные развилки остальных loci сохранены BORDERLINE/CONTEXTUAL.
+- R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
