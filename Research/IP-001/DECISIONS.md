@@ -4296,3 +4296,65 @@ Zero-result 3JHN принят как самостоятельный Stage 1 resu
 Stage 3–4, Verification/MV/capability/P0, назначение оценщиков, preliminary groups, межкнижный синтез, NT-T и книжное закрытие этим назначением не разрешены. L-RES остаётся OPEN.
 
 **Статус: STAGE 2 ×5 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 3 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D205.**
+
+
+ 
+---
+
+## IP-001-D206 — Researcher: Stage 2-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / Repetition and Stable Evidence Mapping ×5.** Исполнено назначение [D205](#ip-001-d205--lead-полное-единое-назначение-researcher-на-stage-2-wave-phm2pet2jhn3jhnjud) в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**. Все 16 U, 16 C и 13 Q получили полную внутрикнижную трассу. Stage 1 judgments сохранены; новых loci/Q/corrections нет. Preliminary groups, synthesis и Verification не выполнялись.
+
+### PHM
+
+- Output: [`rr-002_PHM_Repetition_Stable_Evidence_Map.md`](./Research/PHM/rr-002_PHM_Repetition_Stable_Evidence_Map.md), commit `afcd2fea7d829a7edaec5054fc71eba6e1c6af1d`, blob `40f42a6a558f383c49d471a93334b582669253be`.
+- Local handoff: [PHM-D009](./Research/PHM/DECISIONS.md#phm-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `71f75e8dcd4fd88e6001638f6533ae84ac06d3e6`, blob `f955d06d78a15e8c7596786bc812772ca0335cab`.
+- Coverage: **2/2 U, 2/2 C, 2/2 Q**; records **R 0 / S 0 / NB 0 / NM 1**.
+- Readback: 2 922 Unicode, 4 274 UTF-8 bytes, 53 строки.
+- Две формулы благодати сопоставлены, но не признаны повтором автоматически. STOP не сработал.
+
+### 2PET
+
+- Output: [`rr-002_2PET_Repetition_Stable_Evidence_Map.md`](./Research/2PET/rr-002_2PET_Repetition_Stable_Evidence_Map.md), commit `b42a2788ba73c00c77006fe669c8e0942dc1c075`, blob `8c244cddbfe00a45797a1660ea9a763091d2cef1`.
+- Local handoff: [2PET-D009](./Research/2PET/DECISIONS.md#2pet-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `61b50996ed56e73d78061e848c63644c28ae9310`, blob `787182ea7d9e822ae1acd38338ff8ff11849cab3`.
+- Coverage: **8/8 U, 8/8 C, 5/5 Q**; records **R 1 / S 4 / NB 2 / NM 0**.
+- Readback: 5 989 Unicode, 9 162 UTF-8 bytes, 109 строк.
+- U007/U008 образуют R001 по общей субъектно-временной и спасительной конфигурации, не только по слову «долготерпение»; Q005 остаётся OPEN. JUD не использован как repeat-key. STOP не сработал.
+
+### 2JHN
+
+- Output: [`rr-002_2JHN_Repetition_Stable_Evidence_Map.md`](./Research/2JHN/rr-002_2JHN_Repetition_Stable_Evidence_Map.md), commit `c1b08c25d88d88195d5754c180100f75cf7a4179`, blob `28b43cb91ea530332b809f1a6f37cdf98a131c20`.
+- Local handoff: [2JHN-D009](./Research/2JHN/DECISIONS.md#2jhn-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `236f3c04e96b35fc5dd36e4994a6b173aaeafcbe`, blob `38ef34e086895aacdf729c3d0987ff5341fa2ddf`.
+- Coverage: **2/2 U, 2/2 C, 2/2 Q**; records **R 0 / S 0 / NB 0 / NM 1**.
+- Readback: 2 774 Unicode, 3 926 UTF-8 bytes, 53 строки.
+- Source-relation 1:3 и object-relation 1:9 сопоставлены, но не объединены в повтор действия. 3JHN не использован как key. STOP не сработал.
+
+### 3JHN
+
+- Zero-result output: [`rr-002_3JHN_Repetition_Stable_Evidence_Map.md`](./Research/3JHN/rr-002_3JHN_Repetition_Stable_Evidence_Map.md), commit `3748bac2bbf9edd836b198eb2d227808d8b24407`, blob `958002544b58f16f818f6e18697d4742daed9c79`.
+- Local handoff: [3JHN-D009](./Research/3JHN/DECISIONS.md#3jhn-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `3b16ea7307c8ffa521415e3e44c679bc575e558c`, blob `362d465bbe58ae8a19a81813aea26c12e27dcfb4`.
+- Trace: **15/15 ledger → 0 C / 0 Q → 0 U → R 0 / S 0 / NB 0 / NM 0**.
+- Readback: 1 554 Unicode, 1 984 UTF-8 bytes, 35 строк.
+- Новые records/loci не создавались; это самостоятельный результат, не пропуск или книжное закрытие. STOP не сработал.
+
+### JUD
+
+- Output: [`rr-002_JUD_Repetition_Stable_Evidence_Map.md`](./Research/JUD/rr-002_JUD_Repetition_Stable_Evidence_Map.md), commit `f8dd6fd2d64f710c6efab5a3b0b2c58baefa2a95`, blob `138833c6b5f954ec6fc45fe94ea5dad790f14606`.
+- Local handoff: [JUD-D009](./Research/JUD/DECISIONS.md#jud-d009--researcher-полный-stage-2-submitted--not-accepted--lead), commit `201c822ceef8284756693232e531906f8f37aac0`, blob `78c4823286587f3a2a5232e5343917408359ad6d`.
+- Coverage: **4/4 U, 4/4 C, 4/4 Q**; records **R 0 / S 3 / NB 1 / NM 0**.
+- Readback: 4 282 Unicode, 6 287 UTF-8 bytes, 80 строк.
+- Future judgment и mercy сохранены отдельными S; древний исход — NB по времени. 2PET не использован как repeat-key или literary-dependence key. STOP не сработал.
+
+### Сводный handoff
+
+| Records | PHM | 2PET | 2JHN | 3JHN | JUD | Всего |
+|---|---:|---:|---:|---:|---:|---:|
+| R | 0 | 1 | 0 | 0 | 0 | **1** |
+| S | 0 | 4 | 0 | 0 | 3 | **7** |
+| NB | 0 | 2 | 0 | 0 | 1 | **3** |
+| NM | 1 | 0 | 1 | 0 | 0 | **2** |
+| **Всего records** | **1** | **7** | **1** | **0** | **4** | **13** |
+
+Все **16/16 U, 16/16 C и 13/13 Q** восстановимы через полные матрицы. Все Q остаются OPEN / NOT VERIFIED. Фактический порядок соблюдён; каждый следующий rr-002 создавался после immutable readback и D009 предыдущей книги. Cross-exposure раскрыта, но не стала evidence или record-template. L-RES остаётся OPEN. STOP / PARTIAL STOP не применяются.
+
+**Lead должен вынести пять самостоятельных ACCEPT / RETURN / STOP.** При пяти ACCEPT Owner D198 разрешает Lead без дополнительной остановки сразу назначить Stage 3-wave. До этих решений Stage 3 закрыт. Stage 4, Verification/MV, preliminary groups, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
