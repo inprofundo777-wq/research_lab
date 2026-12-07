@@ -44,3 +44,21 @@
 Полностью прочитать обратно rr-000, проверить 1/1 и 25/25, локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **PHM-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
 
 Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP PHM → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## PHM-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / Stage 0 Corpus Mapping.** Исполнено PHM-D002 в составе IP-001-D199.
+
+Создан полный [`rr-000_PHM_Stage0_Corpus_Map.md`](./rr-000_PHM_Stage0_Corpus_Map.md), commit `fe324c1de195c578c4030932e24d024cb6657e31`, blob `a642e3bb2556a4dd61431120a006653e448237d3`.
+
+- Coverage: **1/1 глава, 25/25 стихов**; полный ledger непрерывен.
+- Counts: **2 C** (`PHM-C001–C002`), **2 Q** (`PHM-Q001–Q002`), все Q **OPEN / NOT VERIFIED**.
+- Readback: 10 025 Unicode-символов, 16 928 UTF-8 bytes, 106 строк; 25 ledger rows, 2 candidate sections, 2 question sections.
+- Exposure: раскрыты полная readiness-wave, прежняя знакомость с Онисимом и установочные guardrails; соседние книги не использованы как evidence или шаблон.
+- Ограничения: точная цифровая редакция UNKNOWN; L-RES CTX/LANG/TEXT OPEN. Формулы 1:3 и 1:25 сохранены как кандидаты без преждевременного решения жанра и непосредственности.
+- U, judgments, R/S/NB/NM, groups, synthesis и Verification отсутствуют. STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Stage 1 не открыт.**
