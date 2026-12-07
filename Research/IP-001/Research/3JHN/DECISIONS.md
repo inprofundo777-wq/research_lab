@@ -82,3 +82,24 @@
 U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синтез, книжный вывод и внешняя Verification отсутствуют. Disclosure полной волны дано; переноса соседних evidence/namespace не выявлено. Immutable readback и blob совпадают с D200. L-RES CTX/LANG/TEXT остаётся OPEN.
 
 **Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 является принятой картой кандидатов, вопросов и существенных неотборов, а не установленным выводом о действиях. Stage 1 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
+
+
+---
+
+## 3JHN-D005 — Lead: полное назначение Researcher на Stage 1
+
+**07.12.2026 (Europe/Tallinn). STAGE 1 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner IP-001-D198, Stage 0 ACCEPT [3JHN-D004](#3jhn-d004--lead-accept-полного-stage-0) и общий BATCH-WAVE-S1-OC-5-v0.1. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — контролируемое Primary Observation только 3JHN.
+
+**Immutable inputs:** [rr-000](./rr-000_3JHN_Stage0_Corpus_Map.md) commit 62f89e5849261f0be80f6bde068a2a38c4378118 / blob e91cbd4bea314f2a042d149f8597816fe18e2251, **0 C / 0 Q**; соответствующий pinned source и readiness из 3JHN-D001; [Primary Observation Output Contract v0.2](../../IP-001_Primary_Observation_Output_Contract_v0.2.md), commit f2190f0d17aa1715da661d9eb856af8fe27efb7c, blob 9c22803752a2a99076f27dff97d086d411356eb3. Действуют D078, Methodology v0.4, Protocol v0.2 + addendum и Criteria v0.2.
+
+**Target:** Research/IP-001/Research/3JHN/rr-001_3JHN_Primary_Observations.md. До работы датировать local Lock и disclosure после D200/D201 и всех пяти Stage 0 maps. Собственный rr-000 — разрешённый input; соседние карты не evidence и не схема judgments.
+
+Все **0/0 C** получают явную C→U диспозицию; каждый созданный U имеет обратную U→C/Q трассировку. Число U и доля judgments не предрешены. Каждая U должна содержать: русское название; точный locus/контекст/цитату pinned RST; субъект и степень ясности; время и речевую форму; action/role/relation/result; мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**; confidence, альтернативы, ограничения и связанные Q. Все **0/0 Q** сохраняют происхождение, варианты, влияние, нужную CTX/LANG/TEXT проверку и OPEN / NOT VERIFIED, если ресурс не активирован.
+
+**Местный контроль без предрешения:** Создать явный zero-result Primary Observation output: подтвердить 0/0 C, 0/0 Q и отсутствие U/judgments, дать трассу к полному принятому ledger и объяснить, что новых loci не создавалось. 1:7, 1:11 и split 14/15 не переоткрывать; 2JHN не использовать как ключ.
+
+Не строить R/S/NB/NM, groups, книжный или межкнижный вывод. Существенный новый locus или необходимость исправить rr-000/source → отдельная датированная записка Lead, не silent rewrite. Другие переводы, греческий, комментарии, эксперты и Verification не активированы; L-RES OPEN.
+
+Self-check: полная диспозиция 0/0 C, все созданные U и 0/0 исходных Q, прямые/обратные связи, цитаты, субъект/время/речь/тип, сильное и ограничивающее evidence; затем полный immutable readback. Handoff: **3JHN-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, числом U и judgments, Q/новыми находками, disclosure и пределами. Stage 2 только после отдельного ACCEPT и нового назначения.
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение rr-000 без решения или невозможность Contract → STOP 3JHN → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
