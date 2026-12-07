@@ -162,3 +162,18 @@ Zero-result output принят: новых loci нет, 1:7, 1:11 и split 14/1
 Self-check и immutable readback. Handoff: **3JHN-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами. Stage 3 только после ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q матрица или смешение namespace → STOP 3JHN → Lead. Stage 3–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## 3JHN-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено 3JHN-D008 / IP-001-D205. Создан отдельный zero-result [`rr-002_3JHN_Repetition_Stable_Evidence_Map.md`](./rr-002_3JHN_Repetition_Stable_Evidence_Map.md), commit `3748bac2bbf9edd836b198eb2d227808d8b24407`, blob `958002544b58f16f818f6e18697d4742daed9c79`.
+
+- Трасса: **15/15 ledger → 0 C / 0 Q → 0 U / 0 judgments → R 0 / S 0 / NB 0 / NM 0**.
+- Readback: 1 554 Unicode-символа, 1 984 UTF-8 bytes, 35 строк.
+- Новых records/loci/Q/corrections нет; 1:7, 1:11 и split 14/15 не переоткрыты.
+- 2JHN и предыдущие rr-002 раскрыты как exposure, но не использованы как repeat-key.
+- Это самостоятельный Stage 2 result, не пропуск или книжное закрытие; STOP не сработал.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 3 не открыт.**
