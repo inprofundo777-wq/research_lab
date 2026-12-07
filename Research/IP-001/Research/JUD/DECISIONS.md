@@ -173,3 +173,18 @@ Self-check и immutable readback. Handoff: **JUD-D009 — Researcher: полны
 - Stage 3/groups/Verification отсутствуют; STOP не сработал.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 3 не открыт.**
+
+
+---
+
+## JUD-D010 — Lead: ACCEPT полного Stage 2
+
+**07.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил [JUD-D009](#jud-d009--researcher-полный-stage-2-submitted--not-accepted--lead) и [rr-002](./rr-002_JUD_Repetition_Stable_Evidence_Map.md), commit f8dd6fd2d64f710c6efab5a3b0b2c58baefa2a95, blob 138833c6b5f954ec6fc45fe94ea5dad790f14606.
+
+**Review:** records **R 0 / S 3 / NB 1 / NM 0**; полный охват **4 U / 4 C / 4 Q**. Все U имеют явную Stage 2 disposition, все C восстановимы через U, все исходные Q связаны и остаются OPEN / NOT VERIFIED. Исходные Stage 1 judgments сохранены.
+
+Три S сохраняют разные post-ascension/future functions; NB001 удерживает древний исход вне временного scope. Суд и милость не слиты по общей эсхатологии; 2PET не использован как repeat-key.
+
+Новых loci/Q/corrections, Stage 3 groups, межкнижного сравнения или Verification нет. Disclosure волны достаточно; переноса соседних records/схем не выявлено. Immutable readback и blob совпадают с D206. L-RES остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-002 принят как Repetition / Stable Evidence map, не окончательная классификация или книжный вывод. Stage 3 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
