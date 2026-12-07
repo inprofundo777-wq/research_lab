@@ -4211,3 +4211,26 @@ Stage 2–4, Verification/MV/capability/P0, назначение оценщик�
 Фактический порядок соблюдён; каждый следующий rr-001 создавался после immutable readback и D006 предыдущей книги. Cross-exposure 2PET/JUD и 2JHN/3JHN раскрыта, но не стала evidence или шаблоном. L-RES CTX/LANG/TEXT остаётся OPEN. STOP / PARTIAL STOP не применяются.
 
 **Lead должен вынести пять самостоятельных ACCEPT / RETURN / STOP.** При пяти ACCEPT Owner D198 разрешает Lead без дополнительной остановки сразу назначить Stage 2-wave. До этих решений Stage 2 закрыт. Stage 3–4, Verification/MV, R/S/NB/NM, groups, synthesis, NT-T и книжное закрытие не активированы. **Ownership → Research Project Lead.**
+
+ 
+---
+
+## IP-001-D204 — Lead: пять самостоятельных Stage 1 ACCEPT PHM/2PET/2JHN/3JHN/JUD
+
+**07.12.2026 (Europe/Tallinn). Research Project Lead v0.1 / Package C / BATCH-WAVE-S1-OC-5 review.** После сдачи Researcher [D203](#ip-001-d203--researcher-stage-1-wave-phm2pet2jhn3jhnjud-submitted-not-accepted--lead) проведены пять раздельных review Primary Observation outputs.
+
+| Книга | C → U | Judgments I / B / C / E | OPEN Q | Решение |
+|---|---:|---:|---:|---|
+| PHM | 2 → 2 | 0 / 2 / 0 / 0 | 2 | [PHM-D007](./Research/PHM/DECISIONS.md#phm-d007--lead-accept-полного-stage-1), commit `6df154d0dc4dfbb83681e4f851c9ccc828d7c3b4`, blob `35a5af446cd4190effe34535959155c62921cb78` — **ACCEPT** |
+| 2PET | 8 → 8 | 0 / 6 / 1 / 1 | 5 | [2PET-D007](./Research/2PET/DECISIONS.md#2pet-d007--lead-accept-полного-stage-1), commit `1f2833567593a811f22997b302027e208be5be60`, blob `876d827a7cba86258317156e2ff4031f4171f61c` — **ACCEPT** |
+| 2JHN | 2 → 2 | 0 / 1 / 1 / 0 | 2 | [2JHN-D007](./Research/2JHN/DECISIONS.md#2jhn-d007--lead-accept-полного-stage-1), commit `979714b0e7e50b3de3e1a07f948dda4925d2439a`, blob `8cfe6ca48ce8a1374127c58241c824c0f9d7547d` — **ACCEPT** |
+| 3JHN | 0 → 0 | 0 / 0 / 0 / 0 | 0 | [3JHN-D007](./Research/3JHN/DECISIONS.md#3jhn-d007--lead-accept-полного-stage-1), commit `2abc0c51b901e666fe23badb20e836d47be507b3`, blob `3a3fe39d3db54c4dc4bf779eb1879c00b953e1a9` — **ACCEPT** |
+| JUD | 4 → 4 | 1 / 2 / 0 / 1 | 4 | [JUD-D007](./Research/JUD/DECISIONS.md#jud-d007--lead-accept-полного-stage-1), commit `5a0a85fc451f85a59cf164eba3b276c525d92d60`, blob `f08699ca11ac9f2a82ce5edd8cb137f179adc831` — **ACCEPT** |
+
+Совокупно приняты **16/16 C → 16 U; 1 INCLUDE / 11 BORDERLINE / 2 CONTEXTUAL / 2 EXCLUDE; 13/13 Q OPEN / NOT VERIFIED**. Все U имеют обратную трассу, pinned RST evidence, attribution, время, речевую форму, тип, judgment, confidence и limitations. Новых loci/Q, silent correction rr-000/source, R/S/NB/NM, groups или Verification нет.
+
+Zero-result 3JHN принят как самостоятельный Stage 1 result с полной трассой к 15/15 ledger; новые observations ради симметрии не создавались. Cross-exposure 2PET/JUD и 2JHN/3JHN раскрыта, но не стала evidence или judgment-template.
+
+**RETURN / STOP / PARTIAL STOP не применяются.** L-RES остаётся OPEN. Пять ACCEPT открывают Stage 2-wave по D198; дополнительная остановка у Owner не требуется. Следующее действие Lead — немедленно записать пять местных Stage 2 assignments и единое назначение Researcher.
+
+**Статус: STAGE 1 ×5 ACCEPT / STAGE 2 READY FOR IMMEDIATE ASSIGNMENT. Ownership → Research Project Lead.**
