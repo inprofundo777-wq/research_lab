@@ -23,3 +23,24 @@
 ### Verdict и следующий gate
 
 **ACCEPT READINESS JUD.** Книга имеет положительный местный readiness-допуск, но **Stage 0 не разрешён**: D194/D195 не передали Lead перспективного полномочия Stage 0–3. Книга остаётся на паузе вместе с остальным пакетом до отдельного решения Owner. Stage 0–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+
+---
+
+## JUD-D002 — Lead: полное назначение Researcher на Stage 0
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner [IP-001-D198](../../DECISIONS.md#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route), readiness ACCEPT [JUD-D001](#jud-d001--lead-readiness-иуды-принята-до-отбора), общий WAVE-OC-5-v0.1 и BATCH-WAVE-S0-OC-5-v0.1. Research Project Lead v0.1 / Package C; адресат Researcher v0.1; режим — полный Corpus Mapping только Иуды.
+
+**Immutable inputs:** [source](./source_JUD_RST_2026-12-07.md) commit 25f1e1112ae60a726f4f43ab61dea6bcefdb847d / blob a0417b56b646f486f8b7fee74f8570981b75dd02, **1/1 глав, 25/25 стихов**; [readiness](../../Planning/JUD-Readiness-2026-12-07.md) commit ecd1448609c9bd63037ae399b500d4f28a29df3a / blob f3d094de69c9903168a72c3569d7cc03c5d6d0f1; местная [card](../../Planning/JUD-Local-Installation-Card-v0.1.md) commit b9e6370d64b3f85c1177093de939d62581e53c1b / blob 0b53d01b1878c1d3a331eaff889e21f1ebd87c96. C-SRC/C-EXP/C-SEQ закрыты JUD-D001; L-RES OPEN.
+
+**Target:** Research/IP-001/Research/JUD/rr-000_JUD_Stage0_Corpus_Map.md. До первого отбора датировать local Lock и обновить disclosure полной экспозиции после всей readiness-wave PHM/2PET/2JHN/3JHN/JUD. Соседние книги и их будущие rr-000 не являются evidence или шаблоном.
+
+Составить полный ledger **25/25 стихов** с проверяемыми словесными границами и для каждого стиха кандидатом либо мотивированным существенным неотбором. Для самостоятельных кандидатов использовать JUD-C001…: locus, связный локальный контекст, цитата по pinned RST, субъект, время, речевая/жанровая форма, action/role/relation/result, Criteria 1–5, основание и существенная неопределённость. JUD-Q001… создавать только при материальной зависимости: locus/C, конкурирующие варианты, возможное влияние, требуемая проверка и **OPEN / NOT VERIFIED**.
+
+**Местный guardrail:** Различать субъектов Бога, Христа, Духа, ангелов и людей, прошлый рассказ, будущий суд, повеления и доксологию. Полный 2PET известен как exposure, но его формулы не являются evidence JUD; направление литературной зависимости не решается.
+
+Не создавать U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, межкнижный синтез или книжный вывод. Не привлекать другие переводы, греческий текст, комментарии, экспертов или внешнюю Verification; возникшую зависимость фиксировать Q.
+
+Полностью прочитать обратно rr-000, проверить 1/1 и 25/25, локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **JUD-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
+
+Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP JUD → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
