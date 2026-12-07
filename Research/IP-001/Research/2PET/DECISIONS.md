@@ -114,3 +114,18 @@ Self-check: полная диспозиция 8/8 C, все созданные U
 - R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
+
+
+---
+
+## 2PET-D007 — Lead: ACCEPT полного Stage 1
+
+**07.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил [2PET-D006](#2pet-d006--researcher-полный-stage-1-submitted--not-accepted--lead) и [rr-001](./rr-001_2PET_Primary_Observations.md), commit c8c19ec8912c1151805d489085ea0bb930b0094d, blob 8210b4f3471428aa39a3e92c911ca1045c14af11.
+
+**Review:** полная disposition **8/8 C → 8 U**; judgments **0 INCLUDE / 6 BORDERLINE / 1 CONTEXTUAL / 1 EXCLUDE**; исходные Q **5/5 OPEN / NOT VERIFIED**. Все U имеют обратную U→C/Q трассу, pinned RST evidence, субъект/ясность, время, речевую форму, action/role/relation/result, мотивированный judgment, confidence, альтернативу и limitation.
+
+Субъектные, временные и action/event развилки сохранены: 2:1 исключён по времени, 3:2 удержан CONTEXTUAL, остальные шесть U остаются BORDERLINE без разрешения Q.
+
+Новых loci, Q или corrections rr-000/source нет. R/S/NB/NM, groups, книжный/межкнижный вывод и Verification отсутствуют. Disclosure волны достаточно; переноса соседних evidence или judgment-схемы не выявлено. Immutable readback и blob совпадают с D203. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
