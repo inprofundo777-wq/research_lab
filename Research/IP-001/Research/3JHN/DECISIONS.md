@@ -177,3 +177,18 @@ Self-check и immutable readback. Handoff: **3JHN-D009 — Researcher: полн�
 - Это самостоятельный Stage 2 result, не пропуск или книжное закрытие; STOP не сработал.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 3 не открыт.**
+
+
+---
+
+## 3JHN-D010 — Lead: ACCEPT полного Stage 2
+
+**07.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил [3JHN-D009](#3jhn-d009--researcher-полный-stage-2-submitted--not-accepted--lead) и [rr-002](./rr-002_3JHN_Repetition_Stable_Evidence_Map.md), commit 3748bac2bbf9edd836b198eb2d227808d8b24407, blob 958002544b58f16f818f6e18697d4742daed9c79.
+
+**Review:** records **R 0 / S 0 / NB 0 / NM 0**; полный охват **0 U / 0 C / 0 Q с трассой к 15/15 ledger**. Все U имеют явную Stage 2 disposition, все C восстановимы через U, все исходные Q связаны и остаются OPEN / NOT VERIFIED. Исходные Stage 1 judgments сохранены.
+
+Zero-result mapping принят: records и loci ради симметрии не создавались; это самостоятельный результат Stage 2, а не пропуск или закрытие.
+
+Новых loci/Q/corrections, Stage 3 groups, межкнижного сравнения или Verification нет. Disclosure волны достаточно; переноса соседних records/схем не выявлено. Immutable readback и blob совпадают с D206. L-RES остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-002 принят как Repetition / Stable Evidence map, не окончательная классификация или книжный вывод. Stage 3 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
