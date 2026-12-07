@@ -44,3 +44,21 @@
 Полностью прочитать обратно rr-000, проверить 1/1 и 13/13, локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **2JHN-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
 
 Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP 2JHN → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## 2JHN-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / Stage 0 Corpus Mapping.** Исполнено 2JHN-D002 в составе IP-001-D199.
+
+Создан полный [`rr-000_2JHN_Stage0_Corpus_Map.md`](./rr-000_2JHN_Stage0_Corpus_Map.md), commit `23d706d4a301bf7180f6b32e81d4fa43b359c569`, blob `ba3d6cb59c1ba9439e33af73b5b8dbf17543f535`.
+
+- Coverage: **1/1 глава, 13/13 стихов**; полный ledger непрерывен.
+- Counts: **2 C** (`2JHN-C001–C002`), **2 Q** (`2JHN-Q001–Q002`), оба Q **OPEN / NOT VERIFIED**.
+- Readback: 7 083 Unicode-символа, 11 593 UTF-8 bytes, 94 строки; 13 ledger rows, 2 candidate sections, 2 question sections.
+- Exposure: раскрыты полный 3JHN из readiness и завершённые PHM/2PET rr-000; соседние материалы не использованы как evidence или шаблон.
+- Ограничения: приветственная formula-source 1:3 и объектная relation 1:9 сохранены без превращения человеческого или жанрового материала в действие Христа. L-RES CTX/LANG/TEXT OPEN.
+- U, judgments, R/S/NB/NM, groups, synthesis и Verification отсутствуют. STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Stage 1 не открыт.**
