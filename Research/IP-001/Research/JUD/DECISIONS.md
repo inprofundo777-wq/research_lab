@@ -114,3 +114,18 @@ Self-check: полная диспозиция 4/4 C, все созданные U
 - R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
+
+
+---
+
+## JUD-D007 — Lead: ACCEPT полного Stage 1
+
+**07.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил [JUD-D006](#jud-d006--researcher-полный-stage-1-submitted--not-accepted--lead) и [rr-001](./rr-001_JUD_Primary_Observations.md), commit 2ad3239942645b3504614c2e3844da8e57df169e, blob 24d3421bb93bc8f48a34bb99dbc61e11f93cbc51.
+
+**Review:** полная disposition **4/4 C → 4 U**; judgments **1 INCLUDE / 2 BORDERLINE / 0 CONTEXTUAL / 1 EXCLUDE**; исходные Q **4/4 OPEN / NOT VERIFIED**. Все U имеют обратную U→C/Q трассу, pinned RST evidence, субъект/ясность, время, речевую форму, action/role/relation/result, мотивированный judgment, confidence, альтернативу и limitation.
+
+1:1 INCLUDE ограничен pinned RST и открытым LANG/TEXT вопросом; 1:5 EXCLUDE по времени; 1:14–15 и 1:21 BORDERLINE. 2PET не использован как judgment-template.
+
+Новых loci, Q или corrections rr-000/source нет. R/S/NB/NM, groups, книжный/межкнижный вывод и Verification отсутствуют. Disclosure волны достаточно; переноса соседних evidence или judgment-схемы не выявлено. Immutable readback и blob совпадают с D203. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-001 принят как Primary Observation, не окончательная Verification. Stage 2 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
