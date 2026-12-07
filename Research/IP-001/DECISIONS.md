@@ -4375,3 +4375,26 @@ Stage 3–4, Verification/MV/capability/P0, назначение оценщик�
 **Сводный результат:** R 1 / S 7 / NB 3 / NM 2; **13 Stage 2 records**, полностью покрывающих **16/16 U, 16/16 C и 13/13 Q**. Все исходные Stage 1 judgments сохранены. Межкнижные repeats, synthesis, Verification/MV и книжные выводы не создавались. PHM и 2JHN удержали существенные сходства как NM; 2PET сохранила доказанный внутренний repeat и отдельные boundary records; 3JHN сохранила проверяемый zero-result; JUD не слила будущий суд и ожидаемую милость.
 
 **Verdicts:** пять **ACCEPT**. RETURN и STOP не применяются ни к одной книге. L-RES CTX/LANG/TEXT остаётся OPEN. На основании постоянного условного полномочия Owner [IP-001-D198](#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route) Lead обязан без дополнительной остановки открыть единый Stage 3-wave. Это решение не является Stage 3 assignment и не разрешает Stage 4, Verification/MV, NT-T или межкнижный синтез.
+
+
+---
+
+## IP-001-D208 — Lead: полное единое назначение Researcher на Stage 3-wave PHM/2PET/2JHN/3JHN/JUD
+
+**07.12.2026 (Europe/Tallinn). STAGE 3 WAVE AUTHORIZED / FIVE LOCAL ASSIGNMENTS ISSUED / NOT SUBMITTED.** Основание — постоянное условное полномочие Owner [IP-001-D198](#ip-001-d198--owner-readiness-пакет-5-принят-разрешён-последовательный-stage-03-wave-route) и пять самостоятельных Stage 2 ACCEPT [IP-001-D207](#ip-001-d207--lead-пять-самостоятельных-stage-2-accept-phm2pet2jhn3jhnjud). Research Project Lead v0.1 / Package C; адресат Researcher v0.1.
+
+Один рабочий заход Stage 3 выполняется в порядке **PHM → 2PET → 2JHN → 3JHN → JUD**, но создаёт пять самостоятельных outputs и пять отдельных handoff:
+
+1. [PHM-D011](./Research/PHM/DECISIONS.md#phm-d011--lead-полное-назначение-researcher-на-stage-3), commit 3b0ae52f1f5ce82d32597d69861840e10216545c, blob eddebc4a46cedd49cf02fbfd2f7b8b639f1893da → `rr-003_PHM_Preliminary_Research_Groups.md`;
+2. [2PET-D011](./Research/2PET/DECISIONS.md#2pet-d011--lead-полное-назначение-researcher-на-stage-3), commit 219eaf6855653be7f9331e23641f75fa079416b5, blob 9b14aafe8e0e6f92d4caf745d263947e6bc3e128 → `rr-003_2PET_Preliminary_Research_Groups.md`;
+3. [2JHN-D011](./Research/2JHN/DECISIONS.md#2jhn-d011--lead-полное-назначение-researcher-на-stage-3), commit aaf266540d142841a00c0cc17612ed63dd99f450, blob b4c8ea4bb1e5ab46e467c6151ff3256abf0752ad → `rr-003_2JHN_Preliminary_Research_Groups.md`;
+4. [3JHN-D011](./Research/3JHN/DECISIONS.md#3jhn-d011--lead-полное-назначение-researcher-на-stage-3), commit 4e6fd3effd7084980316ad4fa8d7721b79fa11f6, blob 36faab71f234d0edd2da3f39d6e6a1930dbd46f2 → `rr-003_3JHN_Preliminary_Research_Groups.md`;
+5. [JUD-D011](./Research/JUD/DECISIONS.md#jud-d011--lead-полное-назначение-researcher-на-stage-3), commit 8df0e2a6cfdc785ef0a3f55e2ea275f9f7e5c508, blob 193fc028e9e0d6caf903c12262a2dafd848d9a73 → `rr-003_JUD_Preliminary_Research_Groups.md`.
+
+**Общий Output Contract:** предварительные внутрикнижные группы, полная disposition всех **13 Stage 2 records**, **16 U / 16 C / 13 Q**, доказательная трасса и адресная future verification queue. Каждая группа маркируется PRELIMINARY / NOT VERIFIED. Сходство между книгами, порядок выполнения и доступность соседних outputs не являются evidence. Для 3JHN обязателен самостоятельный проверяемый zero-route без искусственных групп и очереди.
+
+Researcher после полного readback записывает пять местных D012 и затем **IP-001-D209 — полная сдача Stage 3-wave / NOT ACCEPTED → Lead** с пятью commit/blob, counts, disclosure, Q/corrections и STOP-status. Частичная сдача одной книги не разрешает начать Lead-review всего пакета; возникший STOP изолируется адресно, если его основание не затрагивает общий authority/source/exposure.
+
+После пяти самостоятельных ACCEPT Lead по D198 без нового решения Owner создаёт пять immutable snapshots и смысловых паспортов, затем оформляет единый package handoff Owner. Если требуется RETURN/STOP либо содержательный выбор между допустимыми вариантами, Lead останавливает только затронутый маршрут и сообщает Owner точную развилку, цену и значение решения.
+
+Stage 4, Verification/MV, межкнижный synthesis, NT-T и финальное книжное закрытие этим назначением не разрешены.
