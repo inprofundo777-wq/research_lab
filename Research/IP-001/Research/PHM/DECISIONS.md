@@ -98,3 +98,19 @@ U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синт�
 Self-check: полная диспозиция 2/2 C, все созданные U и 2/2 исходных Q, прямые/обратные связи, цитаты, субъект/время/речь/тип, сильное и ограничивающее evidence; затем полный immutable readback. Handoff: **PHM-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, числом U и judgments, Q/новыми находками, disclosure и пределами. Stage 2 только после отдельного ACCEPT и нового назначения.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение rr-000 без решения или невозможность Contract → STOP PHM → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## PHM-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено PHM-D005 / IP-001-D202. Создан [`rr-001_PHM_Primary_Observations.md`](./rr-001_PHM_Primary_Observations.md), commit `9238d92708d052f4ba4f029778a0a494dda28e8f`, blob `d74a19751b4cd4433dffbdae0d7a4909e100c977`.
+
+- Охват: **2/2 C**, **2 U**, judgments: INCLUDE 0 / BORDERLINE 2 / CONTEXTUAL 0 / EXCLUDE 0.
+- Q: **2/2 OPEN / NOT VERIFIED**; новых Q и loci нет.
+- Readback: 3 944 Unicode-символа, 5 613 UTF-8 bytes, 73 строки; 2 U-sections, 2 Q-sections.
+- Exposure D200/D201 и пять Stage 0 maps раскрыта; соседние rr-001 ещё не существовали и не использовались.
+- Формулы 1:3 и 1:25 удержаны как BORDERLINE без превращения благословения в прямое действие.
+- R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
