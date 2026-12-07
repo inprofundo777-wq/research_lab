@@ -1,7 +1,7 @@
 # 2JHN — evidence-only readiness / disclosure
 
 **Дата:** 07.12.2026 (Europe/Tallinn)  
-**Lock:** 08:35 EET, непосредственно перед содержательным чтением 2JHN.  
+**Lock:** 08:19 EET, непосредственно перед содержательным чтением 2JHN.  
 **Роль:** Researcher v0.1 / Package C  
 **Основание:** IP-001-D195; readiness only.  
 **Статус:** SUBMITTED / SELECTION NOT AUTHORIZED.
@@ -12,9 +12,9 @@
 - WAVE-OC-5 commit `5ba6efe6004f256ebd5e8694c2a0698f42453126`, blob `4591f605f1f8ebe41d01ce93089d278eb7b328e5`.
 - 2JHN card commit `f75d3949b2e23b5ab5b58e9d46a5d21f63f7a3bf`, blob `7f964bc97a8cb93f1bb071808bdad67232b0010e`.
 - Audit ×5 commit `43732f7c09f3fb1e66e07b4f57cc95c7b10d9d9e`, blob `54d9577a865befad84ee1cd3da576a215aaf5414`.
-- [`source_2JHN_RST_2026-12-07.md`](../Research/2JHN/source_2JHN_RST_2026-12-07.md), commit `689ff98b9a0c7020852570bf104a5525eed5f081`, blob `027ed85cdb7c41839338f5677e6fe684b5a13efd`.
+- [`source_2JHN_RST_2026-12-07.md`](../Research/2JHN/source_2JHN_RST_2026-12-07.md), commit `884448efe4a1d54ec9c650cb2212e23bb124963f`, blob `2f3a07c8fa45c27002f9ce7f1da253e039786921`.
 
-Носитель: bible.by, https://bible.by/syn/49/1/, SYN/RST; доступ 07.12.2026 08:35 EET. Точная цифровая редакция UNKNOWN.
+Носитель: bible.by, https://bible.by/syn/49/1/, SYN/RST; доступ 07.12.2026 08:19 EET. Точная цифровая редакция UNKNOWN.
 
 Проверено: 1/1 глава, 13/13 стихов, границы 1:1–1:13; без пропусков, дублей, перестановок и усечения. Source readback: 2 407 Unicode-символов, 4 102 UTF-8 bytes, 39 строк, 13 стиховых строк.
 
