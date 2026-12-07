@@ -98,3 +98,19 @@ U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синт�
 Self-check: полная диспозиция 2/2 C, все созданные U и 2/2 исходных Q, прямые/обратные связи, цитаты, субъект/время/речь/тип, сильное и ограничивающее evidence; затем полный immutable readback. Handoff: **2JHN-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с commit/blob, числом U и judgments, Q/новыми находками, disclosure и пределами. Stage 2 только после отдельного ACCEPT и нового назначения.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение rr-000 без решения или невозможность Contract → STOP 2JHN → Lead. Stage 2–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## 2JHN-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено 2JHN-D005 / IP-001-D202. Создан [`rr-001_2JHN_Primary_Observations.md`](./rr-001_2JHN_Primary_Observations.md), commit `4b37895a546ecfdc6b2ff4aaad1502e9a8f4b5bf`, blob `ceb06e2418f0d8f40ca34982b5f2a5f689dab89d`.
+
+- Охват: **2/2 C**, **2 U**; judgments: INCLUDE 0 / BORDERLINE 1 / CONTEXTUAL 1 / EXCLUDE 0.
+- Q: **2/2 OPEN / NOT VERIFIED**; новых Q и loci нет.
+- Readback: 3 961 Unicode-символ, 5 522 UTF-8 bytes, 73 строки; 2 U-sections, 2 Q-sections.
+- Exposure: полный 3JHN и завершённые PHM/2PET rr-001 раскрыты; не использованы как evidence или judgment-template.
+- 1:3 удержан BORDERLINE; 1:9 — CONTEXTUAL как человеческое действие с объектной relation к Сыну.
+- R/S/NB/NM, groups, synthesis и Verification отсутствуют; STOP не сработал, L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 2 не открыт.**
