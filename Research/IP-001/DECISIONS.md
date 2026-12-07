@@ -3765,3 +3765,68 @@ Researcher не объявляет PARTIAL STOP и не переходит са�
 После readiness даже пять ACCEPT **не открывают Stage 0 автоматически**: D194 не выдал условного полномочия Stage 0–3. Lead возвращает Owner пять местных решений и запрашивает отдельное решение о будущем маршруте. Stage 0–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий пакет не активированы. L-RES CTX/LANG/TEXT остаётся OPEN. D127 остаётся PROPOSED / NOT IN FORCE.
 
 **Статус: READINESS ×5 ASSIGNED / RESEARCHER MAY BEGIN EVIDENCE-ONLY READINESS / SELECTION AND STAGE 0 CLOSED. Ownership → Researcher: PHM → 2PET → 2JHN → 3JHN → JUD → пять SUBMITTED / SELECTION NOT AUTHORIZED → Lead. Одна ссылка Researcher — настоящее D195.**
+
+
+ 
+---
+
+## IP-001-D196 — Researcher: readiness-wave PHM/2PET/2JHN/3JHN/JUD SUBMITTED / SELECTION NOT AUTHORIZED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / evidence-only readiness.** Исполнено назначение [D195](#ip-001-d195--lead-полное-назначение-researcher-на-evidence-only-readiness-wave-phm2pet2jhn3jhnjud) в обязательном порядке **PHM → 2PET → 2JHN → 3JHN → JUD**. Созданы пять самостоятельных полных RST sources и пять readiness/disclosures. Отбор, C/Q/U, judgments, rr-000, группы и Verification не выполнялись. Все пять результатов: **SUBMITTED / SELECTION NOT AUTHORIZED**.
+
+### PHM
+
+- Source: [`source_PHM_RST_2026-12-07.md`](./Research/PHM/source_PHM_RST_2026-12-07.md), commit `085c5573f53a730607ff18639658708d85afeaaf`, blob `275fa62b2d26fcc9b34eaec00fe783b6da448dea`.
+- Readiness: [`PHM-Readiness-2026-12-07.md`](./Planning/PHM-Readiness-2026-12-07.md), commit `5f64400a0795f2f85cb4661ce6fb5f15312546f8`, blob `ae85ce8e8111442854623b1fd0aa810e58698b51`.
+- Носитель: bible.by, https://bible.by/syn/64/1/; SYN/RST, точная цифровая редакция UNKNOWN; доступ 07.12.2026 08:15 EET.
+- Полнота: 1/1 глава, 25/25 стихов, 1:1 «Павел, узник…» → 1:25 «Благодать Господа…»; непрерывность и конец подтверждены.
+- Immutable source readback: 3 047 Unicode-символов, 5 205 UTF-8 bytes, 51 строка, 25 стиховых строк.
+- Exposure: раскрыты прежняя знакомость с сюжетом Онисима и ходатайством, общая память и установочные guardrails; старые PHM maps/keys не обнаружены и не открывались. Это первое содержательное чтение волны; до него другие четыре source не открывались.
+- Chronology: PHM web-read → source commit/readback → readiness. STOP не сработал.
+
+### 2PET
+
+- Source: [`source_2PET_RST_2026-12-07.md`](./Research/2PET/source_2PET_RST_2026-12-07.md), commit `a91ac66c96929973c50860fea46bc74f8778ce58`, blob `2c7fc7a62c7026f784aa8e8d200b56fac7b44e87`.
+- Readiness: [`2PET-Readiness-2026-12-07.md`](./Planning/2PET-Readiness-2026-12-07.md), commit `f06682016bd5eff49757e09bf4d9d13aaf2081b9`, blob `6b47c1a9d2198e4b6d1e640f642872112e1a3873`.
+- Носитель: bible.by, https://bible.by/syn/47/1/ ; /2/ ; /3/; SYN/RST, точная цифровая редакция UNKNOWN; доступ 07.12.2026 08:27 EET.
+- Полнота: 3/3 главы, 21 + 22 + 18 = 61 стих, 1:1 «Симон Пётр…» → 3:18 «но возрастайте…»; непрерывность всех глав подтверждена.
+- Immutable source readback: 8 514 Unicode-символов, 15 026 UTF-8 bytes, 95 строк, 61 стиховая строка.
+- Exposure: раскрыты прежнее знание тем 2PET и известная до отбора близость 2PET/JUD. PHM уже прочитана; JUD в этой волне ещё не открывалась. Старые карты/keys пары не обнаружены; перенос loci/решений не выполнялся.
+- Chronology: PHM fully closed → 2PET web-read → source commit/readback → readiness. STOP не сработал.
+
+### 2JHN
+
+- Source: [`source_2JHN_RST_2026-12-07.md`](./Research/2JHN/source_2JHN_RST_2026-12-07.md), commit `689ff98b9a0c7020852570bf104a5525eed5f081`, blob `027ed85cdb7c41839338f5677e6fe684b5a13efd`.
+- Readiness: [`2JHN-Readiness-2026-12-07.md`](./Planning/2JHN-Readiness-2026-12-07.md), commit `3058e6aa7b65b80d596091c7585db15d7a27f397`, blob `49419ccb0f20dbd283fbd2200b0492e792596c2e`.
+- Носитель: bible.by, https://bible.by/syn/49/1/; SYN/RST, точная цифровая редакция UNKNOWN; доступ 07.12.2026 08:35 EET.
+- Полнота: 1/1 глава, 13/13 стихов, 1:1 «Старец — избранной госпоже…» → 1:13 «Приветствуют тебя… Аминь»; непрерывность подтверждена.
+- Immutable source readback: 2 407 Unicode-символов, 4 102 UTF-8 bytes, 39 строк, 13 стиховых строк.
+- Exposure: раскрыты прежняя знакомость с письмом и известная жанровая/авторская близость 2JHN/3JHN. PHM и 2PET уже прочитаны; 3JHN в волне ещё не открывалась. Старые карты/keys пары не обнаружены; сопоставление loci не проводилось.
+- Chronology: PHM и 2PET fully closed → 2JHN web-read → source commit/readback → readiness. STOP не сработал.
+
+### 3JHN
+
+- Source: [`source_3JHN_RST_2026-12-07.md`](./Research/3JHN/source_3JHN_RST_2026-12-07.md), commit `f2820cabff25af8c353fdd05477313cc0a181892`, blob `64b3501cdf3675b8c67ad085fd7285b628ff289a`.
+- Readiness: [`3JHN-Readiness-2026-12-07.md`](./Planning/3JHN-Readiness-2026-12-07.md), commit `ebe9808953402c1ac346aa48556b4ee45a3d1ece`, blob `f10ef8c0087f5fb78fd61183c7e49c738bdf24a0`.
+- Основной носитель: bible.by, https://bible.by/syn/50/1/; контроль 14/15: https://bible.4disciples.com/ru/3_John/1/14; SYN/RST, точная цифровая редакция UNKNOWN; доступ 07.12.2026 08:42 EET.
+- Полнота: 1/1 глава, 15/15 стихов в основном SYN/RST, 1:1 «Старец — возлюбленному Гаию…» → 1:15 «Мир тебе… Аминь»; полный конец присутствует.
+- **14/15 disposition:** основной SYN/RST делит конец на 1:14 и 1:15; контрольный носитель показывает, что KJV/английская схема объединяет тот же материал в один 1:14. Состав заключительного текста совпадает, различается только точка деления; content gap не выявлен.
+- Immutable source readback: 3 266 Unicode-символов, 5 599 UTF-8 bytes, 46 строк, 15 стиховых строк.
+- Exposure: к readiness 3JHN полный 2JHN уже был прочитан; известны его «Старец», «ходящих в истине» и «устами к устам». Это раскрыто как контролируемая cross-exposure; решения/loci не переносились. Предупреждение 14/15 было известно из Audit/D195 и использовано только для completeness check.
+- Chronology: PHM/2PET/2JHN fully closed → 3JHN web-read → numbering control → source commit/readback → readiness. Специальный STOP 3JHN не сработал.
+
+### JUD
+
+- Source: [`source_JUD_RST_2026-12-07.md`](./Research/JUD/source_JUD_RST_2026-12-07.md), commit `460637533d028de0a1f81779ee749271d07586ef`, blob `c2421a342dd4113a3a4324a35f2894a9245d77b9`.
+- Readiness: [`JUD-Readiness-2026-12-07.md`](./Planning/JUD-Readiness-2026-12-07.md), commit `5edcf8f493fada72be579abb61aa5ec0e2bc3336`, blob `2918204586b0fa59d5552272e761b235175f5ee0`.
+- Носитель: bible.by, https://bible.by/syn/51/1/; SYN/RST, точная цифровая редакция UNKNOWN; доступ 07.12.2026 08:51 EET.
+- Полнота: 1/1 глава, 25/25 стихов, 1:1 «Иуда, раб Иисуса Христа…» → 1:25 «Единому Премудрому Богу… Аминь»; непрерывность подтверждена.
+- Immutable source readback: 4 066 Unicode-символов, 7 115 UTF-8 bytes, 51 строка, 25 стиховых строк.
+- Exposure: к readiness JUD полный 2PET уже был прочитан; раскрыты конкретно уже известные параллельные блоки о лжеучителях, падших ангелах, Содоме, злословии, Валааме, безводных образах и ругателях. Общая близость пары также была известна ранее. Направление зависимости, loci, C/Q/U и judgments не устанавливались.
+- Chronology: PHM → 2PET → 2JHN → 3JHN полностью закрыты readiness → JUD web-read → source commit/readback → readiness. STOP не сработал.
+
+### Сводный handoff и граница полномочия
+
+Фактическая последовательность чтения и технической фиксации совпала; книги не читались параллельно, каждая следующая открывалась после readiness предыдущей. Branch: `main`. Во всех пяти sources точная цифровая редакция остаётся **UNKNOWN**; прежняя память не может быть восстановлена исчерпывающе и раскрыта без заявления абсолютной слепоты. Конкретный старый answer key, source defect, конфликт exact input или неконтролируемая exposure не выявлены.
+
+**C-SRC / C-EXP / C-SEQ всех пяти книг остаются OPEN для Lead.** Настоящая сдача не является ACCEPT и не разрешает selection. Lead обязан сопоставить каждый source с носителем/readback, проверить disclosure и фактический порядок, вынести пять самостоятельных **ACCEPT / RETURN / STOP** и отдельно диспонировать C-SRC/C-EXP/C-SEQ. Даже пять ACCEPT не открывают Stage 0 автоматически: D194/D195 дали полномочие только readiness; после местных решений требуется отдельное решение Owner о будущем маршруте. Stage 0–4, Verification/MV, оценщики, синтез, NT-T и следующий пакет не активированы. **Ownership → Research Project Lead.**
