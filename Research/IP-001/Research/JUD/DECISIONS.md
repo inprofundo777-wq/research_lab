@@ -62,3 +62,18 @@
 - U, judgments, R/S/NB/NM, groups, synthesis и Verification отсутствуют. STOP-trigger не обнаружен.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Stage 1 не открыт.**
+
+
+---
+
+## JUD-D004 — Lead: ACCEPT полного Stage 0
+
+**07.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 NOT YET ASSIGNED.** Research Project Lead v0.1 / Package C проверил местную сдачу [JUD-D003](#jud-d003--researcher-полный-stage-0-submitted--not-accepted--lead) и [rr-000](./rr-000_JUD_Stage0_Corpus_Map.md), commit 6cef31190a33acb63b90ef4c859a1b37c9eef203, blob 3db88ab3dde7654519ffca4140ecbe26379b2719.
+
+**Review:** полный непрерывный ledger **1/1 глава, 25/25 стихов**; каждый locus уникален и расположен в правильном порядке, словесные anchors восстановимы к pinned RST. Приняты **4 C / 4 Q**; все Q OPEN / NOT VERIFIED. Каждый C содержит locus, связный контекст, цитату, субъект, время, речевую форму, action/role/relation/result, Criteria 1–5 и существенную неопределённость. Локальные IDs и ссылки разрешены.
+
+Сохранены направление связи 1:1, субъект и древнее время 1:5, референт будущего Судьи 1:14–15 и статус ожидаемой милости 1:21; доксология 1:24–25 не превращена в действие Христа. 2PET не использован как evidence.
+
+U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments, R/S/NB/NM, groups, синтез, книжный вывод и внешняя Verification отсутствуют. Disclosure полной волны дано; переноса соседних evidence/namespace не выявлено. Immutable readback и blob совпадают с D200. L-RES CTX/LANG/TEXT остаётся OPEN.
+
+**Verdict: ACCEPT. RETURN не применяется. STOP не применяется.** rr-000 является принятой картой кандидатов, вопросов и существенных неотборов, а не установленным выводом о действиях. Stage 1 возможен только по следующему отдельному назначению Lead в пределах IP-001-D198.
