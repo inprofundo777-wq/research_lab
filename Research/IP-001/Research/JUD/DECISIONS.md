@@ -157,3 +157,19 @@ Self-check: полная диспозиция 4/4 C, все созданные U
 Self-check и immutable readback. Handoff: **JUD-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, новыми Q/corrections либо их отсутствием и пределами. Stage 3 только после ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q матрица или смешение namespace → STOP JUD → Lead. Stage 3–4, Verification/MV, synthesis, NT-T и закрытие не разрешены.
+
+
+---
+
+## JUD-D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn).** Исполнено JUD-D008 / IP-001-D205. Создан [`rr-002_JUD_Repetition_Stable_Evidence_Map.md`](./rr-002_JUD_Repetition_Stable_Evidence_Map.md), commit `f8dd6fd2d64f710c6efab5a3b0b2c58baefa2a95`, blob `138833c6b5f954ec6fc45fe94ea5dad790f14606`.
+
+- Охват: **4/4 U, 4/4 C, 4/4 Q**.
+- Records: **R 0 / S 3 / NB 1 / NM 0**.
+- Readback: 4 282 Unicode-символа, 6 287 UTF-8 bytes, 80 строк; 3 S, 1 NB.
+- Будущий суд и ожидаемая милость сохранены самостоятельными S, а древний исход — NB по времени; judgments не изменены.
+- Все Q OPEN / NOT VERIFIED; новых loci/Q/corrections нет. 2PET не использован как repeat-key или literary-dependence key.
+- Stage 3/groups/Verification отсутствуют; STOP не сработал.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead. Stage 3 не открыт.**
