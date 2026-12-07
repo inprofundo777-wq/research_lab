@@ -1,7 +1,7 @@
 # 3JHN — evidence-only readiness / disclosure
 
 **Дата:** 07.12.2026 (Europe/Tallinn)  
-**Lock:** 08:42 EET, непосредственно перед содержательным чтением 3JHN.  
+**Lock:** 08:20 EET, непосредственно перед содержательным чтением 3JHN.  
 **Роль:** Researcher v0.1 / Package C  
 **Основание:** IP-001-D195; readiness only.  
 **Статус:** SUBMITTED / SELECTION NOT AUTHORIZED.
@@ -12,9 +12,9 @@
 - WAVE-OC-5 commit `5ba6efe6004f256ebd5e8694c2a0698f42453126`, blob `4591f605f1f8ebe41d01ce93089d278eb7b328e5`.
 - 3JHN card commit `3a48b99700ba9ee0a7aa3b9469294707980c4274`, blob `6e339de8ad1d957cd2c3562cbbb8144d02ba00f7`.
 - Audit ×5 commit `43732f7c09f3fb1e66e07b4f57cc95c7b10d9d9e`, blob `54d9577a865befad84ee1cd3da576a215aaf5414`.
-- [`source_3JHN_RST_2026-12-07.md`](../Research/3JHN/source_3JHN_RST_2026-12-07.md), commit `f2820cabff25af8c353fdd05477313cc0a181892`, blob `64b3501cdf3675b8c67ad085fd7285b628ff289a`.
+- [`source_3JHN_RST_2026-12-07.md`](../Research/3JHN/source_3JHN_RST_2026-12-07.md), commit `33c028c04bc380faea3fc9fb81efc940435317a6`, blob `296e95239469636589bbd0283b7663447e8f1bdb`.
 
-Основной носитель: bible.by, https://bible.by/syn/50/1/, SYN/RST. Контроль 14/15: https://bible.4disciples.com/ru/3_John/1/14. Доступ 07.12.2026 08:42 EET. Точная цифровая редакция основного текста UNKNOWN.
+Основной носитель: bible.by, https://bible.by/syn/50/1/, SYN/RST. Контроль 14/15: https://bible.4disciples.com/ru/3_John/1/14. Доступ 07.12.2026 08:20 EET. Точная цифровая редакция основного текста UNKNOWN.
 
 Проверено: 1/1 глава, 15/15 стихов в SYN/RST основного носителя, границы 1:1–1:15; без пропусков, дублей, перестановок и усечения. Source readback: 3 266 Unicode-символов, 5 599 UTF-8 bytes, 46 строк, 15 стиховых строк.
 
