@@ -44,3 +44,21 @@
 Полностью прочитать обратно rr-000, проверить 3/3 и 61/61 (21/22/18), локальные IDs, ссылки, цитаты и anchors, сохранить immutable commit/blob. Handoff: записать **2PET-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead** с counts C/Q, readback, disclosure, неизвестным и STOP/его отсутствием. Self-check не ACCEPT; Stage 1 требует отдельного решения.
 
 Новый source-дефект, существенный старый key, неконтролируемая экспозиция, перенос соседней схемы/evidence, неполный ledger, смешение namespace или конфликт нормы/authority → сохранить evidence и STOP 2PET → Lead. Stage 1–4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## 2PET-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**07.12.2026 (Europe/Tallinn). Researcher v0.1 / Package C / Stage 0 Corpus Mapping.** Исполнено 2PET-D002 в составе IP-001-D199.
+
+Создан полный [`rr-000_2PET_Stage0_Corpus_Map.md`](./rr-000_2PET_Stage0_Corpus_Map.md), commit `51705a798f93e1c8830752b2a446968d61101482`, blob `468f80475250eca7d6b66f8c6ec5cc58360ea39c`.
+
+- Coverage: **3/3 главы, 61/61 стих (21/22/18)**; полный ledger непрерывен.
+- Counts: **8 C** (`2PET-C001–C008`), **5 Q** (`2PET-Q001–Q005`), все Q **OPEN / NOT VERIFIED**.
+- Readback: 28 611 Unicode-символов, 49 078 UTF-8 bytes, 287 строк; 61 ledger row, 8 candidate sections, 5 question sections.
+- Exposure: раскрыты полный JUD и близость пары 2PET/JUD, а также завершённый PHM rr-000; соседние материалы не использованы как evidence или шаблон.
+- Ограничения: субъектные и временные вопросы 1:3–4, 1:14, 2:9 и 3:9/15 оставлены открытыми; предвознесенские действия не нормализованы как поствознесенские. L-RES CTX/LANG/TEXT OPEN.
+- U, judgments, R/S/NB/NM, groups, synthesis и Verification отсутствуют. STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Stage 1 не открыт.**
