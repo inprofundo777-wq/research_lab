@@ -241,3 +241,18 @@ Self-check: полная disposition всех records/U/C/Q, доказател�
 - Новых loci/Q/corrections нет; STOP-trigger не обнаружен; L-RES OPEN.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
+
+
+---
+
+## 3JHN-D013 — Lead: ACCEPT полного Stage 3
+
+**09.12.2026 (Europe/Tallinn). STAGE 3 ACCEPT / NOT VERIFIED / BOOK NOT CLOSED.** Research Project Lead v0.1 / Package C проверил [3JHN-D012](#3jhn-d012--researcher-полный-stage-3-submitted--not-accepted--lead) и [rr-003](./rr-003_3JHN_Preliminary_Research_Groups.md), commit `bf6af5dae0313289f081e21b501a8bb56a52fc6f`, blob `c329ef4d5b3888cc468972882ac154c559386be5`.
+
+Принят результат: **explicit zero-route: 0 groups**; полная disposition **0/0 records, 0/0 U, 0/0 C, 0/0 Q; trace to 15/15 ledger**. Zero-route полностью восстановим к rr-000 ledger 15/15; loci 1:7, 1:11 и split 14/15 не переоткрыты, искусственные records/groups/Q не созданы.
+
+Для положительных groups либо separate dispositions даны определение/функция, inclusion/exclusion или причина несведения, records→U→C→loci, pinned evidence, сходства/различия, subject/time/form/type, сильнейшая альтернатива, предел и Q-impact. Все положительные группы явно PRELIMINARY / NOT VERIFIED.
+
+Future verification queue принята: **empty**; все исходные Q остаются OPEN / NOT VERIFIED, с точным disputed decision, затронутыми objects, возможным изменением, требуемым CTX/LANG/TEXT evidence и условием допустимой открытости. Judgments и Stage 2 records не изменены. Новых loci/Q/corrections, Stage 4, Verification/MV, synthesis, NT-T или книжного вывода нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN и STOP не применяются.** Stage 0–3 3JHN приняты. Следующий разрешённый gate Lead — immutable snapshot и смысловой паспорт; Researcher остановлен.
