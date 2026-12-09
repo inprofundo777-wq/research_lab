@@ -225,3 +225,19 @@ Zero-result mapping принят: records и loci ради симметрии н
 Self-check: полная disposition всех records/U/C/Q, доказательная трасса каждой группы и полная verification queue; затем immutable readback с commit/blob и counts. Handoff: **3JHN-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead**. Self-check не является ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, перенос соседней схемы, изменение immutable judgments/records без решения, неполная disposition или искусственная группа → сохранить evidence и STOP 3JHN → Lead. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## 3JHN-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**09.12.2026 (Europe/Tallinn).** Исполнено 3JHN-D011 / IP-001-D208. Создан [`rr-003_3JHN_Preliminary_Research_Groups.md`](./rr-003_3JHN_Preliminary_Research_Groups.md), commit `bf6af5dae0313289f081e21b501a8bb56a52fc6f`, blob `c329ef4d5b3888cc468972882ac154c559386be5`.
+
+- Explicit zero-route: **0 groups / 0 records / 0 U / 0 C / 0 Q**.
+- Recoverability дана к accepted rr-002 → rr-001 → rr-000 → полному **15/15 ledger**.
+- Искусственные groups, records и verification queue не создавались; loci 1:7, 1:11 и split 14/15 не переоткрыты.
+- Readback: **1 859 Unicode-символов, 2 305 UTF-8 bytes, 39 строк**.
+- Соседние relation records/groups/questions не перенесены.
+- Новых loci/Q/corrections нет; STOP-trigger не обнаружен; L-RES OPEN.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
