@@ -4427,3 +4427,24 @@ Stage 4, Verification/MV, межкнижный synthesis, NT-T и финальн
 - Пять полных immutable readback выполнены; commit/blob закреплены выше. STOP-trigger не обнаружен; L-RES остаётся OPEN.
 
 **Статус всей wave: SUBMITTED / NOT ACCEPTED. Ownership → Research Project Lead v0.1 для пяти самостоятельных решений ACCEPT / RETURN / STOP.** Только после пяти ACCEPT Lead вправе создать immutable snapshots и смысловые паспорта PHM/2PET/2JHN/3JHN/JUD, а затем оформить единый package handoff Owner. Researcher не создавал snapshots, паспорта, Verification/MV, synthesis, NT-T, Stage 4 или книжное закрытие.
+
+
+---
+
+## IP-001-D210 — Lead: пять самостоятельных Stage 3 ACCEPT PHM/2PET/2JHN/3JHN/JUD
+
+**09.12.2026 (Europe/Tallinn). STAGE 3 WAVE ACCEPTED / FIVE INDEPENDENT VERDICTS / SNAPSHOTS NEXT.** Research Project Lead v0.1 / Package C проверил полную сдачу [IP-001-D209](#ip-001-d209--researcher-полная-сдача-stage-3-wave-phm2pet2jhn3jhnjud--not-accepted--lead), пять местных D012 и пять immutable rr-003.
+
+| Книга | Stage 3 result | Coverage / Q queue | Решение |
+|---|---|---|---|
+| PHM | 0 groups; NM001 preserved separately | 1 record / 2 U / 2 C / 2 Q; HIGH 2 | [PHM-D013](./Research/PHM/DECISIONS.md#phm-d013--lead-accept-полного-stage-3), commit `4033952a1c0ab79eb39ec463183e5f05c0bdc41e`, blob `80a18957293f7e88f8cb88cb51209fbea0310ecf` — **ACCEPT** |
+| 2PET | 5 groups + 2 boundaries | 7 records / 8 U / 8 C / 5 Q; HIGH 4 / MEDIUM 1 | [2PET-D013](./Research/2PET/DECISIONS.md#2pet-d013--lead-accept-полного-stage-3), commit `db72b110f24e3bf72e6591cf2918aed56cc5985f`, blob `64a0bebe7ea8a53a3c90b8f0d99055ca723e12ac` — **ACCEPT** |
+| 2JHN | 0 groups; NM001 preserved separately | 1 record / 2 U / 2 C / 2 Q; HIGH 1 / MEDIUM 1 | [2JHN-D013](./Research/2JHN/DECISIONS.md#2jhn-d013--lead-accept-полного-stage-3), commit `a34446f1ae68dfc2b347778e4190e79923954c21`, blob `dbc750071cb2cbf904ccbb804aa5fd8072a9fbc9` — **ACCEPT** |
+| 3JHN | explicit zero-route | 0 records / 0 U / 0 C / 0 Q; trace to 15/15 ledger | [3JHN-D013](./Research/3JHN/DECISIONS.md#3jhn-d013--lead-accept-полного-stage-3), commit `0fc5e7c22280dc3ac1595b2c13a92badaba8c815`, blob `a67ad5b0ac530081953d97c8d142db4de51b9fa1` — **ACCEPT** |
+| JUD | 3 groups + 1 boundary | 4 records / 4 U / 4 C / 4 Q; HIGH 3 / MEDIUM 1 | [JUD-D013](./Research/JUD/DECISIONS.md#jud-d013--lead-accept-полного-stage-3), commit `c7d869c278df8132b0d5c7582935a3bc334cde7b`, blob `4611ea79eaedf66eca6c34bb45f6b2037bc5ab56` — **ACCEPT** |
+
+Совокупно приняты **8 preliminary groups + 4 separately preserved boundaries/dispositions**, полная disposition **13/13 records, 16/16 U, 16/16 C и 13/13 Q OPEN / NOT VERIFIED**; очередь **HIGH 10 / MEDIUM 3**. Эти суммы являются административной сверкой, не межкнижным синтезом.
+
+Groups и separate dispositions имеют требуемые определения/границы, evidence-трассу, alternatives и Q-impact. Judgments и Stage 2 records не менялись; PHM/2JHN не получили искусственных групп; 3JHN сохранила самостоятельный zero-route; 2PET/JUD не использовали соседнюю книгу как evidence или repeat-key. Новых loci/Q/corrections нет. Verification, Stage 4 и межкнижный синтез отсутствуют.
+
+**RETURN / STOP / PARTIAL STOP не применяются.** Stage 0–3 всех пяти книг приняты; Researcher остановлен. Ownership остаётся Lead для пяти immutable snapshots/semantic passports и единого package handoff Owner.
