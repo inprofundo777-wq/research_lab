@@ -239,3 +239,18 @@ Self-check: полная disposition всех records/U/C/Q, доказател�
 - Новых loci/Q/corrections нет; STOP-trigger не обнаружен.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
+
+
+---
+
+## JUD-D013 — Lead: ACCEPT полного Stage 3
+
+**09.12.2026 (Europe/Tallinn). STAGE 3 ACCEPT / NOT VERIFIED / BOOK NOT CLOSED.** Research Project Lead v0.1 / Package C проверил [JUD-D012](#jud-d012--researcher-полный-stage-3-submitted--not-accepted--lead) и [rr-003](./rr-003_JUD_Preliminary_Research_Groups.md), commit `25f1b32303aa859d39a11a3357154b199b8b7615`, blob `c74626fb33beacebb27df58f44c665e236221b87`.
+
+Принят результат: **3 groups + 1 separately preserved boundary**; полная disposition **4/4 records, 4/4 U, 4/4 C, 4/4 Q**. G001–G003 сохраняют preservation, future judgment и future mercy как разные objects; NB001 удерживает древнюю временную границу. Суд и милость не слиты.
+
+Для положительных groups либо separate dispositions даны определение/функция, inclusion/exclusion или причина несведения, records→U→C→loci, pinned evidence, сходства/различия, subject/time/form/type, сильнейшая альтернатива, предел и Q-impact. Все положительные группы явно PRELIMINARY / NOT VERIFIED.
+
+Future verification queue принята: **3 HIGH / 1 MEDIUM**; все исходные Q остаются OPEN / NOT VERIFIED, с точным disputed decision, затронутыми objects, возможным изменением, требуемым CTX/LANG/TEXT evidence и условием допустимой открытости. Judgments и Stage 2 records не изменены. Новых loci/Q/corrections, Stage 4, Verification/MV, synthesis, NT-T или книжного вывода нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN и STOP не применяются.** Stage 0–3 JUD приняты. Следующий разрешённый gate Lead — immutable snapshot и смысловой паспорт; Researcher остановлен.
