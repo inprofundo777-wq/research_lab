@@ -4516,3 +4516,45 @@ Owner выбирает **вариант 1** следующего пакета: *
 До завершения этого маршрута **Researcher, readiness и Stage 0 нового пакета NOT ACTIVATED**. Полномочие D198 не переносится на новую установку автоматически.
 
 **Ownership → Research Project Lead для подготовки Installation ×4 → Director/Auditor → Owner. Одна ссылка Lead — настоящее D213.**
+
+
+---
+
+## IP-001-D214 — Lead: установка JAS/1PET/1JHN/HEB подготовлена; handoff Director
+
+**09.12.2026 (Europe/Tallinn). INSTALLATION ×4 PREPARED / NOT AUDITED / RESEARCH NOT AUTHORIZED.** Во исполнение Owner [D213](#ip-001-d213--owner-пакет-phm2pet2jhn3jhnjud-принят-следующий-пакет-jas1pet1jhnheb) Research Project Lead v0.1 подготовил пять самостоятельных установочных объектов:
+
+| Объект | Commit | Blob |
+|---|---|---|
+| [Общий Stage-Wave Installation ×4](./Planning/IP-001-JAS-1PET-1JHN-HEB-Stage-Wave-Installation-v0.1.md) | `709d60567386081f7d5c563750633651cf78da6f` | `5610a13d3c184888ccabfac42a45932d93728bb4` |
+| [JAS card](./Planning/JAS-Local-Installation-Card-v0.1.md) | `409562c9c5d17d5a75ec43d92649e04af1b530c7` | `59c2f7b77f582dba315c13509cf28e4081657e42` |
+| [1PET card](./Planning/1PET-Local-Installation-Card-v0.1.md) | `c77a66bfb1085589534266aa5511d2eb6d23e5f6` | `34641d657f77948ef4ceb5516ff582f6ab592ca4` |
+| [1JHN card](./Planning/1JHN-Local-Installation-Card-v0.1.md) | `aea2fbdd1ef91887c4c34c5d462c507e75af64e1` | `5e5b7e819c927bb4c6a6c052184b7ae4a49e47ac` |
+| [HEB card](./Planning/HEB-Local-Installation-Card-v0.1.md) | `e0f3a4b2f0492ea4a43d7f8a7f97076a3ee87efe` | `ab6223284f87a7e401a8738d88746e38a7cdbf59` |
+
+### Feasibility и contract
+
+**Lead judgment: WAVE ×4 FEASIBLE ONLY WITH EXPLICIT LOAD GATE.** Ориентировочная нагрузка ≈621 стих / 28 глав значительно выше прежних волн; HEB ≈303 стихов / 13 глав является доминирующим corpus. Один пакет и одно адресное задание на одинаковый этап допустимы только при четырёх самостоятельных outputs, chapter-by-chapter completeness HEB, полных readbacks и четырёх ACCEPT/RETURN decisions.
+
+Фиксированный порядок будущей работы: **JAS → 1PET → 1JHN → HEB**. WAVE-OC-4-LARGE-v0.1 запрещает сокращение ledger/evidence ради одного захода. При load failure Researcher сохраняет complete outputs и STOP; Lead письменно локализует defect и при необходимости возвращает точное split-предложение Owner. Никакого молчаливого разделения или выборочного HEB coverage нет.
+
+Обязательные exposure controls:
+
+- 1PET отдельно раскрывает завершённую 2PET;
+- 1JHN — завершённые 2JHN/3JHN и Johannine exposure;
+- HEB — прежнюю богословскую знакомость и все узнаваемые mediation/priesthood/sacrifice/judgment keys;
+- JAS не получает explicit Christ agency из памяти соседних книг.
+
+Каждый corpus имеет собственные source/readiness, namespace, rr-000–003, disclosure, gates и STOP. D127 остаётся PROPOSED / NOT IN FORCE. Все **C-AUTH / C-SRC / C-EXP / C-SEQ OPEN**. L-RES OPEN.
+
+### Адресное поручение Director
+
+Research Lab Director v0.1 поручается выполнить только **compatibility and route check** пяти закреплённых объектов относительно D213, R1/A, действующих норм и границ Installation. Особо проверить осуществимость WAVE ×4-LARGE: достаточен ли load gate HEB, сохраняются ли четыре самостоятельных решения и не маскирует ли единый заход необходимость формального split.
+
+Если совместимо, Director выдаёт полное назначение **отдельной независимой ветке Research Auditor v0.1 / Installation Audit only**. Auditor сначала подтверждает независимость от создания общего листа, четырёх cards и Director check, затем проверяет пять exact objects по §9 общего листа и выдаёт **четыре раздельных verdict**: JAS, 1PET, 1JHN, HEB. Один отчёт допустим только с раздельными evidence/conditions. Общий authority/norm/load/source/exposure defect раскрывается отдельно с влиянием на все verdict.
+
+Проверить также exposure 1PET↔2PET и 1JHN↔2JHN/3JHN; сложность quoted speakers, time, once-for-all sacrifice, current priesthood/intercession и future action в HEB; допустимость zero/low-positive results в JAS; STOP/PARTIAL STOP и запрет готовых loci/candidates/judgments.
+
+Возврат Auditor → Director route check → Owner: принять/вернуть каждую установку и отдельно решить C-AUTH evidence-only readiness. До Owner gate **Researcher, readiness и Stage 0 NOT ACTIVATED**. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие вне handoff.
+
+**Ownership → Director compatibility check → independent Installation Audit → Owner decision. Одна ссылка Director — настоящее D214.**
