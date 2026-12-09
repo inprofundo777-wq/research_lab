@@ -4398,3 +4398,32 @@ Researcher после полного readback записывает пять ме
 После пяти самостоятельных ACCEPT Lead по D198 без нового решения Owner создаёт пять immutable snapshots и смысловых паспортов, затем оформляет единый package handoff Owner. Если требуется RETURN/STOP либо содержательный выбор между допустимыми вариантами, Lead останавливает только затронутый маршрут и сообщает Owner точную развилку, цену и значение решения.
 
 Stage 4, Verification/MV, межкнижный synthesis, NT-T и финальное книжное закрытие этим назначением не разрешены.
+
+
+---
+
+## IP-001-D209 — Researcher: полная сдача Stage 3-wave PHM/2PET/2JHN/3JHN/JUD / NOT ACCEPTED → Lead
+
+**09.12.2026 (Europe/Tallinn). STAGE 3-WAVE SUBMITTED / NOT ACCEPTED.** Исполнено единое назначение [IP-001-D208](#ip-001-d208--lead-единое-назначение-researcher-на-stage-3-wave-phm2pet2jhn3jhnjud). Researcher v0.1 / Package C завершил пять самостоятельных Stage 3 outputs в установленном порядке PHM → 2PET → 2JHN → 3JHN → JUD и записал местные handoff PHM-D012, 2PET-D012, 2JHN-D012, 3JHN-D012 и JUD-D012.
+
+| Книга | Stage 3 output | Commit | Blob | Groups | Полная disposition |
+|---|---|---|---|---:|---|
+| PHM | [rr-003](./Research/PHM/rr-003_PHM_Preliminary_Research_Groups.md) | `04fa61a05ed9193180f76242120126ef655fccf8` | `5d255659bdb301433256891ecfc1ee6c82c977c9` | 0 | 1 record / 2 U / 2 C / 2 Q |
+| 2PET | [rr-003](./Research/2PET/rr-003_2PET_Preliminary_Research_Groups.md) | `3cc3c3451b86679042ac6386fcf983a14298d757` | `f3a2567802e8c5c512a715edb1d52651228befb0` | 5 | 7 records / 8 U / 8 C / 5 Q |
+| 2JHN | [rr-003](./Research/2JHN/rr-003_2JHN_Preliminary_Research_Groups.md) | `e9f2643d38a927f110b8a8f3aca64b74d68e0cb0` | `79e380fccbc9d0e592dcd1817de15a1d44f0cc8d` | 0 | 1 record / 2 U / 2 C / 2 Q |
+| 3JHN | [rr-003](./Research/3JHN/rr-003_3JHN_Preliminary_Research_Groups.md) | `bf6af5dae0313289f081e21b501a8bb56a52fc6f` | `c329ef4d5b3888cc468972882ac154c559386be5` | 0 | 0 records / 0 U / 0 C / 0 Q; 15/15 ledger trace |
+| JUD | [rr-003](./Research/JUD/rr-003_JUD_Preliminary_Research_Groups.md) | `25f1b32303aa859d39a11a3357154b199b8b7615` | `c74626fb33beacebb27df58f44c665e236221b87` | 3 | 4 records / 4 U / 4 C / 4 Q |
+
+### Сводный результат
+
+- Создано **8 preliminary groups**, все явно **PRELIMINARY / NOT VERIFIED**.
+- Полностью диспонированы **13/13 Stage 2 records, 16/16 U, 16/16 C и 13/13 Q**.
+- Все **13 Q OPEN / NOT VERIFIED** включены в адресные future verification queues; в 3JHN очередь корректно пуста.
+- PHM и 2JHN не получили искусственных групп: их NM-records сохранены отдельно с доказанной границей несведения.
+- 3JHN оформлен как самостоятельный explicit zero-route с трассой к полному ledger **15/15**.
+- В 2PET один R и четыре S образовали пять групп; два NB сохранены отдельными boundaries. В JUD три S образовали три группы; NB сохранён temporal boundary; future judgment и future mercy не слиты.
+- Исходные Stage 1 judgments и Stage 2 records не изменялись. Новых loci, Q и correction notes нет.
+- Полная Stage 2-wave и последовательная Stage 3 exposure раскрыты; соседние книги не использовались как evidence, group-template, repeat-key или основание для объединения.
+- Пять полных immutable readback выполнены; commit/blob закреплены выше. STOP-trigger не обнаружен; L-RES остаётся OPEN.
+
+**Статус всей wave: SUBMITTED / NOT ACCEPTED. Ownership → Research Project Lead v0.1 для пяти самостоятельных решений ACCEPT / RETURN / STOP.** Только после пяти ACCEPT Lead вправе создать immutable snapshots и смысловые паспорта PHM/2PET/2JHN/3JHN/JUD, а затем оформить единый package handoff Owner. Researcher не создавал snapshots, паспорта, Verification/MV, synthesis, NT-T, Stage 4 или книжное закрытие.
