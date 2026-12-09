@@ -256,3 +256,14 @@ Self-check: полная disposition всех records/U/C/Q, доказател�
 Future verification queue принята: **empty**; все исходные Q остаются OPEN / NOT VERIFIED, с точным disputed decision, затронутыми objects, возможным изменением, требуемым CTX/LANG/TEXT evidence и условием допустимой открытости. Judgments и Stage 2 records не изменены. Новых loci/Q/corrections, Stage 4, Verification/MV, synthesis, NT-T или книжного вывода нет; L-RES OPEN.
 
 **Verdict: ACCEPT. RETURN и STOP не применяются.** Stage 0–3 3JHN приняты. Следующий разрешённый gate Lead — immutable snapshot и смысловой паспорт; Researcher остановлен.
+
+
+---
+
+## 3JHN-D014 — Lead: snapshot Stage 0–3 и смысловой паспорт закреплены
+
+**09.12.2026 (Europe/Tallinn). SNAPSHOT PINNED / NOT VERIFIED / BOOK NOT CLOSED.** После [3JHN-D013](#3jhn-d013--lead-accept-полного-stage-3) создан самостоятельный immutable [snapshot и смысловой паспорт](./3JHN_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-09.md), commit `bb9fc982ece14a7d951ee7b5386791660341a28f`, blob `a928aaac0d674a810f288c4811f7049c15b6c309`.
+
+Snapshot закрепляет точные source/rr-000/rr-001/rr-002/rr-003 pins, принятые границы, disposition и verification queue. Состав: 15 стихов; zero-route 0 C / 0 Q / 0 U / 0 records / 0 groups; trace 15/15. Он не превращает preliminary groups или отдельные dispositions в verified actions и не закрывает L-RES.
+
+**Статус:** 3JHN Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED. Researcher остановлен. Следующий разрешённый шаг — единый package handoff Owner; Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не активированы.
