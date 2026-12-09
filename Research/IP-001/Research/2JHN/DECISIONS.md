@@ -221,3 +221,20 @@ NM001 обоснованно не сводит source-relation 1:3 и object-rel
 Self-check: полная disposition всех records/U/C/Q, доказательная трасса каждой группы и полная verification queue; затем immutable readback с commit/blob и counts. Handoff: **2JHN-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead**. Self-check не является ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, перенос соседней схемы, изменение immutable judgments/records без решения, неполная disposition или искусственная группа → сохранить evidence и STOP 2JHN → Lead. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## 2JHN-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**09.12.2026 (Europe/Tallinn).** Исполнено 2JHN-D011 / IP-001-D208. Создан [`rr-003_2JHN_Preliminary_Research_Groups.md`](./rr-003_2JHN_Preliminary_Research_Groups.md), commit `e9f2643d38a927f110b8a8f3aca64b74d68e0cb0`, blob `79e380fccbc9d0e592dcd1817de15a1d44f0cc8d`.
+
+- Groups: **0**; artificial group не создана.
+- Полная disposition: **1/1 Stage 2 record; 2/2 U; 2/2 C; 2/2 Q**.
+- 2JHN-NM001 сохранён отдельно: source-relation 1:3 и human/object-relation 1:9 не сведены по общей христологической лексике.
+- Future verification queue: **2/2 Q OPEN / NOT VERIFIED**; L-RES OPEN.
+- Readback: **3 399 Unicode-символов, 4 633 UTF-8 bytes, 53 строки**.
+- Предыдущие книги и их Stage 3 outputs не использованы как evidence/group-template; judgments/record не менялись.
+- Новых loci/Q/corrections нет; STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
