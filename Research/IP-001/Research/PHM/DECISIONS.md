@@ -221,3 +221,20 @@ NM001 обоснованно сопоставляет две рамочные ф
 Self-check: полная disposition всех records/U/C/Q, доказательная трасса каждой группы и полная verification queue; затем immutable readback с commit/blob и counts. Handoff: **PHM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead**. Self-check не является ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, перенос соседней схемы, изменение immutable judgments/records без решения, неполная disposition или искусственная группа → сохранить evidence и STOP PHM → Lead. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## PHM-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**09.12.2026 (Europe/Tallinn).** Исполнено PHM-D011 / IP-001-D208. Создан [`rr-003_PHM_Preliminary_Research_Groups.md`](./rr-003_PHM_Preliminary_Research_Groups.md), commit `04fa61a05ed9193180f76242120126ef655fccf8`, blob `5d255659bdb301433256891ecfc1ee6c82c977c9`.
+
+- Groups: **0**; artificial group не создана.
+- Полная disposition: **1/1 Stage 2 record; 2/2 U; 2/2 C; 2/2 Q**.
+- PHM-NM001 сохранён отдельно: relation/source 1:3 и relation/result 1:25 не сведены по общей лексике благодати.
+- Future verification queue: **2/2 Q OPEN / NOT VERIFIED**; L-RES OPEN.
+- Readback: **3 436 Unicode-символов, 4 851 UTF-8 bytes, 53 строки**.
+- Полная Stage 2-wave и доступные Stage 3 outputs раскрыты; соседние книги не использованы как evidence или group-template.
+- Новых loci/Q/corrections нет; judgments/record не менялись; STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
