@@ -4448,3 +4448,22 @@ Stage 4, Verification/MV, межкнижный synthesis, NT-T и финальн
 Groups и separate dispositions имеют требуемые определения/границы, evidence-трассу, alternatives и Q-impact. Judgments и Stage 2 records не менялись; PHM/2JHN не получили искусственных групп; 3JHN сохранила самостоятельный zero-route; 2PET/JUD не использовали соседнюю книгу как evidence или repeat-key. Новых loci/Q/corrections нет. Verification, Stage 4 и межкнижный синтез отсутствуют.
 
 **RETURN / STOP / PARTIAL STOP не применяются.** Stage 0–3 всех пяти книг приняты; Researcher остановлен. Ownership остаётся Lead для пяти immutable snapshots/semantic passports и единого package handoff Owner.
+
+
+---
+
+## IP-001-D211 — Lead: пять snapshots Stage 0–3 и смысловые паспорта закреплены
+
+**09.12.2026 (Europe/Tallinn). SNAPSHOTS PINNED / PACKAGE HANDOFF NEXT.** После пяти ACCEPT по [IP-001-D210](#ip-001-d210--lead-пять-самостоятельных-stage-3-accept-phm2pet2jhn3jhnjud) закреплены пять самостоятельных immutable snapshot и смысловых паспортов.
+
+| Книга | Закреплённый snapshot | Состав самостоятельного прохода |
+|---|---|---|
+| PHM | [snapshot/passport](./Research/PHM/PHM_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-09.md), commit `b83efa3a2702edb4c22185412746916015211496`, blob `923f851fa6f2340c00c84f40868c171bd41cabb6`; [PHM-D014](./Research/PHM/DECISIONS.md#phm-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 25 стихов; 2 C / 2 Q; 2 U; 1 NM; 0 groups + 1 disposition; Q HIGH 2 |
+| 2PET | [snapshot/passport](./Research/2PET/2PET_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-09.md), commit `349d0faad9dfec57a9619b3d46af579db9fe10ec`, blob `adbaea5c80aec3a953f1a83f690bb689794c64ef`; [2PET-D014](./Research/2PET/DECISIONS.md#2pet-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 61 стих; 8 C / 5 Q; 8 U; 7 records; 5 groups + 2 boundaries; Q HIGH 4 / MEDIUM 1 |
+| 2JHN | [snapshot/passport](./Research/2JHN/2JHN_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-09.md), commit `e7cc22a3c524b1f82ad24d539ae3b734547d33c2`, blob `faf06034852ea9a0a15f7c1c785730b270fc0f93`; [2JHN-D014](./Research/2JHN/DECISIONS.md#2jhn-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 13 стихов; 2 C / 2 Q; 2 U; 1 NM; 0 groups + 1 disposition; Q HIGH 1 / MEDIUM 1 |
+| 3JHN | [snapshot/passport](./Research/3JHN/3JHN_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-09.md), commit `bb9fc982ece14a7d951ee7b5386791660341a28f`, blob `a928aaac0d674a810f288c4811f7049c15b6c309`; [3JHN-D014](./Research/3JHN/DECISIONS.md#3jhn-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 15 стихов; explicit zero-route; 0 C / 0 Q / 0 U / 0 records / 0 groups; trace 15/15 |
+| JUD | [snapshot/passport](./Research/JUD/JUD_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-09.md), commit `a3eedb79acfdcc591424234a0278ee0e61adaa7f`, blob `cdaebe5ba3a6c381a44ce7d1659f485c59580ebd`; [JUD-D014](./Research/JUD/DECISIONS.md#jud-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) | 25 стихов; 4 C / 4 Q; 4 U; 4 records; 3 groups + 1 boundary; Q HIGH 3 / MEDIUM 1 |
+
+Pins source и rr-000–rr-003 сохранены внутри каждого snapshot. Совокупные числа допустимы только как административная сверка, не как межкнижный синтез. Все 13 Q остаются OPEN / NOT VERIFIED; L-RES остаётся OPEN по каждой книге.
+
+**Статус:** PHM/2PET/2JHN/3JHN/JUD Stage 0–3 ACCEPT / SNAPSHOTS PINNED; NOT VERIFIED / BOOKS NOT CLOSED. Researcher остановлен. Ownership → Lead только для цельного package handoff Owner; Stage 4, Verification/MV, synthesis, NT-T и новый пакет не активированы.
