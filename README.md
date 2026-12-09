@@ -4,18 +4,22 @@
 
 ## Быстрый вход
 
-**Сверено:** 26.11.2026 по [IP-001-D125](./Research/IP-001/DECISIONS.md#ip-001-d125--owner-условно-приняты-установки-col1th2th-поручена-поправка-границы-корпуса). [Карта развития](./DEVELOPMENT.md) · [Журнал решений лаборатории](./DECISIONS.md) · [Правило навигации и журналов](./Processes/Documentation_and_Decision_Records.md) · [Карта зрелости документации](./Processes/Documentation_Maturity_Map.md).
+**Сверено:** 09.12.2026 по [D207–D208](./Research/IP-001/DECISIONS.md#ip-001-d208--lead-полное-единое-назначение-researcher-на-stage-3-wave-phm2pet2jhn3jhnjud), навигационная синхронизация по поручению Owner. [Карта развития](./DEVELOPMENT.md) · [Журнал лаборатории](./DECISIONS.md) · [Правило журналов](./Processes/Documentation_and_Decision_Records.md) · [Карта зрелости документации](./Processes/Documentation_Maturity_Map.md).
 
 | Объект | Текущее состояние | Открыть |
 |---|---|---|
-| [IP-001 — действия воскресшего Христа](./Research/IP-001/README.md) | Семь книг: Stage 0–3 приняты, рабочие паузы; COL/1TH/2TH условно приняты Owner по D125, отбор каждой книги только после местного SRC/EXP/SEQ допуска Lead; поправка к корпусу 27→22 ещё проектируется | [карта IP-001](./Research/IP-001/README.md), [решение D125](./Research/IP-001/DECISIONS.md#ip-001-d125--owner-условно-приняты-установки-col1th2th-поручена-поправка-границы-корпуса) |
-| [RQ-RL-002 — сопровождение депрессии и суицидального кризиса](./Processes/Research_Request_Map.md) | Formation и проектирование ограниченного обзора завершены; исполнение не разрешено, граница предмета требует проверки | [Formation R2](./Development/Formations/FP-RL-002-Formation-Report-R2.md), [пакет Lead](./Development/Validation-Runs/RL-WAVE-2/Artifacts/RQ-RL-002-Limited-Review-Installation-Package-v0.1.md) |
+| [IP-001 — действия воскресшего Христа](./Research/IP-001/README.md) | 13/27 предварительных Stage 0–3 приняты; рабочие паузы. PHM/2PET/2JHN/3JHN/JUD: Stage 2 принят, Stage 3 назначена / NOT SUBMITTED. Verification/закрытие не выполнены; D127 не действует | [паспорт](./Research/IP-001/README.md), [D207–D208](./Research/IP-001/DECISIONS.md#ip-001-d208--lead-полное-единое-назначение-researcher-на-stage-3-wave-phm2pet2jhn3jhnjud) |
+| [RQ-RL-002 — сопровождение депрессии и суицидального кризиса](./Processes/Research_Request_Map.md) | Formation R2 и Installation — существующие inputs. Полный запрос удерживает parent в Project Hub; принятое предметное покрытие A–J — 0%, первые A/G задания не созданы. Lab работает в своём предмете | [общий документ RQ-RL-002](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/RQ-RL-002-Project-Carrier-v0.1.md), [Formation R2](./Development/Formations/FP-RL-002-Formation-Report-R2.md) |
 
 `RQ-RL-002` ещё не является `IP-002`. Формирование запроса и проектирование обзора не запускают исследование автоматически. Все запросы, в том числе находящиеся в Formation, показываются в [карте исследовательских запросов](./Processes/Research_Request_Map.md).
 
 Решения до перехода на уровневые журналы сохранены в [RL-WAVE-2/RUN.md](./Development/Validation-Runs/RL-WAVE-2/RUN.md), Events 001–072. Его ранняя верхняя сводка устарела; для текущего состояния используйте паспорта и последние полномочные решения, на которые они ссылаются.
 
 [Сверка с DNA и Конституцией](./Development/Reviews/AR-RL-Constitutional-Alignment-2026-10-09.md) показывает предел языковой нормы и открытый вопрос о широком внешнем блоке RQ-RL-002. Это внутренняя сверка, не независимый аудит.
+
+## Контрольная точка
+
+[Research Lab Snapshot 09.12.2026](https://github.com/inprofundo777-wq/project_hub/blob/main/Continuity/Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-12-09.md) сохраняет понимание этой сверки; текущие допуски читаются по журналам. Локальное использование опыта подтверждено на языке, Methodology, ресурсах и волнах. [Общий Learning Review](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Research-Lab-Learning-Practice-and-Common-Container-Review-2026-12-08.md) — WORKING REVIEW / NOT IMPLEMENTED; общий контейнер и пилот не приняты, Registry не расширяется.
 
 ## Язык
 
