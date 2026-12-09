@@ -221,3 +221,21 @@ Self-check и immutable readback. Handoff: **JUD-D009 — Researcher: полны
 Self-check: полная disposition всех records/U/C/Q, доказательная трасса каждой группы и полная verification queue; затем immutable readback с commit/blob и counts. Handoff: **JUD-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead**. Self-check не является ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, перенос соседней схемы, изменение immutable judgments/records без решения, неполная disposition или искусственная группа → сохранить evidence и STOP JUD → Lead. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## JUD-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**09.12.2026 (Europe/Tallinn).** Исполнено JUD-D011 / IP-001-D208. Создан [`rr-003_JUD_Preliminary_Research_Groups.md`](./rr-003_JUD_Preliminary_Research_Groups.md), commit `25f1b32303aa859d39a11a3357154b199b8b7615`, blob `c74626fb33beacebb27df58f44c665e236221b87`.
+
+- Groups: **3**, все **PRELIMINARY / NOT VERIFIED**.
+- Полная disposition: **4/4 Stage 2 records; 4/4 U; 4/4 C; 4/4 Q**.
+- G001 — preservation relation/action; G002 — future judgment; G003 — future mercy. Future judgment и mercy не слиты по общей эсхатологии.
+- NB001 сохранён отдельно как древняя temporal boundary к G002, но не occurrence группы.
+- Future verification queue: **4/4 Q OPEN / NOT VERIFIED**; L-RES OPEN.
+- Readback: **6 464 Unicode-символа, 9 042 UTF-8 bytes, 97 строк**.
+- Соседние книги не использованы как evidence/group-template/repeat-key; judgments/records не менялись.
+- Новых loci/Q/corrections нет; STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
