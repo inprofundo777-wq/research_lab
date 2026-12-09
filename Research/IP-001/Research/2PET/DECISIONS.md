@@ -254,3 +254,14 @@ Self-check: полная disposition всех records/U/C/Q, доказател�
 Future verification queue принята: **4 HIGH / 1 MEDIUM**; все исходные Q остаются OPEN / NOT VERIFIED, с точным disputed decision, затронутыми objects, возможным изменением, требуемым CTX/LANG/TEXT evidence и условием допустимой открытости. Judgments и Stage 2 records не изменены. Новых loci/Q/corrections, Stage 4, Verification/MV, synthesis, NT-T или книжного вывода нет; L-RES OPEN.
 
 **Verdict: ACCEPT. RETURN и STOP не применяются.** Stage 0–3 2PET приняты. Следующий разрешённый gate Lead — immutable snapshot и смысловой паспорт; Researcher остановлен.
+
+
+---
+
+## 2PET-D014 — Lead: snapshot Stage 0–3 и смысловой паспорт закреплены
+
+**09.12.2026 (Europe/Tallinn). SNAPSHOT PINNED / NOT VERIFIED / BOOK NOT CLOSED.** После [2PET-D013](#2pet-d013--lead-accept-полного-stage-3) создан самостоятельный immutable [snapshot и смысловой паспорт](./2PET_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-09.md), commit `349d0faad9dfec57a9619b3d46af579db9fe10ec`, blob `adbaea5c80aec3a953f1a83f690bb689794c64ef`.
+
+Snapshot закрепляет точные source/rr-000/rr-001/rr-002/rr-003 pins, принятые границы, disposition и verification queue. Состав: 61 стих; 8 C / 5 Q; 8 U; 7 records; 5 groups + 2 boundaries; Q HIGH 4 / MEDIUM 1. Он не превращает preliminary groups или отдельные dispositions в verified actions и не закрывает L-RES.
+
+**Статус:** 2PET Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED. Researcher остановлен. Следующий разрешённый шаг — единый package handoff Owner; Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не активированы.
