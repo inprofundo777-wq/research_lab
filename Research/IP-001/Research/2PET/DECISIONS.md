@@ -239,3 +239,18 @@ Self-check: полная disposition всех records/U/C/Q, доказател�
 - Новых loci/Q/corrections нет; STOP-trigger не обнаружен.
 
 **Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
+
+
+---
+
+## 2PET-D013 — Lead: ACCEPT полного Stage 3
+
+**09.12.2026 (Europe/Tallinn). STAGE 3 ACCEPT / NOT VERIFIED / BOOK NOT CLOSED.** Research Project Lead v0.1 / Package C проверил [2PET-D012](#2pet-d012--researcher-полный-stage-3-submitted--not-accepted--lead) и [rr-003](./rr-003_2PET_Preliminary_Research_Groups.md), commit `3cc3c3451b86679042ac6386fcf983a14298d757`, blob `f3a2567802e8c5c512a715edb1d52651228befb0`.
+
+Принят результат: **5 groups + 2 separately preserved boundaries**; полная disposition **7/7 records, 8/8 U, 8/8 C, 5/5 Q**. G001 сохраняет доказанный внутренний repeat долготерпения; G002–G005 — самостоятельные research objects без преждевременной attribution. NB001/NB002 удерживают временную и relation/mediated границы.
+
+Для положительных groups либо separate dispositions даны определение/функция, inclusion/exclusion или причина несведения, records→U→C→loci, pinned evidence, сходства/различия, subject/time/form/type, сильнейшая альтернатива, предел и Q-impact. Все положительные группы явно PRELIMINARY / NOT VERIFIED.
+
+Future verification queue принята: **4 HIGH / 1 MEDIUM**; все исходные Q остаются OPEN / NOT VERIFIED, с точным disputed decision, затронутыми objects, возможным изменением, требуемым CTX/LANG/TEXT evidence и условием допустимой открытости. Judgments и Stage 2 records не изменены. Новых loci/Q/corrections, Stage 4, Verification/MV, synthesis, NT-T или книжного вывода нет; L-RES OPEN.
+
+**Verdict: ACCEPT. RETURN и STOP не применяются.** Stage 0–3 2PET приняты. Следующий разрешённый gate Lead — immutable snapshot и смысловой паспорт; Researcher остановлен.
