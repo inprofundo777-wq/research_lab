@@ -221,3 +221,21 @@ R001 связывает U007/U008 по общей субъектно-време�
 Self-check: полная disposition всех records/U/C/Q, доказательная трасса каждой группы и полная verification queue; затем immutable readback с commit/blob и counts. Handoff: **2PET-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead**. Self-check не является ACCEPT.
 
 Конфликт authority/нормы, source/exposure defect, перенос соседней схемы, изменение immutable judgments/records без решения, неполная disposition или искусственная группа → сохранить evidence и STOP 2PET → Lead. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены.
+
+
+---
+
+## 2PET-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**09.12.2026 (Europe/Tallinn).** Исполнено 2PET-D011 / IP-001-D208. Создан [`rr-003_2PET_Preliminary_Research_Groups.md`](./rr-003_2PET_Preliminary_Research_Groups.md), commit `3cc3c3451b86679042ac6386fcf983a14298d757`, blob `f3a2567802e8c5c512a715edb1d52651228befb0`.
+
+- Groups: **5**, все **PRELIMINARY / NOT VERIFIED**.
+- Полная disposition: **7/7 Stage 2 records; 8/8 U; 8/8 C; 5/5 Q**.
+- G001 — долготерпение Господа; G002 — дарование; G003 — откровение Петру; G004 — future coming; G005 — избавление/сохранение к суду.
+- NB001 и NB002 сохранены отдельно как temporal и relation/mediated boundaries; records между groups не дублировались.
+- Future verification queue: **5/5 Q OPEN / NOT VERIFIED**; L-RES OPEN.
+- Readback: **8 219 Unicode-символов, 11 838 UTF-8 bytes, 133 строки**.
+- PHM и другие книги не использованы как evidence/group-template; judgments/records не менялись.
+- Новых loci/Q/corrections нет; STOP-trigger не обнаружен.
+
+**Статус: SUBMITTED / NOT ACCEPTED. Ownership → Lead для самостоятельного ACCEPT / RETURN / STOP. Snapshots и смысловой паспорт не создавались.**
