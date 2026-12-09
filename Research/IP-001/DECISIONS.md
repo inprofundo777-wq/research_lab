@@ -4490,3 +4490,29 @@ Pins source и rr-000–rr-003 сохранены внутри каждого sn
 **Handoff:** Owner может принять пакет и поставить его на паузу, вернуть точный процедурный пробел либо отдельным решением активировать verification-needs/resources или следующий пакет. Новая установка требует определения следующего книжного состава и не создаётся из административной суммы автоматически.
 
 **Статус:** PHM/2PET/2JHN/3JHN/JUD PACKAGE STAGE 0–3 COMPLETE / FIVE SNAPSHOTS PINNED / OWNER DECISION. Researcher остановлен. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не разрешены. Ownership → Owner.
+
+
+---
+
+## IP-001-D213 — Owner: пакет PHM/2PET/2JHN/3JHN/JUD принят; следующий пакет JAS/1PET/1JHN/HEB
+
+**09.12.2026 (Europe/Tallinn). PACKAGE STAGE 0–3 ACCEPTED AS COMPLETED / NEXT INSTALLATION PREPARATION AUTHORIZED.** Owner рассмотрел [цельный handoff D212](#ip-001-d212--lead-цельный-пакет-phm2pet2jhn3jhnjud-stage-03-передан-owner) и [пакетный отчёт](./Reports/IP-001-PHM-2PET-2JHN-3JHN-JUD-Stage0-3-Package-Handoff-2026-12-09.md), commit `c549ad502f0c3db7d5b664916cc8a9101b403c39`, blob `fa5e7b80f1bdbc5f68ea2854735d6f80dc05862b`.
+
+Пять самостоятельных Stage 3 ACCEPT D210, пять immutable snapshots D211 и их pins приняты. Арифметическая корректировка D212 — **8 groups + 5 separately preserved boundaries/dispositions** — принята без изменения книжных результатов. PHM, 2PET, 2JHN, 3JHN и JUD завершены только в пределах Stage 0–3 и поставлены на рабочую паузу. Все 13 Q OPEN / NOT VERIFIED; L-RES OPEN. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие не активированы.
+
+Owner выбирает **вариант 1** следующего пакета: **JAS / 1PET / 1JHN / HEB**. Разрешена только подготовка одной совместимой установки для четырёх самостоятельных книг с четырьмя local cards и stage-wave contract. Этот выбор завершает состав четырёх оставшихся посланий в предложенной границе D127, но **не вводит D127 в силу** и не меняет действующую R1/A карту 27 книг.
+
+Ориентировочная design-нагрузка — около **621 стиха / 28 глав**: JAS ≈108/5, 1PET ≈105/5, 1JHN ≈105/5, HEB ≈303/13. Counts, цифровая редакция и полнота не удостоверены до отдельного source/readback. HEB составляет почти половину объёма и требует явного load gate: полнота каждого этапа не сокращается ради одного захода; при невозможности полного договора действует RETURN/STOP и обоснованное разбиение, а не упрощение evidence.
+
+Особые exposure conditions:
+
+- 1PET раскрывает уже завершённое чтение и judgments 2PET;
+- 1JHN раскрывает полную накопленную экспозицию 2JHN/3JHN и общую память Johannine material;
+- HEB раскрывает прежнюю богословскую знакомость, уже исследованные параллельные формулы других посланий и повышенный риск переноса субъектов, временных границ и посреднических категорий;
+- JAS сохраняется самостоятельным corpus без заполнения отсутствующей explicit Christ agency памятью соседних книг.
+
+**Адресное поручение Lead:** подготовить общий Stage-Wave Installation ×4 и четыре local cards с отдельными corpus/source/readiness/namespaces/targets/gates; проверить осуществимость одного захода на одинаковый этап четырёх книг и письменно задать load/STOP/PARTIAL STOP route. Затем Director compatibility check → независимый Installation Audit с четырьмя отдельными verdict → Owner gate на evidence-only readiness.
+
+До завершения этого маршрута **Researcher, readiness и Stage 0 нового пакета NOT ACTIVATED**. Полномочие D198 не переносится на новую установку автоматически.
+
+**Ownership → Research Project Lead для подготовки Installation ×4 → Director/Auditor → Owner. Одна ссылка Lead — настоящее D213.**
