@@ -4748,3 +4748,27 @@ Installation ×4, четыре local cards и exact audit targets D214–D215 н
 **Handoff → Director:** проверить наличие/адресность четырёх A2 records, оба README pins, отсутствие material diff и достаточность A1/A4 route для передачи Owner. После положительной сверки Owner получает одну конкретную развилку: принять/вернуть каждую установку и отдельно разрешить либо не разрешить только evidence-only readiness ×4.
 
 **Статус:** LEAD RETURN COMPLETE / A2 DOCUMENTED / NAVIGATION CURRENT / OWNER DECISION NOT YET REQUESTED. Все C-AUTH/C-SRC/C-EXP/C-SEQ и L-RES OPEN. Researcher, readiness и Stage 0 не активированы. Ownership → Director focused route check → Owner.
+
+
+---
+
+## IP-001-D221 — Director: focused check A2/навигации D220; handoff Owner
+
+**10.12.2026 (Europe/Tallinn). FOUR PRE-READINESS A2 RECORDS VERIFIED / ROUTE TO OWNER READY / RESEARCH NOT AUTHORIZED.** Research Lab Director v0.1 / Package C; ограниченная маршрутная сверка по [D219](#ip-001-d219--director-route-check-installation-audit-4-точный-pre-readiness-return-lead) и сдаче Lead [D220](#ip-001-d220--lead-a2-resource-maps-и-навигация-выполнены-handoff-director). Не повторный независимый Installation Audit, не предметная Verification и не решение Owner.
+
+Четыре отдельные resource maps прочитаны целиком и сверены с Audit [D218](#ip-001-d218--auditor-независимый-installation-audit-jas1pet1jhnheb-завершён-handoff-director), условие A2, R1/A §3–4 и RL-D003:
+
+| Книга | Точная A2-запись, blob | Проверенный смысл |
+|---|---|---|
+| JAS | [resource map](./Planning/JAS-Pre-Readiness-Resource-Map-v0.1.md) `1bf7b2362ae5457da6a34e8836272c614c5ab8ad` | CTX/LANG/TEXT по возможной материальной зависимости; оценщик/компетенция/независимость/доступ UNKNOWN; будущий gate |
+| 1PET | [resource map](./Planning/1PET-Pre-Readiness-Resource-Map-v0.1.md) `efcc5c5ff0da1a9bdb5562e638d6797e8afcd487` | цитаты/пассивы/время, exposure 2PET; поздняя ресурсная зависимость открыта |
+| 1JHN | [resource map](./Planning/1JHN-Pre-Readiness-Resource-Map-v0.1.md) `31a62d7ce236100505bdbd7549bc2afec3a3318d` | референты/время, exposure 2JHN/3JHN; поздняя ресурсная зависимость открыта |
+| HEB | [resource map](./Planning/HEB-Pre-Readiness-Resource-Map-v0.1.md) `f263136f7b0d3785a8dd81c4db1b3380d63420e4` | цитаты/говорящие, типология/священство, полный 13-главный проход; фактическая ресурсная достаточность UNKNOWN |
+
+Каждая карта называет типы возможных оценщиков и требуемых изданий, честно оставляет конкретное лицо, доказанную компетенцию, независимость и локальный доступ неизвестными; указывает owner и gate. **A2 документально выполнено для pre-readiness; L-RES остаётся OPEN.** Это не готовность к поздней Verification, не оценка существующих Q и не назначение специалиста. Карты не добавляют loci/C/Q или готовых исследовательских решений.
+
+[Проектный README](./README.md) blob `06e96cf8adc1b4d9e9c3fa3f0d847e68e5c8e9c6` и [Planning README](./Planning/README.md) blob `125b72ef7c3e414ae1eaecb3ef64c876870d02d2` показывают D218–D220, четыре maps и правильный следующий gate. Исходный долг D208 и обнаруженный старый срез D167 устранены. Пять аудированных объектов D214–D218 сохраняют те же blobs `5610a13d` / `59c2f7b7` / `34641d65` / `5e5b7e81` / `ab622328`; отдельные карты/навигация не меняют audit scope, критерии, полномочия или договор. Основания для focused re-audit не выявлены. A1/A4 остаются условием Owner decision и будущего точного назначения; A3 — фактический местный gate после readiness и до отбора.
+
+**Owner получает четыре отдельных решения по установке:** JAS, 1PET, 1JHN, HEB — принять с условиями D218 A1–A4 либо вернуть конкретную книгу/пакет с причиной. Отдельно решить C-AUTH: разрешить **только evidence-only readiness ×4** в порядке JAS → 1PET → 1JHN → HEB либо отложить/сузить. При положительном решении Lead составляет полное адресное задание Researcher на четыре source/readiness outputs, exposure и STOP-route; Researcher не закрывает C-SRC/C-EXP/C-SEQ. Stage 0 после readiness не возникает автоматически и требует собственного достаточного полномочия. Если Owner не видит материальной развилки и принимает готовый условный маршрут, достаточно краткого решения о четырёх установках и readiness, без повторного проектирования пакета.
+
+**Текущий статус:** DIRECTOR FOCUSED CHECK ACCEPT / FOUR INSTALLATIONS READY FOR OWNER CONDITIONAL DECISION / C-AUTH OPEN. Researcher, readiness и Stage 0 JAS/1PET/1JHN/HEB не активированы; L-RES и C-SRC/C-EXP/C-SEQ OPEN; 18 завершённых до Stage 3 книг остаются на паузе, ни одна не закрыта. D127 PROPOSED / NOT IN FORCE. **Ownership → Owner; после решения → Lead для адресного readiness-задания.**
