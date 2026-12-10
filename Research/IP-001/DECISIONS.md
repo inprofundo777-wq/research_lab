@@ -4617,3 +4617,24 @@ README больше не показывает D208 как текущий gate. �
 Изменение является только навигационной синхронизацией. Source, rr-000–003, local decisions, snapshots, package report, Installation ×4 и четыре local cards не переписывались; authority, audit targets и verdict не изменены.
 
 **Статус:** NAVIGATION DEBT CLOSED BEFORE OWNER HANDOFF. D215 остаётся действующим назначением Auditor. Director при получении Audit сверяет README с настоящим D216; только затем возможен Owner gate.
+
+
+---
+
+## IP-001-D217 — Lead: README досинхронизирован с Director D215; уточнение D216
+
+**10.12.2026 (Europe/Tallinn). NAVIGATION CURRENT THROUGH D216 / NO RESEARCH DECISION CHANGED.** После записи D216 установлено, что Director D215 уже был добавлен параллельно с первоначальным обновлением README. Поэтому первый README pin из D216 корректно устранил прежний D208, но его формулировка следующего ответственного ещё показывала Director compatibility check, уже завершённый D215.
+
+Lead выполнил вторую только навигационную синхронизацию: [README IP-001](./README.md), commit `8c21072529c224e6bc9572ae59cc29a61f305e1a`, blob `2bafeb46c625f39d12712d3e2638644b8d9aa6d0`.
+
+Теперь README точно фиксирует:
+
+- Director compatibility check по D215 завершён;
+- independent Installation Audit JAS/1PET/1JHN/HEB назначен, но результат ещё не получен;
+- следующий ответственный — отдельная ветка Research Auditor; затем Director route check → Owner readiness gate;
+- Researcher, readiness и Stage 0 не активированы;
+- D216 остаётся provenance первоначального устранения D208; настоящий D217 заменяет только его навигационный pin и формулировку текущего gate.
+
+Installation ×4, четыре local cards и exact audit targets D214–D215 не изменялись. Исследовательские решения, authority и outputs не изменены.
+
+**Статус:** README CURRENT THROUGH D216 / NAVIGATION DEBT FULLY CLOSED BEFORE OWNER HANDOFF. Ownership остаётся у назначенной D215 независимой ветки Auditor.
