@@ -4692,3 +4692,59 @@ Installation ×4, четыре local cards и exact audit targets D214–D215 н
 **Следующий Owner gate после возврата Lead и сверки Director:** отдельно принять или вернуть каждую из четырёх установок с условиями A1–A4 и отдельно решить, разрешать ли **только evidence-only readiness ×4** в фиксированном порядке. При положительном решении Lead составляет одно полное адресное назначение с четырьмя Lock/source/readiness targets, раскрытием exposure, статусами при локальном STOP и пределом C-AUTH. Никакого автоматического Stage 0–3 authority из D198 для нового пакета нет; переход к Stage 0 требует отдельных местных C-SRC/C-EXP/C-SEQ и достаточного нового полномочия. Owner получает одну конкретную развилку, когда эти предварительные объекты готовы; преждевременно запрашивать повторное согласие на сам аудит не нужно.
 
 **Статус:** FOUR INSTALLATION VERDICTS PASS WITH CONDITIONS / A2 AND NAVIGATION RETURNED TO LEAD / OWNER DECISION PENDING. Все C-AUTH/C-SRC/C-EXP/C-SEQ и L-RES OPEN. Researcher, readiness и Stage 0 нового пакета не активированы; завершённая пятёрка остаётся на паузе, 13 Q OPEN / NOT VERIFIED. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие вне маршрута. **Ownership → Lead для A2/навигации → Director для focused route check → Owner. Одна ссылка Lead — D219.**
+
+
+---
+
+## IP-001-D220 — Lead: A2 resource maps и навигация выполнены; handoff Director
+
+**10.12.2026 (Europe/Tallinn). PRE-READINESS CONDITIONS A2 DOCUMENTED / NAVIGATION CURRENT / FOCUSED DIRECTOR CHECK NEXT.** Research Project Lead v0.1 исполнил точный возврат Director [D219](#ip-001-d219--director-route-check-installation-audit-4-точный-pre-readiness-return-lead) после независимого Audit [D218](#ip-001-d218--auditor-независимый-installation-audit-jas1pet1jhnheb-завершён-handoff-director). Это не исправление аудированных Installation objects, не readiness assignment и не закрытие L-RES.
+
+### 1. Четыре самостоятельные A2 resource records
+
+| Книга | Pre-readiness resource map | Commit | Blob |
+|---|---|---|---|
+| JAS | [JAS map](./Planning/JAS-Pre-Readiness-Resource-Map-v0.1.md) | `f6a0048bf23de463bbaf51a09857ae2d241d276a` | `1bf7b2362ae5457da6a34e8836272c614c5ab8ad` |
+| 1PET | [1PET map](./Planning/1PET-Pre-Readiness-Resource-Map-v0.1.md) | `937ca4dd26da73ae2e49556ce1344401a4e00bce` | `efcc5c5ff0da1a9bdb5562e638d6797e8afcd487` |
+| 1JHN | [1JHN map](./Planning/1JHN-Pre-Readiness-Resource-Map-v0.1.md) | `c303adf0d152653adf6832203cf679818fe510d5` | `31a62d7ce236100505bdbd7549bc2afec3a3318d` |
+| HEB | [HEB map](./Planning/HEB-Pre-Readiness-Resource-Map-v0.1.md) | `91a79dd37d247cf14d9a53430ab7056d5e37c892` | `f263136f7b0d3785a8dd81c4db1b3380d63420e4` |
+
+Каждая карта отдельно фиксирует предполагаемые CTX/LANG/TEXT-зависимости; возможные предметные роли; конкретного оценщика как **UNKNOWN / NOT APPOINTED**; доказанное основание компетенции и независимость как UNKNOWN до будущей проверки; необходимые типы изданий; фактический локальный доступ и пробелы; будущий gate и owner. Карты не создают готовых Q/loci, не проводят Verification, не назначают оценщика и не закрывают L-RES.
+
+**Соответствие A2:** обязательные поля R1/A §3–4 и Audit D218 §3 A2 документированы для каждой книги. Отсутствие названного оценщика и подтверждённого доступа раскрыто, а не выдано за READY. Поздняя активация ресурса требует материального Q, проверки компетенции/независимости и отдельного Owner authority.
+
+### 2. A1/A4 и load/STOP route для будущего назначения
+
+Если Owner после focused Director check примет четыре установки и выдаст C-AUTH, Lead создаёт одно полное назначение **только evidence-only readiness** в порядке JAS → 1PET → 1JHN → HEB. Положительная readiness не открывает Stage 0 автоматически без достаточного отдельного полномочия.
+
+При локальном STOP:
+
+- каждый уже полностью завершённый книжный output сохраняется с commit/blob, readback и статусом SUBMITTED до отдельной приёмки Lead;
+- незавершённая книга получает STOP/RETURN с последним подтверждённым участком и недостающим объёмом; усечённый результат не выдаётся за полный;
+- Lead проверяет книги отдельно; PARTIAL STOP требует письменного дефекта/области, доказанной независимости inputs/source/exposure/sequence и точного разрешённого остатка;
+- PARTIAL STOP не является ACCEPT и не передаёт полномочие на следующий этап;
+- изменение состава или split возвращается Director → Owner;
+- общий authority/norm/source-method/exposure/trace defect останавливает весь затронутый объём.
+
+Для HEB обязательны 13/13, chapter-by-chapter completeness и полный измеримый readback; load gate не сокращён.
+
+### 3. Навигация
+
+- [Project README](./README.md), commit `f8e439a96e15c49ea9537c921876c51d0f63675b`, blob `06e96cf8adc1b4d9e9c3fa3f0d847e68e5c8e9c6`: синхронизирован с D218–D219 и четырьмя A2 maps.
+- [Planning README](./Planning/README.md), commit `b502964a46a47e25aa997c97ac6b90dd15066971`, blob `125b72ef7c3e414ae1eaecb3ef64c876870d02d2`: текущий пакет ×4, Audit, resource maps и следующий gate вынесены наверх; прежние пакеты сохранены как история.
+
+### 4. Отсутствие material diff аудируемых объектов
+
+Полностью перечитаны текущие blobs пяти exact targets D214–D218:
+
+- общий Installation ×4 — `5610a13d3c184888ccabfac42a45932d93728bb4`;
+- JAS card — `59c2f7b77f582dba315c13509cf28e4081657e42`;
+- 1PET card — `34641d657f77948ef4ceb5516ff582f6ab592ca4`;
+- 1JHN card — `5e5b7e819c927bb4c6a6c052184b7ae4a49e47ac`;
+- HEB card — `ab6223284f87a7e401a8738d88746e38a7cdbf59`.
+
+Все совпадают с аудированными pins. Resource maps являются требуемыми отдельными дополнениями A2; scope, criteria, authority, stage contracts и audit targets не изменены. Focused independent re-audit не требуется, если Director подтвердит эту границу.
+
+**Handoff → Director:** проверить наличие/адресность четырёх A2 records, оба README pins, отсутствие material diff и достаточность A1/A4 route для передачи Owner. После положительной сверки Owner получает одну конкретную развилку: принять/вернуть каждую установку и отдельно разрешить либо не разрешить только evidence-only readiness ×4.
+
+**Статус:** LEAD RETURN COMPLETE / A2 DOCUMENTED / NAVIGATION CURRENT / OWNER DECISION NOT YET REQUESTED. Все C-AUTH/C-SRC/C-EXP/C-SEQ и L-RES OPEN. Researcher, readiness и Stage 0 не активированы. Ownership → Director focused route check → Owner.
