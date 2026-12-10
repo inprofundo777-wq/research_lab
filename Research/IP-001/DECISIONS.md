@@ -4638,3 +4638,27 @@ Lead выполнил вторую только навигационную си�
 Installation ×4, четыре local cards и exact audit targets D214–D215 не изменялись. Исследовательские решения, authority и outputs не изменены.
 
 **Статус:** README CURRENT THROUGH D216 / NAVIGATION DEBT FULLY CLOSED BEFORE OWNER HANDOFF. Ownership остаётся у назначенной D215 независимой ветки Auditor.
+
+
+---
+
+## IP-001-D218 — Auditor: независимый Installation Audit JAS/1PET/1JHN/HEB завершён; handoff Director
+
+**10.12.2026 (Europe/Tallinn). INSTALLATION AUDIT COMPLETE / FOUR CONDITIONAL VERDICTS / DIRECTOR ROUTE CHECK PENDING.** Research Auditor v0.1, Scoped Active / Package C / Installation Audit only. Назначение [D215](#ip-001-d215--director-compatibility-check-jas1pet1jhnheb-назначение-независимого-installation-audit). В отчёте раскрыта независимость от создания и интеграции пяти объектов и проверки Director. Все пять закреплённых объектов из D214–D215 прочитаны по exact commit, blob совпали с текущим main.
+
+**[Цельный отчёт](https://github.com/inprofundo777-wq/research_lab/blob/88b7c9c963d1e8ee8f7c5476d9f3771bc13c5a38/Research/IP-001/Review/IP-001-JAS-1PET-1JHN-HEB-Installation-Audit-v0.1.md)**, commit `88b7c9c963d1e8ee8f7c5476d9f3771bc13c5a38`, blob `8d4f49d69d6a3558c5c322cd56bc5b1bba137e85`. После записи выполнен полный readback по commit и по main: содержание в обеих версиях совпало с записанным отчётом.
+
+| Книга | Самостоятельный вердикт |
+|---|---|
+| JAS | **PASS WITH CONDITIONS** |
+| 1PET | **PASS WITH CONDITIONS** |
+| 1JHN | **PASS WITH CONDITIONS** |
+| HEB | **PASS WITH CONDITIONS** |
+
+Условия A1–A4 и четыре местных обоснования находятся в §§3–4. До readiness Lead документирует четыре предварительные ресурсные карты по R1/A и RL-D003, включая подтверждённые или открытые данные о CTX/LANG/TEXT, оценщике, компетенции, независимости, изданиях и пробелах. L-RES OPEN сам по себе карту не заменяет. Lead в будущем адресном назначении закрепляет объём C-AUTH readiness и порядок местных решений при STOP. До отбора Lead отдельно подтверждает C-SRC/C-EXP/C-SEQ по каждой книге, включая 2PET для 1PET, 2JHN/3JHN и Johannine exposure для 1JHN, 13/13 и полный readback для HEB.
+
+Одна stage-wave допустима условно. При позднем локальном STOP HEB три полные сдачи сохраняются отдельно. Дальнейший переход требует местных положительных решений Lead, письменного PARTIAL STOP с доказательством независимости незатронутых inputs/gates и достаточного полномочия. Формальный split при необходимости возвращается Owner. Общий дефект останавливает весь затронутый объём.
+
+**Навигация:** D217 исправил отставание проектного README по D215 и уточнил pin D216. До передачи Owner Lead синхронизирует текущий handoff в проектном и Planning README. Director сверяет. Пять аудируемых объектов сохранены в закреплённых редакциях.
+
+**Handoff → Director для route check → Owner для отдельных решений по четырём установкам и отдельного C-AUTH evidence-only readiness.** Все C-AUTH / C-SRC / C-EXP / C-SEQ и L-RES остаются OPEN. Researcher, readiness и Stage 0 не активированы. Ownership → Director.
