@@ -1,21 +1,18 @@
 # Research Lab — карта исследовательских запросов
 
-**Сверено:** 09.10.2026. **Ответственный:** Research Lab Director.  
-**Навигация:** [корневой README](../README.md) · [журнал лаборатории](../DECISIONS.md) · [правило ведения](./Documentation_and_Decision_Records.md).
+**Сверено:** 10.12.2026 по [parent carrier RQ-RL-002](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/RQ-RL-002-Project-Carrier-v0.1.md) и [IP-001-D221](../Research/IP-001/DECISIONS.md#ip-001-d221--director-focused-check-a2навигации-d220-handoff-owner). **Ответственный за лабораторную навигацию:** Research Lab Director. [Корневой README](../README.md) · [журнал лаборатории](../DECISIONS.md) · [правило ведения](./Documentation_and_Decision_Records.md).
 
-Карта учитывает запросы, явно переданные в Research Lab. Потенциальная тема в других направлениях In Profundo не становится запросом автоматически. Formation может закончиться без создания `Research/IP-*`.
+Карта учитывает запросы, явно переданные в Research Lab. Потенциальная тема в другом направлении In Profundo не становится лабораторным заданием автоматически. Formation может завершиться без создания `Research/IP-*`.
 
 ## Запросы
 
-| ID | Тема | Точное состояние | Действующий документ / решение | Следующий gate |
-|---|---|---|---|---|
-| `RQ-RL-002` | Христианское сопровождение депрессии и суицидального кризиса | Formation завершена; ограниченный обзор спроектирован Project Lead, **исполнение не разрешено** | [Formation R2](../Development/Formations/FP-RL-002-Formation-Report-R2.md); [Installation Package](../Development/Validation-Runs/RL-WAVE-2/Artifacts/RQ-RL-002-Limited-Review-Installation-Package-v0.1.md); [Event 070](../Development/Validation-Runs/RL-WAVE-2/RUN.md#event-070--rq-rl-002-project-lead-installation-handoff-первый-limited-review) | Owner решает вопрос независимого Installation Audit; до исполнения нужна явная проверка границы с предметом Конституции §3, затем отдельное решение о запуске; Researcher не активирован |
-| `RQ-RL-001` | Щедрость, доверие Богу и распоряжение доверенным | прежний ограниченный запрос закрыт | [Event 035](../Development/Validation-Runs/RL-WAVE-2/RUN.md#event-035--owner-decision-close-rq-rl-001-current-stewardship-link-inquiry) | новый маршрут не активирован |
+| ID | Предмет | Точное состояние | Источники и следующий gate |
+|---|---|---|---|
+| `RQ-RL-002` | Христианское сопровождение депрессии и суицидального кризиса | Полный вопрос удерживает Project Hub: **ACTIVE DESIGN CARRIER / WAVE 0**, A–J substantive coverage 0%; A/G child assignments не созданы, C/D/H без достаточной компетенции. Research Lab — узел A и возможный ограниченный source-review input G в своём мандате, не владелец клинического, кризисного, синтетического или прикладного вывода | [Parent carrier](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/RQ-RL-002-Project-Carrier-v0.1.md) задаёт блоки и gates. [Formation R2](../Development/Formations/FP-RL-002-Formation-Report-R2.md) и [Limited Review Installation](../Development/Validation-Runs/RL-WAVE-2/Artifacts/RQ-RL-002-Limited-Review-Installation-Package-v0.1.md) — существующие inputs, исполнение не запущено. Следующий шаг parent: подготовить отдельные A/G assignments и маршрут компетенции C/D; Lab принимает только точный child handoff и собственный gate |
+| `RQ-RL-001` | Щедрость, доверие Богу и распоряжение доверенным | прежний ограниченный запрос закрыт Owner | [Event 035](../Development/Validation-Runs/RL-WAVE-2/RUN.md#event-035--owner-decision-close-rq-rl-001-current-stewardship-link-inquiry); нового активного маршрута нет |
 
-**`RQ-RL-002` пока не `IP-002`.** Подготовка Formation и Installation не учреждает новый Research Project и не создаёт его каталог. Исполнение обзора, последующие этапы и пособия требуют отдельного решения Owner. [Внутренняя сверка DNA и Конституции](../Development/Reviews/AR-RL-Constitutional-Alignment-2026-10-09.md) отмечает открытый вопрос: внешний клинический и статистический блок может быть вспомогательной картой источников для библейского исследования, но не автоматически самостоятельным исследованием в рамках действующей Конституции. Исследование [IP-001](../Research/IP-001/README.md) ведётся независимо от этих запросов.
+**`RQ-RL-002` пока не `IP-002`.** Старый Event 070 фиксирует подготовленный Installation Package, а не разрешение исполнения. Parent не меняет Конституцию/Методологию Lab и не назначает её клинической capability. Перед конкретным child assignment сверяются предмет §3 Конституции, компетенция, независимость, точный Protocol/Contract и Owner gate. [IP-001](../Research/IP-001/README.md) идёт собственным маршрутом.
 
 ## Маршрут и запись нового запроса
 
-Явная передача Owner/Strategist → принятие Director → карта запроса → Triage/Formation → решение о маршруте → при необходимости Installation и отдельный gate исполнения.
-
-В записи нужны ID, источник сигнала, проблема и предварительный вопрос, значимость, возможное применение без предписанного вывода, границы, ссылка на источник и явный handoff. После каждого gate Director обновляет эту карту и корневой README. Исторические решения остаются в своём журнале; карта показывает их действующий итог.
+Явная передача Owner/Strategist либо согласованного parent → принятие Director в пределах роли → карта запроса → bounded Triage/Formation → решение о маршруте → при необходимости Installation и отдельный gate исполнения. В записи нужны ID, источник, предварительный вопрос, значимость, возможное применение без предписанного вывода, границы, адресат и ссылка на полномочие. После gate Director обновляет этот лабораторный указатель и корневой README; межсистемный parent остаётся первичным источником состояния всего RQ-RL-002. Исторические решения сохраняются в собственных журналах.
