@@ -44,3 +44,16 @@
 Техническая карта не разрешает capability-пробу, independent review, Verification, Stage 4 или книжное закрытие. Для Деяний действует отдельное адресное поручение [ACTS-D015](./Research/IP-001/Research/ACTS/DECISIONS.md#acts-d015--owner-ресурсная-подготовка-для-проверки-деяний). Для следующих книг Lead выполняет этот пункт в рамках соответствующего Installation/назначения, не требуя от Owner повторно вспоминать и формулировать одинаковое поручение. Если понадобится расширить Методологию или роль, это отдельное решение.
 
 **Ответственный:** Lead за карту конкретной книги, Director за общий шаблон; следующий содержательный gate — Owner.
+
+
+---
+
+## RL-D004 — Director: внутренняя ревизия Research Lab и актуализация навигации
+
+**10.12.2026 (Europe/Tallinn). INTERNAL REVIEW COMPLETE / PROPOSAL TO OWNER / NO NEW AUTHORITY.** По прямому обращению Owner Director v0.1 провёл ограниченную внутреннюю [ревизию Research Lab](./Development/Reviews/Research-Lab-Director-Revision-2026-12-10.md), commit `6c1167d2209ba95265dd18d591c2c1dbc317b626`. Это консультация по устройству и реальной практике, не independent System Audit и не активация широкого режима System Review из Registry.
+
+Установлено: IP-001 имеет 18/27 предварительных книжных Stage 0–3 ACCEPT без Verification/Stage 4/formal close; новый пакет JAS/1PET/1JHN/HEB получил четыре PASS WITH CONDITIONS, предварительные A2-карты сверены [IP-001-D221](./Research/IP-001/DECISIONS.md#ip-001-d221--director-focused-check-a2навигации-d220-handoff-owner) и переданы на отдельное решение Owner. Корневой README, DEVELOPMENT, карта зрелости и карта запросов ранее отставали от журналов/parent RQ-RL-002; они приведены к действительному навигационному срезу. После D221 синхронизированы также проектный и Planning README IP-001. Навигационная запись не принимает исследовательский результат.
+
+Главный открытый маршрут развития — подготовить исполнимую позднюю предметную Verification с реальной компетенцией, независимостью и доступом к источникам; предложение о малом пилоте в отчёте не выдаёт полномочие на него. Общее Learning и граница 22/27 остаются отдельными незавершёнными решениями. Constitution/Methodology/Protocol/Registry, audited Installation и исторические rr-outputs не изменены. RQ-RL-002 parent удерживает межсистемный запрос; Lab не активировала child research.
+
+**Ownership → Owner** для независимых решений, перечисленных в отчёте §4. Текущий IP-001 gate по D221 — отдельная приёмка четырёх установок и C-AUTH только evidence-only readiness; Researcher/readiness/Stage 0 не активированы.
