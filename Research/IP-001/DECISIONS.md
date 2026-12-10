@@ -4595,3 +4595,25 @@ Research Lab Director v0.1 поручается выполнить только 
 **Output Contract:** один цельный отчёт `Research/IP-001/Review/IP-001-JAS-1PET-1JHN-HEB-Installation-Audit-v0.1.md` с Role Configuration Lock, объектами и точными pins, декларацией независимости, общей проверкой, четырьмя отдельными evidence/conditions и **четырьмя самостоятельными verdict** из PASS / PASS WITH CONDITIONS / RETURN / BLOCK / ESCALATE. Для каждого условия: конкретный дефект/доказательство, pre-readiness либо later gate, ответственный и точный возврат. Отдельно ответь на два вопроса Director выше и навигационный долг. Запиши readback и append-only handoff следующим свободным ID этого проектного журнала; status отчёта Installation Audit, не readiness ACCEPT. **Return:** Auditor → Director для проверки маршрута/полноты handoff → Owner для отдельного решения по каждой установке и C-AUTH evidence-only readiness. Auditor не исправляет аудируемый пакет и не принимает работу вместо Lead/Owner. При material conflict или отсутствии target — STOP/точный RETURN.
 
 **Текущее состояние:** INSTALLATION ×4 PREPARED / DIRECTOR COMPATIBILITY CHECK COMPLETE / INDEPENDENT INSTALLATION AUDIT ASSIGNED BUT NOT YET RECEIVED / RESEARCH NOT AUTHORIZED. Researcher, readiness и Stage 0 не активированы; завершённая пятёрка остаётся на паузе, все 13 Q OPEN / NOT VERIFIED. Stage 4, Verification/MV, следующий пакет, синтез и книжное закрытие вне данного маршрута. **Ownership → отдельная ветка Auditor; после её результата → Director → Owner.**
+
+
+---
+
+## IP-001-D216 — Lead: навигационный долг README устранён до Owner handoff
+
+**10.12.2026 (Europe/Tallinn). NAVIGATION SYNCHRONIZED / NO RESEARCH DECISION CHANGED.** Во исполнение замечания Director [D215](#ip-001-d215--director-compatibility-check-jas1pet1jhnheb-назначение-независимого-installation-audit) Research Project Lead v0.1 обновил проектную точку входа [README IP-001](./README.md), commit `34c64e6defa3ce572894273b9f7432ff7d232237`, blob `7ad501437453d84d367d4f4f4283629f61fcd8a1`.
+
+README больше не показывает D208 как текущий gate. Закреплено действующее состояние:
+
+- PHM/2PET/2JHN/3JHN/JUD завершены до Stage 3 и приняты Owner по D210–D213;
+- административный coverage обновлён до **18/27** корпусов; это не показатель Verification или книжного закрытия;
+- текущий gate — Installation ×4 JAS/1PET/1JHN/HEB по D214–D215: PREPARED / DIRECTOR COMPATIBILITY CHECK COMPLETE / INDEPENDENT AUDIT ASSIGNED / RESEARCH NOT AUTHORIZED;
+- следующий маршрут — независимый Installation Audit → Director route check → Owner readiness gate;
+- HEB load gate, L-RES OPEN, D127 PROPOSED / NOT IN FORCE и запреты Stage 4/Verification/MV/synthesis сохранены;
+- таблица корпусов различает завершённую пятёрку и новый неактивированный пакет.
+
+Связанные Planning points проверены: общий Stage-Wave Installation ×4 и четыре local cards уже ссылаются на D213/D214, содержат правильные exact pins и статус NOT AUDITED / RESEARCH NOT AUTHORIZED; material edit аудируемых объектов не требовался и не выполнялся. Исследовательские каталоги JAS/1PET/1JHN/HEB до readiness не создавались.
+
+Изменение является только навигационной синхронизацией. Source, rr-000–003, local decisions, snapshots, package report, Installation ×4 и четыре local cards не переписывались; authority, audit targets и verdict не изменены.
+
+**Статус:** NAVIGATION DEBT CLOSED BEFORE OWNER HANDOFF. D215 остаётся действующим назначением Auditor. Director при получении Audit сверяет README с настоящим D216; только затем возможен Owner gate.
