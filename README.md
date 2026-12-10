@@ -19,6 +19,8 @@
 
 ## Контрольная точка
 
+[Внутренняя ревизия Director 10.12.2026](./Development/Reviews/Research-Lab-Director-Revision-2026-12-10.md) и [RL-D004](./DECISIONS.md#rl-d004--director-внутренняя-ревизия-research-lab-и-актуализация-навигации) фиксируют текущий срез и открытые решения. Это не независимый System Audit и не новое полномочие.
+
 [Research Lab Snapshot 09.12.2026](https://github.com/inprofundo777-wq/project_hub/blob/main/Continuity/Snapshots/Research-Lab/Research_Lab_Strategic_Snapshot_2026-12-09.md) сохраняет понимание этой сверки; текущие допуски читаются по журналам. Локальное использование опыта подтверждено на языке, Methodology, ресурсах и волнах. [Общий Learning Review](https://github.com/inprofundo777-wq/project_hub/blob/main/Development/Research-Lab-Learning-Practice-and-Common-Container-Review-2026-12-08.md) — WORKING REVIEW / NOT IMPLEMENTED; общий контейнер и пилот не приняты, Registry не расширяется.
 
 ## Язык
