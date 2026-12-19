@@ -4793,3 +4793,117 @@ Installation ×4, четыре local cards и exact audit targets D214–D215 н
 **Граница перехода:** настоящим решением Researcher ещё не получил полного адресного assignment и readiness output не сдан. Stage 0–3 для новой четвёрки, поздние Verification/MV, Stage 4, synthesis и книжное закрытие **не разрешены**. Прежняя делегация D198 относилась к другой пятёрке и не переносится. После readiness требуется достаточно оформленное следующее решение; материальная смена audited scope/criteria возвращается Director и, при необходимости, на независимый focused re-check.
 
 **Текущий статус:** OWNER INSTALLATIONS ×4 ACCEPTED WITH CONDITIONS / READINESS C-AUTH GRANTED / LEAD ASSIGNMENT NEXT. C-SRC/C-EXP/C-SEQ и L-RES OPEN. **Ownership → Lead для полного readiness assignment → Researcher для исполнения → Lead для четырёх местных решений.**
+
+
+---
+
+## IP-001-D223 — Lead: полное назначение Researcher на evidence-only readiness-wave JAS/1PET/1JHN/HEB
+
+**19.12.2026 (Europe/Tallinn). READINESS ×4 AUTHORIZED / EVIDENCE-ONLY ASSIGNMENT ISSUED / STAGE 0 CLOSED.** Основание — Owner [D222](#ip-001-d222--owner-четыре-установки-приняты-evidence-only-readiness-4-разрешена), независимый Installation Audit [D218](#ip-001-d218--auditor-независимый-installation-audit-jas1pet1jhnheb-завершён-handoff-director), условия A1–A4, исполнение A2 [D220](#ip-001-d220--lead-a2-resource-maps-и-навигация-выполнены-handoff-director) и focused Director check [D221](#ip-001-d221--director-focused-check-a2навигации-d220-handoff-owner). Research Project Lead v0.1 / Package C; режим — bounded Stage Coordination, только pre-selection readiness. Вторичная роль не активирована.
+
+**Адресат:** Researcher v0.1 / Package C, одна действующая либо адресно восстановленная ветка. Выполнить один evidence-only readiness-заход в порядке **JAS → 1PET → 1JHN → HEB**, сохраняя четыре самостоятельных корпуса, каталога, source, disclosure, immutable pins, readbacks и handoff. Это не Corpus Mapping, не предметная Verification и не разрешение Stage 0–3.
+
+### 1. Role Configuration Lock и authority
+
+- **Primary Role:** Researcher v0.1, Scoped Active только в пределах настоящего assignment.
+- **Package / secondary role:** C / не активирована.
+- **Mode:** evidence-only readiness / pre-selection corpus and exposure preparation.
+- **Branch:** текущая проектная main либо адресно восстановленная рабочая ветка с возвратом результата в main; фактическую ветку и порядок коммитов раскрыть.
+- **Норма:** действующие R1/A, Constitution v0.2, Methodology v0.4, Protocol v0.2 + принятое дополнение, Criteria v0.2, Primary Observation Contract v0.2, Installation/Authority/Independence Standards, Researcher v0.1 и WAVE-OC-4-LARGE-v0.1 только в части readiness.
+- **Authority envelope:** получить, сохранить и проверить полный Синодальный/RST source каждой книги; создать четыре readiness/disclosure; сдать четыре результата SUBMITTED / SELECTION NOT AUTHORIZED.
+- **Return:** Researcher → Lead для четырёх самостоятельных readiness decisions; конфликт нормы/authority → Lead → Director/Owner.
+- **Ownership:** передаётся Researcher только на настоящий readiness-output и возвращается Lead после сдачи либо STOP.
+
+**C-AUTH-JAS / C-AUTH-1PET / C-AUTH-1JHN / C-AUTH-HEB закрыт только для evidence-only readiness. C-SRC / C-EXP / C-SEQ каждой книги остаются OPEN** до отдельного письменного решения Lead. Researcher не может закрыть их самостоятельно. D198 относился к прежней пятёрке и не даёт полномочия Stage 0–3 этой волне. L-RES остаётся OPEN.
+
+### 2. Exact inputs
+
+- Owner [D222](#ip-001-d222--owner-четыре-установки-приняты-evidence-only-readiness-4-разрешена);
+- [общий Stage-Wave Installation ×4 / WAVE-OC-4-LARGE-v0.1](./Planning/IP-001-JAS-1PET-1JHN-HEB-Stage-Wave-Installation-v0.1.md), commit 709d60567386081f7d5c563750633651cf78da6f, blob 5610a13d3c184888ccabfac42a45932d93728bb4;
+- [JAS card](./Planning/JAS-Local-Installation-Card-v0.1.md), commit 409562c9c5d17d5a75ec43d92649e04af1b530c7, blob 59c2f7b77f582dba315c13509cf28e4081657e42;
+- [1PET card](./Planning/1PET-Local-Installation-Card-v0.1.md), commit c77a66bfb1085589534266aa5511d2eb6d23e5f6, blob 34641d657f77948ef4ceb5516ff582f6ab592ca4;
+- [1JHN card](./Planning/1JHN-Local-Installation-Card-v0.1.md), commit aea2fbdd1ef91887c4c34c5d462c507e75af64e1, blob 5e5b7e819c927bb4c6a6c052184b7ae4a49e47ac;
+- [HEB card](./Planning/HEB-Local-Installation-Card-v0.1.md), commit e0f3a4b2f0492ea4a43d7f8a7f97076a3ee87efe, blob ab6223284f87a7e401a8738d88746e38a7cdbf59;
+- [Installation Audit ×4](./Review/IP-001-JAS-1PET-1JHN-HEB-Installation-Audit-v0.1.md), commit 88b7c9c963d1e8ee8f7c5476d9f3771bc13c5a38, blob 8d4f49d69d6a3558c5c322cd56bc5b1bba137e85;
+- четыре A2 maps: [JAS](./Planning/JAS-Pre-Readiness-Resource-Map-v0.1.md) blob 1bf7b2362ae5457da6a34e8836272c614c5ab8ad; [1PET](./Planning/1PET-Pre-Readiness-Resource-Map-v0.1.md) blob efcc5c5ff0da1a9bdb5562e638d6797e8afcd487; [1JHN](./Planning/1JHN-Pre-Readiness-Resource-Map-v0.1.md) blob 31a62d7ce236100505bdbd7549bc2afec3a3318d; [HEB](./Planning/HEB-Pre-Readiness-Resource-Map-v0.1.md) blob f263136f7b0d3785a8dd81c4db1b3380d63420e4;
+- Director [D219](#ip-001-d219--director-route-check-installation-audit-4-точный-pre-readiness-return-lead) / [D221](#ip-001-d221--director-focused-check-a2навигации-d220-handoff-owner), общий R1/A и D029, нормативный срез D078.
+
+Exact audited pins не изменять и не подменять текущей редакцией без проверки. Любой material diff или конфликт authority → STOP затронутого объёма → Lead.
+
+### 3. Восемь обязательных targets
+
+Каждая книга получает отдельные файлы; объединённый source/readiness запрещён.
+
+| Порядок | Корпус | Полный source | Readiness / disclosure |
+|---:|---|---|---|
+| 1 | Иакова 1–5 | Research/IP-001/Research/JAS/source_JAS_RST_<actual-date>.md | Research/IP-001/Planning/JAS-Readiness-<actual-date>.md |
+| 2 | 1 Петра 1–5 | Research/IP-001/Research/1PET/source_1PET_RST_<actual-date>.md | Research/IP-001/Planning/1PET-Readiness-<actual-date>.md |
+| 3 | 1 Иоанна 1–5 | Research/IP-001/Research/1JHN/source_1JHN_RST_<actual-date>.md | Research/IP-001/Planning/1JHN-Readiness-<actual-date>.md |
+| 4 | Евреям 1–13 | Research/IP-001/Research/HEB/source_HEB_RST_<actual-date>.md | Research/IP-001/Planning/HEB-Readiness-<actual-date>.md |
+
+<actual-date> — фактическая дата получения соответствующего source/disclosure. До записи проверить дерево main по именам и путям, не открывая старое содержимое как answer key. При существующем target не перезаписывать его: установить поколение, статус и вернуть Lead. Никакие rr-000–rr-003, C/Q/U или группы сейчас не создаются.
+
+### 4. Общее задание Researcher — только evidence-only readiness
+
+Для каждой книги отдельно:
+
+1. **До содержательного чтения** зафиксировать local Lock и инвентаризацию известных прежних чатов, файлов, карт, loci, research decisions и keys по имени/происхождению. Не открывать прежний содержательный output ради доказательства свежести. Уже известный или неизбежно открытый конкретный key раскрыть; если он способен предрешить отбор, STOP затронутой книги → Lead.
+2. Получить полный непрерывный Синодальный/RST текст всех административных глав из идентифицированного носителя. Записать URL/способ получения, перевод, известную цифровую редакцию либо честное UNKNOWN, дату и время доступа.
+3. Подтвердить фактическое число глав, число стихов каждой главы, общий итог, начало и конец каждой главы, порядок, отсутствие пропусков, дублей, перестановок и усечения. Design estimates 5/≈108, 5/≈105, 5/≈105, 13/≈303 не являются доказательством.
+4. Не смешивать с source навигацию, заголовки, краткие содержания, комментарии, примечания, параллели или другой перевод. Всё неизбежно увиденное на носителе раскрыть в readiness как exposure.
+5. Создать отдельный source, получить его целиком обратно по immutable commit и проверить строковое тождество. Передать commit/blob и измеримый readback: Unicode chars, UTF-8 bytes, lines и verse lines; для HEB — также chapter-by-chapter completeness/readback 13/13.
+6. До любого отбора создать отдельный датированный readiness/disclosure. Различать установленный факт, неизвестность и непроверенную историю. Раскрыть прежнюю библейскую и богословскую знакомость, чаты/файлы/maps/loci/keys, общую память IP-001, подсказки local card, новое полное чтение, видимые редакционные элементы и накопленную внутри-wave exposure. Абсолютную слепоту не заявлять.
+7. Полностью прочитать обратно source и readiness; записать фактическую хронологию получения, чтения, записи и коммитов, если она различается.
+8. Installation guardrails использовать только для различения субъектов, времени, речевых форм и evidence types. Они не являются готовыми loci, кандидатами, основаниями отсева, judgments или списком Q.
+
+### 5. Местные условия и exposure order
+
+- **JAS:** первый фактический содержательный проход волны. Подтвердить 5/5 и полный конец книги. Раскрыть знакомство с практическими увещаниями, формулами о Господе и завершёнными Pauline/Petrine/Johannine книгами. Отсутствие повторяемой explicit Christ agency не компенсировать памятью соседних корпусов; zero/low-positive outcome допустим.
+- **1PET:** подтвердить 5/5. До отбора раскрыть уже завершённый 2PET, его запомнившиеся subject/time/judgment patterns и фактическую JAS exposure. 2PET и JAS не являются evidence, answer key или repetition map 1PET.
+- **1JHN:** подтвердить 5/5. Раскрыть завершённые 2JHN/3JHN, знакомство с Евангелием Иоанна, всю Johannine exposure и фактически прочитанные JAS/1PET. Формулы Отца/Сына, пребывания, жизни и свидетельства не переносят loci или judgments.
+- **HEB:** подтвердить полный текст 13/13 без выборочного coverage. Для каждой главы передать counts, начало/конец и readback; затем полный совокупный readback. Раскрыть все предшествующие readings волны, прежнюю богословскую знакомость, известные цитатные блоки и категории посредничества, священства, жертвы, суда, сохранения и благодати. Цитируемых говорящих, типологию, once-for-all sacrifice, current session/intercession/priesthood и future action пока не исследовать и не разрешать.
+
+Фактическая последовательность — **JAS → 1PET → 1JHN → HEB**. Перед каждой следующей книгой disclosure включает уже прочитанные книги и известные решения. Если техническое пакетное получение создало более раннюю экспозицию к последующей книге, скрывать или нормализовать её нельзя: записать точную хронологию и вернуть C-SEQ Lead.
+
+### 6. Load, STOP и PARTIAL STOP
+
+- неполная/неидентифицированная глава, спорная граница без доказательства, усечённый source, material old key, неконтролируемая exposure, перенос evidence, смешанный namespace, отсутствие полного readback или конфликт authority/нормы → STOP соответствующей книги;
+- HEB при невозможности полного договора 13/13 → STOP/RETURN, а не сокращённый source;
+- уже полностью завершённые книги сохранить с pins/readback как SUBMITTED / SELECTION NOT AUTHORIZED до местной приёмки Lead;
+- незавершённая книга передаётся с последним подтверждённым участком, точным недостающим объёмом и причиной; усечённый результат не выдаётся за полный;
+- Researcher не объявляет PARTIAL STOP. Только Lead может письменно локализовать дефект, доказать независимость inputs/source/exposure/sequence и определить точный разрешённый остаток;
+- общий authority/norm/source-method/exposure-trace defect останавливает весь затронутый wave. Изменение состава или split → Lead → Director → Owner.
+
+### 7. Запрещено
+
+На readiness нельзя создавать:
+
+- JAS/1PET/1JHN/HEB C или Q, U и INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE judgments;
+- R/S/NB/NM, группы, сравнительную карту, синтез или книжный вывод;
+- rr-000 либо любой Stage 0–3 output;
+- предметную CTX/LANG/TEXT Verification, назначение оценщиков или закрытие L-RES;
+- решение ACCEPT, закрытие C-SRC/C-EXP/C-SEQ или самостоятельный допуск к отбору.
+
+Нельзя начинать Stage 0 на основании D222/D223. Stage 4, Verification/MV, synthesis, NT-T и книжное закрытие вне scope.
+
+### 8. Handoff Researcher → Lead
+
+После готовности четырёх самостоятельных пар Researcher записывает в проектный журнал следующую свободную запись:
+
+**Researcher: readiness-wave JAS/1PET/1JHN/HEB SUBMITTED / SELECTION NOT AUTHORIZED → Lead.**
+
+Сдача содержит четыре раздельных раздела, каждый с:
+
+- source и readiness exact path, commit/blob;
+- носителем, URL/способом, датой/временем, переводом/редакцией либо UNKNOWN;
+- главами, стихами по главам, общим итогом и словесными границами;
+- доказательством полноты, непрерывности и immutable readback;
+- disclosure прежней, установочной и возникшей в wave exposure;
+- точной хронологией получения/чтения/записи/коммитов;
+- неизвестным, ограничениями, STOP или его отсутствием.
+
+Для HEB обязательны 13/13 и chapter-by-chapter evidence, не только общий итог. Для 1PET и 1JHN отдельно показать 2PET и 2JHN/3JHN exposure. Researcher не предлагает Stage 0 и не интерпретирует полноту readiness как ACCEPT.
+
+Lead затем проверяет каждый source/readback/disclosure/sequence и выносит **четыре самостоятельных ACCEPT / RETURN / STOP**, отдельно диспонируя C-SRC/C-EXP/C-SEQ. Только достаточно оформленное последующее полномочие может открыть Stage 0.
+
+**Текущий статус:** EVIDENCE-ONLY READINESS ×4 ASSIGNED / RESEARCHER NEXT / STAGE 0 NOT AUTHORIZED. C-SRC/C-EXP/C-SEQ и L-RES OPEN. **Ownership → Researcher для исполнения D223 → Lead для четырёх решений. Одна ссылка Researcher — настоящее D223.**
