@@ -4772,3 +4772,24 @@ Installation ×4, четыре local cards и exact audit targets D214–D215 н
 **Owner получает четыре отдельных решения по установке:** JAS, 1PET, 1JHN, HEB — принять с условиями D218 A1–A4 либо вернуть конкретную книгу/пакет с причиной. Отдельно решить C-AUTH: разрешить **только evidence-only readiness ×4** в порядке JAS → 1PET → 1JHN → HEB либо отложить/сузить. При положительном решении Lead составляет полное адресное задание Researcher на четыре source/readiness outputs, exposure и STOP-route; Researcher не закрывает C-SRC/C-EXP/C-SEQ. Stage 0 после readiness не возникает автоматически и требует собственного достаточного полномочия. Если Owner не видит материальной развилки и принимает готовый условный маршрут, достаточно краткого решения о четырёх установках и readiness, без повторного проектирования пакета.
 
 **Текущий статус:** DIRECTOR FOCUSED CHECK ACCEPT / FOUR INSTALLATIONS READY FOR OWNER CONDITIONAL DECISION / C-AUTH OPEN. Researcher, readiness и Stage 0 JAS/1PET/1JHN/HEB не активированы; L-RES и C-SRC/C-EXP/C-SEQ OPEN; 18 завершённых до Stage 3 книг остаются на паузе, ни одна не закрыта. D127 PROPOSED / NOT IN FORCE. **Ownership → Owner; после решения → Lead для адресного readiness-задания.**
+
+---
+
+## IP-001-D222 — Owner: четыре установки приняты; evidence-only readiness ×4 разрешена
+
+**19.12.2026 (Europe/Tallinn). FOUR INSTALLATIONS ACCEPTED WITH CONDITIONS / C-AUTH FOR READINESS ONLY / HANDOFF LEAD.** Owner в этом диалоге сначала подтвердил принятие работы с четырьмя книгами, затем после разъяснения отдельно дал согласие на evidence-only readiness и продолжение исследования. Это два самостоятельных решения по маршруту [D221](#ip-001-d221--director-focused-check-a2навигации-d220-handoff-owner) после независимого [D218](#ip-001-d218--auditor-независимый-installation-audit-jas1pet1jhnheb-завершён-handoff-director) и выполнения/сверки A2 [D220–D221](#ip-001-d220--lead-a2-resource-maps-и-навигация-выполнены-handoff-director).
+
+| Книга | Решение Owner по установке | Сохраняемые условия |
+|---|---|---|
+| JAS | **ACCEPT WITH CONDITIONS** | D218 A1–A4; 5/5, полный RST/readback, экспозиция и порядок до отбора |
+| 1PET | **ACCEPT WITH CONDITIONS** | D218 A1–A4; 5/5, раскрыть предыдущее 2PET и накопленную JAS exposure |
+| 1JHN | **ACCEPT WITH CONDITIONS** | D218 A1–A4; 5/5, 2JHN/3JHN и Johannine exposure |
+| HEB | **ACCEPT WITH CONDITIONS** | D218 A1–A4; 13/13, измеримый readback каждой главы, полный проход без сокращения ради одного захода |
+
+**Отдельное C-AUTH:** Owner разрешил **только evidence-only readiness-wave ×4** в порядке JAS → 1PET → 1JHN → HEB, с четырьмя самостоятельными source/readiness outputs и последующими отдельными решениями Lead. Это право подготовить и исполнить readiness после полного адресного назначения Lead, а не утверждение готовности книг, закрытие C-SRC/C-EXP/C-SEQ или разрешение Stage 0. Принятые четыре pre-readiness resource maps D220 остаются подготовкой; L-RES OPEN, конкретные поздние оценщики и пригодный доступ не подтверждены.
+
+**Адресное поручение → Research Project Lead v0.1:** оформить единое полное задание Researcher на evidence-only readiness ×4 по D218–D221 и четырём local installation cards, с точными входами, закреплёнными источниками/копиями, четырьмя результатами, порядком, раскрытием всей прежней экспозиции и фактического чтения, 13/13 HEB и STOP/RETURN/PARTIAL STOP по D220. Указать применимые версии, критерии полного источника и readback, commit/blob и отдельные gates Lead. Lead проверяет каждый результат и самостоятельно выносит ACCEPT / RETURN / STOP по каждой книге, включая C-SRC/C-EXP/C-SEQ до какого-либо отбора. При локальном STOP полный результат другой книги сохраняется как SUBMITTED до местной приёмки; общий дефект останавливает затронутую волну. Нельзя выдавать выборочное исследование HEB за полный проход.
+
+**Граница перехода:** настоящим решением Researcher ещё не получил полного адресного assignment и readiness output не сдан. Stage 0–3 для новой четвёрки, поздние Verification/MV, Stage 4, synthesis и книжное закрытие **не разрешены**. Прежняя делегация D198 относилась к другой пятёрке и не переносится. После readiness требуется достаточно оформленное следующее решение; материальная смена audited scope/criteria возвращается Director и, при необходимости, на независимый focused re-check.
+
+**Текущий статус:** OWNER INSTALLATIONS ×4 ACCEPTED WITH CONDITIONS / READINESS C-AUTH GRANTED / LEAD ASSIGNMENT NEXT. C-SRC/C-EXP/C-SEQ и L-RES OPEN. **Ownership → Lead для полного readiness assignment → Researcher для исполнения → Lead для четырёх местных решений.**
