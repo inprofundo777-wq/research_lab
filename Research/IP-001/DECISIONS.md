@@ -4907,3 +4907,63 @@ Exact audited pins не изменять и не подменять текуще
 Lead затем проверяет каждый source/readback/disclosure/sequence и выносит **четыре самостоятельных ACCEPT / RETURN / STOP**, отдельно диспонируя C-SRC/C-EXP/C-SEQ. Только достаточно оформленное последующее полномочие может открыть Stage 0.
 
 **Текущий статус:** EVIDENCE-ONLY READINESS ×4 ASSIGNED / RESEARCHER NEXT / STAGE 0 NOT AUTHORIZED. C-SRC/C-EXP/C-SEQ и L-RES OPEN. **Ownership → Researcher для исполнения D223 → Lead для четырёх решений. Одна ссылка Researcher — настоящее D223.**
+
+---
+
+## IP-001-D224 — Researcher: readiness-wave JAS/1PET/1JHN/HEB SUBMITTED / SELECTION NOT AUTHORIZED → Lead
+
+**19.12.2026 (Europe/Tallinn). READINESS ×4 SUBMITTED / SELECTION NOT AUTHORIZED / STAGE 0 CLOSED.** Основание — полное назначение Lead [D223](#ip-001-d223--lead-полное-назначение-researcher-на-evidence-only-readiness-wave-jas1pet1jhnheb). Researcher v0.1 / Package C; bounded evidence-only readiness. Вторичная роль не активирована.
+
+Работа выполнена в `main` в установленном порядке **JAS → 1PET → 1JHN → HEB**. Созданы четыре раздельных полных source и четыре раздельных readiness/disclosure. Старые содержательные outputs не открывались как answer key; накопленная внутри-wave, Petrine, Johannine и HEB-богословская exposure раскрыта. C/Q/U, judgments, R/S/NB/NM, группы и `rr-000…rr-003` не создавались.
+
+### JAS
+
+- Source: [`Research/IP-001/Research/JAS/source_JAS_RST_2026-12-19.md`](./Research/JAS/source_JAS_RST_2026-12-19.md), commit `0685f3468efa5936b1401b91ba3819081b0d9df4`, blob `f4ffebf330e39ac1264cbab2e1e052541be37a90`.
+- Readiness: [`Research/IP-001/Planning/JAS-Readiness-2026-12-19.md`](./Planning/JAS-Readiness-2026-12-19.md), commit `98813818186a822b7ee2148192097225403c2293`, blob `89986074942d5988c382bb7c76603dc441974834`.
+- Носитель: `midvash/bible-data`, `versions/ru/synodal/books/Jas.json`, upstream commit `9586bd8228a747962df1ee8692730422fb7eb2ec`; Синодальный перевод, dataset `synodal`, 1876.
+- Доступ: 19.12.2026 11:42 EET. Coverage: **5/5; 27 / 26 / 18 / 17 / 20; 108 стихов**. Границы 1:1 → 5:20 подтверждены.
+- Immutable readback: **12 840 Unicode chars / 22 152 UTF-8 bytes / 149 lines / 108 verse lines**; строковое тождество подтверждено.
+- Disclosure: общая IP-001 и Pauline/Petrine/Johannine exposure, знакомство с практическими увещаниями и формулами о Господе; material old JAS key не обнаружен. STOP отсутствует.
+
+### 1PET
+
+- Source: [`Research/IP-001/Research/1PET/source_1PET_RST_2026-12-19.md`](./Research/1PET/source_1PET_RST_2026-12-19.md), commit `30e9f9f0539bcabab553e884dbb24d6ea544cd32`, blob `3cdf16d9b3588cbce5e57f672a95ef4af6ba72e5`.
+- Readiness: [`Research/IP-001/Planning/1PET-Readiness-2026-12-19.md`](./Planning/1PET-Readiness-2026-12-19.md), commit `3be8ca56b4570893c240d4eaae970ea87b730e3b`, blob `468a2bc1da45f8cb3f763b8f5202d18af6d0c478`.
+- Носитель: тот же pinned dataset, отдельный `versions/ru/synodal/books/1Pet.json`; Синодальный перевод, dataset `synodal`, 1876.
+- Доступ: 19.12.2026 11:43 EET. Coverage: **5/5; 25 / 25 / 22 / 19 / 14; 105 стихов**. Границы 1:1 → 5:14 подтверждены.
+- Immutable readback: **13 299 Unicode chars / 23 119 UTF-8 bytes / 146 lines / 105 verse lines**; строковое тождество подтверждено.
+- Disclosure: полный JAS текущей волны и завершённый 2PET с запомнившимися subject/time/judgment patterns раскрыты, но не использованы как evidence или repetition map. STOP отсутствует.
+
+### 1JHN
+
+- Source: [`Research/IP-001/Research/1JHN/source_1JHN_RST_2026-12-19.md`](./Research/1JHN/source_1JHN_RST_2026-12-19.md), commit `e3fb06e3e74020fe9f297b331d34e98cf200e192`, blob `752b63635fc26ddfaac7ec3b0ea007fd4909a827`.
+- Readiness: [`Research/IP-001/Planning/1JHN-Readiness-2026-12-19.md`](./Planning/1JHN-Readiness-2026-12-19.md), commit `d426902f9b9385716971073b3bad46cdbfe33168`, blob `a66f4898b492bf844082e93f4ae336ea922818b1`.
+- Носитель: тот же pinned dataset, отдельный `versions/ru/synodal/books/1John.json`; Синодальный перевод, dataset `synodal`, 1876.
+- Доступ: 19.12.2026 11:44 EET. Coverage: **5/5; 10 / 29 / 24 / 21 / 21; 105 стихов**. Границы 1:1 → 5:21 подтверждены.
+- Immutable readback: **13 199 Unicode chars / 22 556 UTF-8 bytes / 146 lines / 105 verse lines**; строковое тождество подтверждено.
+- Disclosure: завершённые 2JHN/3JHN, знакомство с Евангелием Иоанна и формулами Отца/Сына, пребывания, жизни и свидетельства, а также JAS/1PET текущей волны раскрыты; loci/judgments не переносились. STOP отсутствует.
+
+### HEB
+
+- Source: [`Research/IP-001/Research/HEB/source_HEB_RST_2026-12-19.md`](./Research/HEB/source_HEB_RST_2026-12-19.md), commit `a8242f38ec98980aefda78ff46ca67a25af5adef`, blob `fb25585b2705255948d958831d00da14b3444917`.
+- Readiness: [`Research/IP-001/Planning/HEB-Readiness-2026-12-19.md`](./Planning/HEB-Readiness-2026-12-19.md), commit `04ddfc7011bd3cdf3b6a8133f5dd24e822446a68`, blob `a819158a1da9e51acbfadde468d63abb8fe1795a`.
+- Носитель: тот же pinned dataset, отдельный `versions/ru/synodal/books/Heb.json`, upstream book blob `5d18bee9e2351a70fbbdc6ce6b4f88befcb90fb0`; Синодальный перевод, dataset `synodal`, 1876.
+- Доступ: 19.12.2026 13:34 EET. Coverage: **13/13; 14 / 18 / 19 / 16 / 14 / 20 / 28 / 13 / 28 / 39 / 40 / 29 / 25; 303 стиха**.
+- Chapter-by-chapter readback подтверждает непрерывные границы: 1:1–14; 2:1–18; 3:1–19; 4:1–16; 5:1–14; 6:1–20; 7:1–28; 8:1–13; 9:1–28; 10:1–39; 11:1–40; 12:1–29; 13:1–25. Полный конец 13:25 подтверждён.
+- Immutable readback: **35 197 Unicode chars / 61 742 UTF-8 bytes / 377 lines / 303 verse lines**; строковое тождество подтверждено.
+- Disclosure: JAS/1PET/1JHN текущей волны, прежняя богословская знакомость, известные цитатные блоки и категории посредничества, священства, жертвы, суда, сохранения и благодати раскрыты. Цитируемые говорящие, типология, once-for-all sacrifice, current session/intercession/priesthood и future action не исследовались. STOP отсутствует.
+
+### Сводка и return
+
+| Корпус | Главы | Стихи | Source/readiness readback | STOP |
+|---|---:|---:|---|---|
+| JAS | 5/5 | 108 | PASS / PASS | нет |
+| 1PET | 5/5 | 105 | PASS / PASS | нет |
+| 1JHN | 5/5 | 105 | PASS / PASS | нет |
+| HEB | 13/13 | 303 | PASS / PASS | нет |
+| **Итого** | **28/28** | **621** | **8/8 PASS** | **нет** |
+
+Фактическая хронология соблюдена; HEB был получен после завершения 1JHN. Все четыре readiness имеют статус **SUBMITTED / SELECTION NOT AUTHORIZED**. Печатно-редакционное тождество каждой исторической редакции 1876 отдельно не проверялось; CTX/LANG/TEXT Verification не проводилась; оценщики не назначались; L-RES OPEN.
+
+**C-SRC / C-EXP / C-SEQ каждой книги остаются OPEN. Ownership возвращён Lead** для четырёх самостоятельных readiness decisions ACCEPT / RETURN / STOP и отдельной disposition C-SRC / C-EXP / C-SEQ. D223 не разрешает Stage 0; Researcher не предлагает и не запускает отбор.
+
