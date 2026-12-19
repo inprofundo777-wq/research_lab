@@ -1,15 +1,15 @@
 # IP-001 — планирование книжных циклов
 
-**Сверено:** 10.12.2026 по [D221](../DECISIONS.md#ip-001-d221--director-focused-check-a2навигации-d220-handoff-owner). Восемнадцать книг имеют Stage 0–3 ACCEPT и рабочие паузы. Текущий gate — Owner решает четыре установки JAS/1PET/1JHN/HEB с условиями D218 и отдельно C-AUTH только evidence-only readiness. A2 документировано и проверено Director; HEB load gate сохраняется. Researcher, readiness и Stage 0 не активированы. L-RES OPEN; D127 PROPOSED / NOT IN FORCE.
+**Сверено:** 19.12.2026 по [D222](../DECISIONS.md#ip-001-d222--owner-четыре-установки-приняты-evidence-only-readiness-4-разрешена). Восемнадцать книг имеют Stage 0–3 ACCEPT и рабочие паузы. Owner принял четыре установки JAS/1PET/1JHN/HEB с условиями D218 и отдельно разрешил только evidence-only readiness ×4. Следующий адресат — Lead для полного адресного задания Researcher. A2 подготовлено и проверено Director; HEB load gate сохраняется. Researcher ещё не назначен, readiness не сдана, Stage 0 не активирована. C-SRC/C-EXP/C-SEQ и L-RES OPEN; D127 PROPOSED / NOT IN FORCE.
 
 Пакет или план не разрешает исполнение. Фактические решения — в [журнале проекта](../DECISIONS.md); книжные состояния — в [паспорте IP-001](../README.md).
 
 | Объект | Статус / следующий шаг |
 |---|---|
-| [JAS/1PET/1JHN/HEB — Stage-Wave Installation ×4](./IP-001-JAS-1PET-1JHN-HEB-Stage-Wave-Installation-v0.1.md) | D214 подготовлена; D218: четыре PASS WITH CONDITIONS; D221: A2/навигация проверены Director; HEB load gate действует; Owner решает установки и C-AUTH readiness |
+| [JAS/1PET/1JHN/HEB — Stage-Wave Installation ×4](./IP-001-JAS-1PET-1JHN-HEB-Stage-Wave-Installation-v0.1.md) | D214 подготовлена; D218: четыре PASS WITH CONDITIONS; D221: A2/навигация проверены Director; D222: Owner принял четыре установки с условиями и разрешил readiness ×4; Lead готовит assignment |
 | Pre-readiness resource maps: [JAS](./JAS-Pre-Readiness-Resource-Map-v0.1.md) · [1PET](./1PET-Pre-Readiness-Resource-Map-v0.1.md) · [1JHN](./1JHN-Pre-Readiness-Resource-Map-v0.1.md) · [HEB](./HEB-Pre-Readiness-Resource-Map-v0.1.md) | A2 DOCUMENTED / DIRECTOR CHECK D221; возможные CTX/LANG/TEXT, роли оценщиков, компетенция/независимость/доступ обозначены либо UNKNOWN; L-RES OPEN; оценщики не назначены |
-| [Installation Audit JAS/1PET/1JHN/HEB](../Review/IP-001-JAS-1PET-1JHN-HEB-Installation-Audit-v0.1.md) | D218: JAS / 1PET / 1JHN / HEB — PASS WITH CONDITIONS; D221 focused check complete; Owner decision pending |
-| Local cards: [JAS](./JAS-Local-Installation-Card-v0.1.md) · [1PET](./1PET-Local-Installation-Card-v0.1.md) · [1JHN](./1JHN-Local-Installation-Card-v0.1.md) · [HEB](./HEB-Local-Installation-Card-v0.1.md) | audited exact blobs unchanged; C-AUTH/C-SRC/C-EXP/C-SEQ OPEN; RESEARCH NOT AUTHORIZED |
+| [Installation Audit JAS/1PET/1JHN/HEB](../Review/IP-001-JAS-1PET-1JHN-HEB-Installation-Audit-v0.1.md) | D218: JAS / 1PET / 1JHN / HEB — PASS WITH CONDITIONS; D221 focused check complete; D222 Owner ACCEPT WITH CONDITIONS ×4 |
+| Local cards: [JAS](./JAS-Local-Installation-Card-v0.1.md) · [1PET](./1PET-Local-Installation-Card-v0.1.md) · [1JHN](./1JHN-Local-Installation-Card-v0.1.md) · [HEB](./HEB-Local-Installation-Card-v0.1.md) | audited exact blobs unchanged; readiness C-AUTH D222; C-SRC/C-EXP/C-SEQ OPEN; Stage 0 NOT AUTHORIZED |
 | [1TIM/2TIM/TIT — brief и договор пакетных этапов](./IP-001-1TIM-2TIM-TIT-Stage-Wave-Director-Brief-v0.1.md) | D167: подготовка установки трёх книг; на каждый Stage один заход Researcher и три отдельных файла/приёмки; аудит и Owner gate впереди |
 | [COL/1TH/2TH — brief Director](./IP-001-COL-1TH-2TH-Next-Batch-Director-Brief-v0.1.md) | D122 исполнен Lead; [D123](../DECISIONS.md#ip-001-d123--lead-установка-col1th2th-подготовлена-передача-director) передаёт четыре готовых установочных файла Director |
 | [COL/1TH/2TH — общий лист Stage 0](./IP-001-COL-1TH-2TH-Stage0-Installation-v0.1.md) | D124: три PASS WITH CONDITIONS; Owner D125 условно принял установки; три местные карточки [COL](./COL-Local-Installation-Card-v0.1.md), [1TH](./1TH-Local-Installation-Card-v0.1.md), [2TH](./2TH-Local-Installation-Card-v0.1.md); SRC/EXP/SEQ открыты; отбор Stage 0 до местного допуска Lead запрещён |
@@ -39,7 +39,7 @@
 
 **Ответственный:** Project Lead за планы/точные версии и проектную навигацию; Director за ограниченную сверку и маршрут аудита. Это навигация, не новый независимый verdict.
 
-**Следующее действие:** Lead передаёт D219-возврат с четырьмя A2 resource maps и двумя актуальными README → focused Director route check → Owner принимает/возвращает четыре установки и отдельно решает C-AUTH только evidence-only readiness. До Owner gate Researcher не активирован.
+**Следующее действие:** Lead по D222 составляет полное адресное задание Researcher только на evidence-only readiness ×4 и синхронизирует навигацию с assignment. После четырёх outputs Lead принимает отдельные решения по книгам; Stage 0 требует самостоятельного следующего полномочия.
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
