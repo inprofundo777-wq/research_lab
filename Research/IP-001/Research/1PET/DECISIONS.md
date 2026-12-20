@@ -60,3 +60,25 @@
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
 
+---
+
+## 1PET-D004 — Lead: Stage 0 1 Петра ACCEPT
+
+**20.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 CLOSED.** Основание — местное назначение 1PET-D002, сдача 1PET-D003 и пакетный handoff IP-001-D228. Research Project Lead v0.1 / Package C; самостоятельный Stage 0 Output Contract review.
+
+**Принятый immutable target:** [`rr-000_1PET_Stage0_Corpus_Map.md`](./rr-000_1PET_Stage0_Corpus_Map.md), commit `df635ba7456b717b830166d3ab4f86c6f36309bb`, blob `1c7a3c0bcc5c0047d70877f03cf1ab0102af5334`.
+
+Проверено:
+
+- полный непрерывный ledger **5/5 глав, 105/105 стихов, 1:1–5:14**;
+- каждая ledger-граница совпадает с pinned RST; пропусков, дублей, перестановок и усечения нет;
+- **14 локальных C** и **11 локальных Q**; все C имеют locus/context/RST quote, subject, time, form, action/role/relation/result, Criteria 1–5 и uncertainty;
+- 26 процитированных стиховых строк в candidate sections дословно совпадают с pinned source;
+- все Q имеют competing variants, impact, required check и статус **OPEN / NOT VERIFIED**;
+- JAS rr-000 и прежний 2PET раскрыты без переноса loci/evidence; Бог/Христос/Дух, земные страдания, воскресение/восхождение, нынешняя роль и будущее явление сохранены раздельно.
+- U, judgments, R/S/NB/NM, groups, synthesis, книжный вывод и внешняя Verification отсутствуют; immutable readback и строковое равенство подтверждены.
+
+**Решение Lead: ACCEPT Stage 0.** RETURN, STOP и PARTIAL STOP не применяются. Это принятие corpus map, а не утверждение кандидатов как установленных действий. L-RES CTX/LANG/TEXT остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 1 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
