@@ -43,3 +43,19 @@
 
 **Граница:** Stage 1–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
 
+---
+
+## HEB-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**20.12.2026 (Europe/Tallinn).** Исполнено HEB-D002 / IP-001-D227.  
+**Target:** [`rr-000_HEB_Stage0_Corpus_Map.md`](./rr-000_HEB_Stage0_Corpus_Map.md), commit `c10b662f15a4de66482f7b3b7dffa162123fc5d9`, blob `4de41aeaae69a0e1746c2a3287352df998d23f72`.
+
+- Coverage: **13/13 глав, 303/303 стиха**; полный ledger 1:1–13:25.
+- Candidates: **34** (`HEB-C001–C034`).
+- Questions: **22** (`HEB-Q001–Q022`), все **OPEN / NOT VERIFIED**.
+- Полный immutable readback выполнен; строковое равенство подтверждено.
+- JAS/1PET/1JHN rr-000 и прежняя богословская знакомость раскрыты, но не использованы как evidence или answer key.
+- Бог, Сын, Дух, ангелы, люди и цитируемые говорящие, а также once-for-all sacrifice, нынешние session/intercession/priesthood и будущие действия сохранены раздельно.
+- STOP отсутствует; L-RES OPEN. Stage 1 не запускался.
+
+**Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
