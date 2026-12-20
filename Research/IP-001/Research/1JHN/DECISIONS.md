@@ -43,3 +43,20 @@
 
 **Граница:** Stage 1–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
 
+---
+
+## 1JHN-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**20.12.2026 (Europe/Tallinn).** Исполнено 1JHN-D002 / IP-001-D227.  
+**Target:** [`rr-000_1JHN_Stage0_Corpus_Map.md`](./rr-000_1JHN_Stage0_Corpus_Map.md), commit `3a00a2480f9e7b523f2d9090eaeb1e474475b51d`, blob `f2a91b6d08634860a3e88357e640f72a4d4a9c84`.
+
+- Coverage: **5/5 глав, 105/105 стихов**; полный ledger 1:1–5:21.
+- Candidates: **20** (`1JHN-C001–C020`).
+- Questions: **13** (`1JHN-Q001–Q013`), все **OPEN / NOT VERIFIED**.
+- Полный immutable readback выполнен; строковое равенство подтверждено.
+- JAS/1PET rr-000, 2JHN/3JHN и Johannine exposure раскрыты, но не использованы как evidence или answer key.
+- Отец/Бог, Сын/Христос, Дух, помазание, местоименные референты, действие, роль, отношение и результат сохранены раздельно.
+- STOP отсутствует; L-RES OPEN. Stage 1 не запускался.
+
+**Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
