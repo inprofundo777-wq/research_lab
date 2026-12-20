@@ -60,3 +60,25 @@
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
 
+---
+
+## JAS-D004 — Lead: Stage 0 Иакова ACCEPT
+
+**20.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 CLOSED.** Основание — местное назначение JAS-D002, сдача JAS-D003 и пакетный handoff IP-001-D228. Research Project Lead v0.1 / Package C; самостоятельный Stage 0 Output Contract review.
+
+**Принятый immutable target:** [`rr-000_JAS_Stage0_Corpus_Map.md`](./rr-000_JAS_Stage0_Corpus_Map.md), commit `89a78fe8f7fe58e24b769abe629da68ab69bbde9`, blob `f26ca5f1b9fb545f803e0cef5889fe31979e89b4`.
+
+Проверено:
+
+- полный непрерывный ledger **5/5 глав, 108/108 стихов, 1:1–5:20**;
+- каждая ledger-граница совпадает с pinned RST; пропусков, дублей, перестановок и усечения нет;
+- **8 локальных C** и **6 локальных Q**; все C имеют locus/context/RST quote, subject, time, form, action/role/relation/result, Criteria 1–5 и uncertainty;
+- 11 процитированных стиховых строк в candidate sections дословно совпадают с pinned source;
+- все Q имеют competing variants, impact, required check и статус **OPEN / NOT VERIFIED**;
+- Референты «Господь»/«Судия», relation/action, будущее время и агенты пассивов сохранены в шести OPEN Q; low-positive outcome не компенсирован переносом соседних корпусов.
+- U, judgments, R/S/NB/NM, groups, synthesis, книжный вывод и внешняя Verification отсутствуют; immutable readback и строковое равенство подтверждены.
+
+**Решение Lead: ACCEPT Stage 0.** RETURN, STOP и PARTIAL STOP не применяются. Это принятие corpus map, а не утверждение кандидатов как установленных действий. L-RES CTX/LANG/TEXT остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 1 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
