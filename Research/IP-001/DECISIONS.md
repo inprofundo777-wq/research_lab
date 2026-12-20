@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** сверено 20.12.2026 по D228. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. По JAS/1PET/1JHN/HEB Researcher полностью сдал Stage 0-wave: 28/28 глав, 621/621 стих, 76 локальных C и 52 локальных Q; четыре карты SUBMITTED / NOT ACCEPTED и переданы Lead для четырёх самостоятельных review. Stage 1–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
+**Состояние:** сверено 20.12.2026 по D229. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. Для JAS/1PET/1JHN/HEB readiness и Stage 0 приняты четырьмя самостоятельными решениями: 28/28 глав, 621/621 стих, 76 C, 52 OPEN Q. Stage 1 ожидает отдельного решения Owner; Stage 2–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -5095,4 +5095,25 @@ Stage 1–4, Verification/MV/capability/P0, назначение оценщик�
 - Stage 1 не запускался и автоматически не открывается.
 
 **Статус:** четыре карты **SUBMITTED / NOT ACCEPTED**. **Ownership → Lead**: провести четыре самостоятельных Stage 0 review с решениями ACCEPT / RETURN / STOP. Даже после четырёх ACCEPT для Stage 1 требуется новое решение Owner.
+
+---
+
+## IP-001-D229 — Lead: четыре самостоятельных Stage 0 ACCEPT JAS/1PET/1JHN/HEB; handoff Owner
+
+**20.12.2026 (Europe/Tallinn). STAGE 0 ×4 ACCEPT / STAGE 1 CLOSED / OWNER NEXT.** Основание — Owner D226, полное назначение [D227](#ip-001-d227--lead-полное-единое-назначение-researcher-на-stage-0-wave-jas1pet1jhnheb) и полная сдача Researcher [D228](#ip-001-d228--researcher-stage-0-wave-jas1pet1jhnheb-submitted--not-accepted--lead). Research Project Lead v0.1 / Package C; четыре самостоятельных Output Contract review. Вторичная роль не активирована.
+
+Lead проверил каждый immutable rr-000 против pinned source, местного D002 и BATCH-WAVE-S0-OC-4-LARGE. Для всех четырёх книг подтверждены полные последовательные ledger, точные словесные границы, candidate quotes, локальные namespaces, обязательные поля C/Q, exposure trace и отсутствие преждевременных Stage 1–3 outputs.
+
+| Книга | Coverage | C / OPEN Q | Exact review | Решение |
+|---|---:|---:|---|---|
+| JAS | 5/5; 108/108 | 8 / 6 | rr-000 blob `f26ca5f1b9fb545f803e0cef5889fe31979e89b4`; 108 ledger rows; 11 quoted verse lines exact | [JAS-D004](./Research/JAS/DECISIONS.md#jas-d004--lead-stage-0-иакова-accept), commit `643c0ef5b3989e6f807c8753888067191a1f3036`, blob `d316bbf0c09dfbbc1c5b2e16a32743b2a032398a`: **ACCEPT** |
+| 1PET | 5/5; 105/105 | 14 / 11 | rr-000 blob `1c7a3c0bcc5c0047d70877f03cf1ab0102af5334`; 105 ledger rows; 26 quoted verse lines exact | [1PET-D004](./Research/1PET/DECISIONS.md#1pet-d004--lead-stage-0-1-петра-accept), commit `194e95793ecb74e101aff883ba77943ec073ab2b`, blob `de9f970a148349439b21547d8b88c6b1eb32f28f`: **ACCEPT** |
+| 1JHN | 5/5; 105/105 | 20 / 13 | rr-000 blob `f2a91b6d08634860a3e88357e640f72a4d4a9c84`; 105 ledger rows; 28 quoted verse lines exact | [1JHN-D004](./Research/1JHN/DECISIONS.md#1jhn-d004--lead-stage-0-1-иоанна-accept), commit `fad944893693fb6128ed1900e1584d99d7b28bea`, blob `06b802e3a805c0f89ebfc32bad18eb70b18bd218`: **ACCEPT** |
+| HEB | 13/13; 303/303 | 34 / 22 | rr-000 blob `4de41aeaae69a0e1746c2a3287352df998d23f72`; 303 ledger rows; 65 quoted verse lines exact; chapter-by-chapter 13/13 | [HEB-D004](./Research/HEB/DECISIONS.md#heb-d004--lead-stage-0-евреям-accept), commit `09d5647bae11aa91a0a0acae32a9c98b517eb1f8`, blob `535b3d86212ffaf2427dec914df1a30e63d15344`: **ACCEPT** |
+
+**Сводка:** 28/28 глав, 621/621 стиховая строка, **76 C / 52 OPEN Q**, четыре immutable readback PASS. Все 621 ledger anchors непрерывны и согласуются с pinned sources; все процитированные candidate lines совпадают с источниками. RETURN, STOP и PARTIAL STOP не применяются.
+
+Принятие Stage 0 означает, что четыре corpus maps пригодны как вход для возможного Stage 1. Оно не утверждает C как установленные действия и не решает субъектные, временные, референтные, цитатные, синтаксические либо типологические вопросы. Q остаются OPEN / NOT VERIFIED; L-RES CTX/LANG/TEXT остаётся OPEN. Четыре книги NOT VERIFIED / NOT CLOSED.
+
+По D226 автоматического перехода нет. **Stage 1 не открыт. Ownership возвращён Owner** для отдельного пакетного решения: разрешить, вернуть или отложить Stage 1-wave JAS/1PET/1JHN/HEB. При разрешении Lead должен выдать новое полное назначение с четырьмя самостоятельными outputs и gates. Stage 2–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не активированы.
 
