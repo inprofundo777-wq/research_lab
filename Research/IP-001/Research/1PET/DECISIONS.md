@@ -43,3 +43,20 @@
 
 **Граница:** Stage 1–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
 
+---
+
+## 1PET-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**20.12.2026 (Europe/Tallinn).** Исполнено 1PET-D002 / IP-001-D227.  
+**Target:** [`rr-000_1PET_Stage0_Corpus_Map.md`](./rr-000_1PET_Stage0_Corpus_Map.md), commit `df635ba7456b717b830166d3ab4f86c6f36309bb`, blob `1c7a3c0bcc5c0047d70877f03cf1ab0102af5334`.
+
+- Coverage: **5/5 глав, 105/105 стихов**; полный ledger 1:1–5:14.
+- Candidates: **14** (`1PET-C001–C014`).
+- Questions: **11** (`1PET-Q001–Q011`), все **OPEN / NOT VERIFIED**.
+- Полный immutable readback выполнен; строковое равенство подтверждено.
+- JAS rr-000 и прежний 2PET раскрыты как exposure, но не использованы как evidence или answer key.
+- Земные страдания/крест, воскресение/восхождение, нынешняя роль, будущее явление и субъекты Бога/Христа/Духа сохранены раздельно.
+- STOP отсутствует; L-RES OPEN. Stage 1 не запускался.
+
+**Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
