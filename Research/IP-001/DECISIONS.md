@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** сверено 20.12.2026 по D227. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. Для JAS/1PET/1JHN/HEB readiness принята раздельно; Owner D226 разрешил только Stage 0-wave, Lead D227 выдал единое полное назначение Researcher в порядке JAS → 1PET → 1JHN → HEB. Stage 1–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
+**Состояние:** сверено 20.12.2026 по D228. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. По JAS/1PET/1JHN/HEB Researcher полностью сдал Stage 0-wave: 28/28 глав, 621/621 стих, 76 локальных C и 52 локальных Q; четыре карты SUBMITTED / NOT ACCEPTED и переданы Lead для четырёх самостоятельных review. Stage 1–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -5070,4 +5070,29 @@ Lead затем принимает, возвращает или останавл
 Stage 1–4, Verification/MV/capability/P0, назначение оценщиков, межкнижный синтез, NT-T, книжное закрытие и следующий корпусный пакет этим назначением не разрешены.
 
 **Статус: STAGE 0 ×4 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 1 CLOSED. Ownership → Researcher: JAS → 1PET → 1JHN → HEB → четыре SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D227.**
+
+---
+
+## IP-001-D228 — Researcher: Stage 0-wave JAS/1PET/1JHN/HEB SUBMITTED / NOT ACCEPTED → Lead
+
+**20.12.2026 (Europe/Tallinn).** Полностью исполнено единое назначение IP-001-D227 в обязательном порядке **JAS → 1PET → 1JHN → HEB**. Для каждой книги создан самостоятельный полный verse ledger, локальные C/Q, выполнен полный immutable readback и записан местный D003. Self-check не является ACCEPT.
+
+| Книга | Coverage | Локальные C | Локальные Q | Immutable target | Местная сдача |
+|---|---:|---:|---:|---|---|
+| JAS | 5/5 глав; 108/108 стихов | 8 | 6 | [`rr-000_JAS_Stage0_Corpus_Map.md`](./Research/JAS/rr-000_JAS_Stage0_Corpus_Map.md), commit `89a78fe8f7fe58e24b769abe629da68ab69bbde9`, blob `f26ca5f1b9fb545f803e0cef5889fe31979e89b4` | [JAS-D003](./Research/JAS/DECISIONS.md#jas-d003--researcher-полный-stage-0-submitted--not-accepted--lead) |
+| 1PET | 5/5 глав; 105/105 стихов | 14 | 11 | [`rr-000_1PET_Stage0_Corpus_Map.md`](./Research/1PET/rr-000_1PET_Stage0_Corpus_Map.md), commit `df635ba7456b717b830166d3ab4f86c6f36309bb`, blob `1c7a3c0bcc5c0047d70877f03cf1ab0102af5334` | [1PET-D003](./Research/1PET/DECISIONS.md#1pet-d003--researcher-полный-stage-0-submitted--not-accepted--lead) |
+| 1JHN | 5/5 глав; 105/105 стихов | 20 | 13 | [`rr-000_1JHN_Stage0_Corpus_Map.md`](./Research/1JHN/rr-000_1JHN_Stage0_Corpus_Map.md), commit `3a00a2480f9e7b523f2d9090eaeb1e474475b51d`, blob `f2a91b6d08634860a3e88357e640f72a4d4a9c84` | [1JHN-D003](./Research/1JHN/DECISIONS.md#1jhn-d003--researcher-полный-stage-0-submitted--not-accepted--lead) |
+| HEB | 13/13 глав; 303/303 стиха | 34 | 22 | [`rr-000_HEB_Stage0_Corpus_Map.md`](./Research/HEB/rr-000_HEB_Stage0_Corpus_Map.md), commit `c10b662f15a4de66482f7b3b7dffa162123fc5d9`, blob `4de41aeaae69a0e1746c2a3287352df998d23f72` | [HEB-D003](./Research/HEB/DECISIONS.md#heb-d003--researcher-полный-stage-0-submitted--not-accepted--lead) |
+| **Итого** | **28/28 глав; 621/621 стих** | **76** | **52** | **4/4 полных immutable readback PASS** | **4/4 SUBMITTED / NOT ACCEPTED** |
+
+### Контроль границ и disclosure
+
+- Exposure раскрывалась последовательно до отбора каждой следующей книги; соседние карты и прежняя богословская знакомость не использовались как evidence или answer key.
+- Все IDs, файлы и вопросы локальны книге; Q остаются **OPEN / NOT VERIFIED**.
+- Не создавались U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE, R/S/NB/NM, группы, межкнижный синтез или книжные выводы.
+- Различия субъектов, времени, действия, роли, отношения и результата сохранены; для HEB отдельно удержаны once-for-all sacrifice, нынешние session/intercession/priesthood и будущие действия.
+- STOP не возник. L-RES CTX/LANG/TEXT остаётся OPEN.
+- Stage 1 не запускался и автоматически не открывается.
+
+**Статус:** четыре карты **SUBMITTED / NOT ACCEPTED**. **Ownership → Lead**: провести четыре самостоятельных Stage 0 review с решениями ACCEPT / RETURN / STOP. Даже после четырёх ACCEPT для Stage 1 требуется новое решение Owner.
 
