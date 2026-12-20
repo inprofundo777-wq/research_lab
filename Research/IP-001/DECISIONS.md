@@ -4967,3 +4967,27 @@ Lead затем проверяет каждый source/readback/disclosure/seque
 
 **C-SRC / C-EXP / C-SEQ каждой книги остаются OPEN. Ownership возвращён Lead** для четырёх самостоятельных readiness decisions ACCEPT / RETURN / STOP и отдельной disposition C-SRC / C-EXP / C-SEQ. D223 не разрешает Stage 0; Researcher не предлагает и не запускает отбор.
 
+
+
+---
+
+## IP-001-D225 — Lead: четыре самостоятельных readiness ACCEPT JAS/1PET/1JHN/HEB; C-SRC/C-EXP/C-SEQ закрыты
+
+**20.12.2026 (Europe/Tallinn). READINESS ×4 ACCEPT / STAGE 0 CLOSED / OWNER NEXT.** Основание — назначение [D223](#ip-001-d223--lead-полное-назначение-researcher-на-evidence-only-readiness-wave-jas1pet1jhnheb) и полная сдача [D224](#ip-001-d224--researcher-readiness-wave-jas1pet1jhnheb-submitted--selection-not-authorized--lead). Research Project Lead v0.1 / Package C; bounded readiness review. Вторичная роль не активирована.
+
+Lead провёл четыре самостоятельных review exact immutable source/readiness-пар. Проверены заявленные commits/blobs, непрерывность verse ledger, границы глав и книг, измеримые readbacks, local Lock/disclosure, фактическая последовательность JAS → 1PET → 1JHN → HEB, отсутствие преждевременного отбора и локальных STOP-оснований.
+
+| Книга | Coverage | Exact review | Решение | Disposition условий |
+|---|---:|---|---|---|
+| JAS | 5/5; 108 стихов | source blob `f4ffebf330e39ac1264cbab2e1e052541be37a90`; readiness blob `89986074942d5988c382bb7c76603dc441974834` | [JAS-D001](./Research/JAS/DECISIONS.md#jas-d001--lead-readiness-иакова-принята-до-отбора): **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+| 1PET | 5/5; 105 стихов | source blob `3cdf16d9b3588cbce5e57f672a95ef4af6ba72e5`; readiness blob `468a2bc1da45f8cb3f763b8f5202d18af6d0c478` | [1PET-D001](./Research/1PET/DECISIONS.md#1pet-d001--lead-readiness-1-петра-принята-до-отбора): **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+| 1JHN | 5/5; 105 стихов | source blob `752b63635fc26ddfaac7ec3b0ea007fd4909a827`; readiness blob `a66f4898b492bf844082e93f4ae336ea922818b1` | [1JHN-D001](./Research/1JHN/DECISIONS.md#1jhn-d001--lead-readiness-1-иоанна-принята-до-отбора): **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+| HEB | 13/13; 303 стиха | source blob `fb25585b2705255948d958831d00da14b3444917`; readiness blob `a819158a1da9e51acbfadde468d63abb8fe1795a`; chapter-by-chapter 13/13 | [HEB-D001](./Research/HEB/DECISIONS.md#heb-d001--lead-readiness-евреям-принята-до-отбора): **ACCEPT** | C-SRC / C-EXP / C-SEQ CLOSED |
+
+**Сводка:** 28/28 глав, 621/621 стиховая строка, 8/8 immutable readbacks PASS. RETURN, STOP и PARTIAL STOP не применяются. Различия прежней и внутри-wave exposure раскрыты; завершённые соседние книги не использованы как answer key. HEB не сокращён и не переведён в выборочный coverage.
+
+Закрытие C-SRC/C-EXP/C-SEQ означает достаточную readiness-подготовку входа к возможному Stage 0. Оно не является CTX/LANG/TEXT Verification, проверкой каждой исторической печатной редакции, решением референтных/синтаксических/типологических вопросов или закрытием L-RES. **L-RES остаётся OPEN; оценщики не назначены.**
+
+**Граница полномочия:** D222/D223 разрешали evidence-only readiness, но не Stage 0. Настоящее решение Stage 0 не открывает. Researcher остановлен. Следующий адресат — Owner для отдельного пакетного решения о Stage 0-wave и, при желании, последовательном маршруте Stage 0–3 с самостоятельными книжными gates Lead. Stage 4, Verification/MV, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+**Ownership:** Lead → Owner.
