@@ -14,3 +14,32 @@
 **Решение:** ACCEPT. `C-SRC-1PET = CLOSED`; `C-EXP-1PET = CLOSED`; `C-SEQ-1PET = CLOSED`. Закрытие относится к readiness и пригодности входа к будущему Stage 0, а не к CTX/LANG/TEXT Verification или историко-печатному тождеству. `L-RES = OPEN`.
 
 **Граница:** Stage 0 настоящим решением не разрешён. Researcher остановлен до отдельного пакетного полномочия.
+
+---
+
+## 1PET-D002 — Lead: полное назначение Researcher на Stage 0
+
+**20.12.2026 (Europe/Tallinn). STAGE 0 AUTHORIZED / ASSIGNED / NOT SUBMITTED.** Основание — Owner [IP-001-D226](../../DECISIONS.md#ip-001-d226--owner-разрешён-stage-0-wave-jas1pet1jhnheb) и единое назначение Lead [IP-001-D227](../../DECISIONS.md#ip-001-d227--lead-полное-единое-назначение-researcher-на-stage-0-wave-jas1pet1jhnheb). Researcher v0.1 / Package C; bounded Corpus Mapping. Вторичная роль не активирована.
+
+### Pinned input и target
+
+- source: `source_1PET_RST_2026-12-19.md`, commit `30e9f9f0539bcabab553e884dbb24d6ea544cd32`, blob `3cdf16d9b3588cbce5e57f672a95ef4af6ba72e5`;
+- readiness/disclosure: `1PET-Readiness-2026-12-19.md`, commit `3be8ca56b4570893c240d4eaae970ea87b730e3b`, blob `468a2bc1da45f8cb3f763b8f5202d18af6d0c478`;
+- обязательный coverage: **5/5 глав, 105/105 стиховых строк, 1:1–5:14**;
+- target: `Research/IP-001/Research/1PET/rr-000_1PET_Stage0_Corpus_Map.md`.
+
+### Output Contract
+
+1. До первого отбора датировать local Lock и раскрыть всю накопленную exposure, включая уже завершённые карты текущей волны.
+2. Создать полный непрерывный verse ledger: каждый стих получает проверяемые словесные границы и локального кандидата либо мотивированный существенный non-selection.
+3. Использовать только локальные `1PET-C…` и `1PET-Q…`. Каждый C содержит locus, связный контекст, точную цитату pinned RST, субъект, время, речевую/жанровую форму, action/role/relation/result, Criteria 1–5, основание и существенную неопределённость.
+4. Q создаётся только при материальной зависимости и остаётся **OPEN / NOT VERIFIED** с конкурирующими вариантами, возможным влиянием и требуемой проверкой.
+5. Сохранять сильные единичные, пограничные, отрицательные и ограничивающие случаи. Не выравнивать число C/Q с другими книгами.
+6. Запрещены U, INCLUDE/BORDERLINE/CONTEXTUAL/EXCLUDE, R/S/NB/NM, группы, синтез, книжный вывод и внешняя Verification.
+7. Раскрыть JAS Stage 0 и прежнюю 2PET exposure, но не использовать их как evidence или карту loci. Различать действие Бога/Отца и Христа, прошлые страдания/воскресение, нынешнее действие и будущие события; пример, титул, пассив, благословение и результат не считать прямым действием без основания.
+8. Полностью получить target обратно по immutable commit, подтвердить строковое равенство и записать следующий местный D003: **Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead**, с coverage, C/Q counts, readback, disclosure, неизвестным и STOP/его отсутствием.
+
+Неполный ledger, смена source, material old key, неконтролируемая exposure, перенос evidence/IDs, смешение субъектов или времени, внешний предметный ресурс либо неполный readback → **STOP 1PET → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+**Граница:** Stage 1–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
+
