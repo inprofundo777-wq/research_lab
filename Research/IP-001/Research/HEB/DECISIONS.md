@@ -59,3 +59,26 @@
 - STOP отсутствует; L-RES OPEN. Stage 1 не запускался.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+---
+
+## HEB-D004 — Lead: Stage 0 Евреям ACCEPT
+
+**20.12.2026 (Europe/Tallinn). STAGE 0 ACCEPT / STAGE 1 CLOSED.** Основание — местное назначение HEB-D002, сдача HEB-D003 и пакетный handoff IP-001-D228. Research Project Lead v0.1 / Package C; самостоятельный Stage 0 Output Contract review.
+
+**Принятый immutable target:** [`rr-000_HEB_Stage0_Corpus_Map.md`](./rr-000_HEB_Stage0_Corpus_Map.md), commit `c10b662f15a4de66482f7b3b7dffa162123fc5d9`, blob `4de41aeaae69a0e1746c2a3287352df998d23f72`.
+
+Проверено:
+
+- полный непрерывный ledger **13/13 глав, 303/303 стихов, 1:1–13:25**;
+- каждая ledger-граница совпадает с pinned RST; пропусков, дублей, перестановок и усечения нет;
+- **34 локальных C** и **22 локальных Q**; все C имеют locus/context/RST quote, subject, time, form, action/role/relation/result, Criteria 1–5 и uncertainty;
+- 65 процитированных стиховых строк в candidate sections дословно совпадают с pinned source;
+- все Q имеют competing variants, impact, required check и статус **OPEN / NOT VERIFIED**;
+- Все 13 глав проверены раздельно; Бог, Сын, Дух, ангелы, люди и quoted speakers, once-for-all sacrifice, current session/intercession/priesthood и future action сохранены раздельно.
+- U, judgments, R/S/NB/NM, groups, synthesis, книжный вывод и внешняя Verification отсутствуют; immutable readback и строковое равенство подтверждены.
+
+**Решение Lead: ACCEPT Stage 0.** RETURN, STOP и PARTIAL STOP не применяются. Это принятие corpus map, а не утверждение кандидатов как установленных действий. L-RES CTX/LANG/TEXT остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 1 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
