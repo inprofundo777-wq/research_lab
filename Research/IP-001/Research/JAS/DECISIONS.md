@@ -43,3 +43,20 @@
 
 **Граница:** Stage 1–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
 
+---
+
+## JAS-D003 — Researcher: полный Stage 0 SUBMITTED / NOT ACCEPTED → Lead
+
+**20.12.2026 (Europe/Tallinn).** Исполнено JAS-D002 / IP-001-D227.  
+**Target:** [`rr-000_JAS_Stage0_Corpus_Map.md`](./rr-000_JAS_Stage0_Corpus_Map.md), commit `89a78fe8f7fe58e24b769abe629da68ab69bbde9`, blob `f26ca5f1b9fb545f803e0cef5889fe31979e89b4`.
+
+- Coverage: **5/5 глав, 108/108 стихов**; полный ledger 1:1–5:20.
+- Candidates: **8** (`JAS-C001–C008`).
+- Questions: **6** (`JAS-Q001–Q006`), все **OPEN / NOT VERIFIED**.
+- Полный immutable readback выполнен; строковое равенство подтверждено.
+- Readiness/exposure и local Lock раскрыты; старые outputs и соседние книги не использованы как answer key.
+- Неизвестное: референты «Господь»/«Судия», тип relation/action, время и агент пассивов сохранены через Q.
+- STOP отсутствует; L-RES OPEN. Stage 1 не запускался.
+
+**Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
