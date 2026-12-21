@@ -147,3 +147,34 @@
 
 **Граница:** Stage 2 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
 
+---
+
+## 1PET-D008 — Lead: полное назначение Researcher на Stage 2
+
+**21.12.2026 (Europe/Tallinn). STAGE 2 AUTHORIZED / ASSIGNED / NOT SUBMITTED.** Основание — Owner [IP-001-D234](../../DECISIONS.md#ip-001-d234--owner-разрешён-stage-2-wave-jas1pet1jhnheb), единое назначение Lead [IP-001-D235](../../DECISIONS.md#ip-001-d235--lead-полное-единое-назначение-researcher-на-stage-2-wave-jas1pet1jhnheb) и местный Stage 1 ACCEPT 1PET-D007. Researcher v0.1 / Package C; bounded Repetition and Stable Evidence Mapping. Вторичная роль не активирована.
+
+### Pinned input и target
+
+- принятый Stage 1 input: [`rr-001_1PET_Primary_Observations.md`](./rr-001_1PET_Primary_Observations.md), commit `c9ac046a3d9810b24b854c7307a36c35c3063f08`, blob `8272cf1d44233f5626cb63594df18039312a910d`;
+- обязательный вход: **14/14 U, 14/14 C, 11/11 Q**;
+- target: `Research/IP-001/Research/1PET/rr-002_1PET_Repetition_Stable_Evidence_Map.md`.
+
+### Stage 2 Output Contract
+
+1. До сравнения датировать local Lock и раскрыть уже завершённые rr-002 текущей волны и всю накопленную exposure. Собственный rr-001 — единственный предметный input.
+2. Сравнить U только внутри 1PET, без заранее заданного набора глаголов, групп или межкнижного шаблона. Различать:
+   - **R** — доказанное существенное повторение;
+   - **S** — сильное единичное evidence;
+   - **NB** — адресное отрицательное/ограничивающее evidence;
+   - **NM** — материальное сходство, которое нельзя объединить.
+3. Каждая запись содержит локальный ID, русское название/функцию, входящие U/C/Q, loci/anchors и достаточный pinned text, аргумент связи или несведения, competing alternative и boundary/limitation.
+4. Дать полную матрицу **14 U → R/S/NB/NM/отдельная disposition → 14 C / 11 Q** с исходными Stage 1 judgments. Ни один U, C или Q не теряется.
+5. Не менять Stage 1 judgments ради повторов, не считать перекрывающиеся U независимыми occurrences автоматически и не выравнивать число records. Нулевая или малая численность R допустима; сила evidence не измеряется частотой.
+6. Явление/слава/венец, страдания/крест, resurrection/ascension и current role нельзя сливать только по христологическому субъекту. 2PET не является repeat-key; будущие формулы требуют общей subject/time/function конфигурации, а не одного слова.
+7. Все 11 Q сохраняются OPEN / NOT VERIFIED. Не проводить внешнюю Verification, не исправлять rr-001/rr-000/source и не добавлять loci/Q молча.
+8. Выполнить полный self-check и immutable readback, затем записать местный **D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, corrections/new Q либо их отсутствием и STOP/его отсутствием.
+
+Конфликт authority/нормы, source/exposure defect, material old key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q matrix, смешение namespace или невозможность полного Output Contract → **STOP 1PET → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+**Граница:** Stage 3–4, Verification/MV, preliminary groups, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
+
