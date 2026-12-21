@@ -109,3 +109,18 @@
 
 **Граница:** Stage 2–4, Verification/MV, R/S/NB/NM, groups, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
 
+---
+
+## 1PET-D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead
+
+**21.12.2026 (Europe/Tallinn).** Исполнено 1PET-D005 / IP-001-D231.  
+**Target:** [`rr-001_1PET_Primary_Observations.md`](./rr-001_1PET_Primary_Observations.md), commit `c9ac046a3d9810b24b854c7307a36c35c3063f08`, blob `8272cf1d44233f5626cb63594df18039312a910d`.
+
+- C disposition: **14/14**; Research Units: **14**.
+- Judgments: **INCLUDE 1; BORDERLINE 8; CONTEXTUAL 4; EXCLUDE 1**.
+- Questions: **11/11 OPEN / NOT VERIFIED**; C→U и U→C/Q/evidence trace проверены.
+- Полный immutable readback выполнен; строковое равенство подтверждено.
+- JAS rr-001 exposure раскрыта; внешние ресурсы, corrections rr-000/source, новые loci/Q и перенос judgments отсутствуют.
+- STOP отсутствует; L-RES OPEN. Stage 2 не запускался.
+
+**Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
