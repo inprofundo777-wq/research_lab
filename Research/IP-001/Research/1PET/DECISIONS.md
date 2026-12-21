@@ -124,3 +124,26 @@
 - STOP отсутствует; L-RES OPEN. Stage 2 не запускался.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+---
+
+## 1PET-D007 — Lead: полный Stage 1 1 Петра ACCEPT
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 CLOSED.** Основание — 1PET-D005, сдача 1PET-D006 и пакетный handoff IP-001-D232. Research Project Lead v0.1 / Package C; самостоятельный Primary Observation Output Contract review.
+
+**Принятый immutable target:** [`rr-001_1PET_Primary_Observations.md`](./rr-001_1PET_Primary_Observations.md), commit `c9ac046a3d9810b24b854c7307a36c35c3063f08`, blob `8272cf1d44233f5626cb63594df18039312a910d`.
+
+Проверено:
+
+- полная disposition **14/14 C → 14 U**; C→U table и U sections взаимно полны, namespace локален;
+- judgments: **INCLUDE 1 / BORDERLINE 8 / CONTEXTUAL 4 / EXCLUDE 1**; table и unit-level judgments совпадают;
+- каждый U имеет обратную трассу к C/Q и exact pinned RST, subject/attribution, time, speech form, action/role/relation/result, judgment, confidence, alternative и limitation;
+- 26 процитированных стиховых строк дословно совпадают с pinned source;
+- **11/11 исходных Q** сохранены **OPEN / NOT VERIFIED** с происхождением, competing variants, impact и required resource;
+- JAS/2PET exposure не стала evidence или judgment-template; Бог/Христос/Дух, pre-Ascension, current role/action и future event сохранены раздельно.
+- corrections rr-000/source, новые loci/Q, R/S/NB/NM, preliminary groups, synthesis, книжный вывод и внешняя Verification отсутствуют; immutable readback подтверждён.
+
+**Решение Lead: ACCEPT Stage 1.** RETURN, STOP и PARTIAL STOP не применяются. Judgments остаются предварительными исследовательскими dispositions; ACCEPT не разрешает открытые Q и не является CTX/LANG/TEXT Verification. L-RES остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 2 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
