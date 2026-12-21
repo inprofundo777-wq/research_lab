@@ -82,3 +82,30 @@
 
 **Граница:** Stage 1 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
 
+---
+
+## 1JHN-D005 — Lead: полное назначение Researcher на Stage 1
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 AUTHORIZED / ASSIGNED / NOT SUBMITTED.** Основание — Owner [IP-001-D230](../../DECISIONS.md#ip-001-d230--owner-разрешён-stage-1-wave-jas1pet1jhnheb), единое назначение Lead [IP-001-D231](../../DECISIONS.md#ip-001-d231--lead-полное-единое-назначение-researcher-на-stage-1-wave-jas1pet1jhnheb) и местный Stage 0 ACCEPT 1JHN-D004. Researcher v0.1 / Package C; bounded Primary Observation. Вторичная роль не активирована.
+
+### Pinned input и target
+
+- принятый Stage 0 input: [`rr-000_1JHN_Stage0_Corpus_Map.md`](./rr-000_1JHN_Stage0_Corpus_Map.md), commit `3a00a2480f9e7b523f2d9090eaeb1e474475b51d`, blob `f2a91b6d08634860a3e88357e640f72a4d4a9c84`;
+- обязательный вход: **20/20 C и 13/13 Q**;
+- target: `Research/IP-001/Research/1JHN/rr-001_1JHN_Primary_Observations.md`.
+
+### Primary Observation Output Contract
+
+1. До первого judgment датировать local Lock и раскрыть Stage 0 review, уже завершённые rr-001 текущей волны и всю накопленную exposure. Абсолютную слепоту не заявлять.
+2. Дать явную disposition каждого принятого C в одну или несколько самостоятельных U. Каждый U имеет локальный `1JHN-U…`, обратную трассу к C/Q и точную pinned RST evidence.
+3. Для каждого U записать: русское название; locus/context/quote; subject и attribution clarity; time; speech/genre form; action/role/relation/result; мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**; confidence; competing alternative; limitation; связанные OPEN Q.
+4. Сохранить все 13 исходных Q с происхождением, competing variants, impact, required CTX/LANG/TEXT resource и статусом **OPEN / NOT VERIFIED**. Не изображать отсутствие ресурса как разрешение вопроса.
+5. Один C может породить несколько U только при доказуемом различии propositions; перекрывающиеся формулировки не являются независимыми evidence автоматически. Число U и judgments заранее не выравнивать.
+6. Не использовать Евангелие Иоанна, 2JHN/3JHN или JAS/1PET как answer key. Различать Отца/Сына, action/relation/result, пребывание, жизнь, свидетельство и temporal scope; 1JHN-Q001–Q013 сохранить открытыми.
+7. Не создавать R/S/NB/NM, preliminary groups, книжный или межкнижный вывод. Не менять rr-000/source и не добавлять новые loci/Q молча; обнаруженный material defect → STOP/RETURN Lead.
+8. Выполнить полный self-check и immutable readback, затем записать местный **D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с C→U coverage, judgment counts, Q coverage, readback, disclosure, corrections/new loci/Q либо их отсутствием и STOP/его отсутствием.
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение принятого C/Q без решения, неполная disposition, смешение namespace или невозможность полного Output Contract → **STOP 1JHN → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+**Граница:** Stage 2–4, Verification/MV, R/S/NB/NM, groups, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
+
