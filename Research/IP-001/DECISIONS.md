@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** сверено 21.12.2026 по D232. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. По JAS/1PET/1JHN/HEB Researcher полностью сдал Stage 1-wave: 76/76 C диспонированы в 76 U; judgments 10 INCLUDE / 37 BORDERLINE / 18 CONTEXTUAL / 11 EXCLUDE; 52/52 Q остаются OPEN / NOT VERIFIED; четыре immutable readback PASS. Четыре rr-001 SUBMITTED / NOT ACCEPTED и переданы Lead для самостоятельных review. Stage 2–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
+**Состояние:** сверено 21.12.2026 по D233. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. Для JAS/1PET/1JHN/HEB Stage 0–1 приняты четырьмя самостоятельными решениями: 76 C → 76 U; 10 INCLUDE / 37 BORDERLINE / 18 CONTEXTUAL / 11 EXCLUDE; 52 OPEN Q. Stage 2 ожидает отдельного решения Owner; Stage 3–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -5221,4 +5221,25 @@ Stage 2–4, Verification/MV/capability/P0, назначение оценщик�
 - Stage 2 не запускался и автоматически не открывается.
 
 **Статус:** четыре rr-001 **SUBMITTED / NOT ACCEPTED**. **Ownership → Lead**: провести четыре самостоятельных Stage 1 review с решениями ACCEPT / RETURN / STOP. Даже после четырёх ACCEPT для Stage 2 требуется новое решение Owner.
+
+---
+
+## IP-001-D233 — Lead: четыре самостоятельных Stage 1 ACCEPT JAS/1PET/1JHN/HEB; handoff Owner
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 ×4 ACCEPT / STAGE 2 CLOSED / OWNER NEXT.** Основание — Owner D230, полное назначение [D231](#ip-001-d231--lead-полное-единое-назначение-researcher-на-stage-1-wave-jas1pet1jhnheb) и полная сдача Researcher [D232](#ip-001-d232--researcher-stage-1-wave-jas1pet1jhnheb-submitted--not-accepted--lead). Research Project Lead v0.1 / Package C; четыре самостоятельных Primary Observation Output Contract review. Вторичная роль не активирована.
+
+Lead проверил каждый immutable rr-001 против принятого rr-000, pinned RST, местного D005 и BATCH-WAVE-S1-OC-4-LARGE. Для всех четырёх книг подтверждены полная C→U disposition, обратная U→C/Q/evidence трасса, обязательные поля, judgment consistency, сохранение исходных Q и отсутствие преждевременных Stage 2–3 outputs.
+
+| Книга | C → U | I / B / C / E | OPEN Q | Exact review | Решение |
+|---|---:|---:|---:|---|---|
+| JAS | 8 → 8 | 0 / 6 / 2 / 0 | 6 | rr-001 blob `ec080233dbec91609eaa12b871ce713e4a3a42c5`; 11 quoted verse lines exact | [JAS-D007](./Research/JAS/DECISIONS.md#jas-d007--lead-полный-stage-1-иакова-accept), commit `def9e7cd0bc7f98225422ebbd9d0fdc78e3683a9`, blob `396e91f539c436f07b30fb00c11e9f4dfdee4b97`: **ACCEPT** |
+| 1PET | 14 → 14 | 1 / 8 / 4 / 1 | 11 | rr-001 blob `8272cf1d44233f5626cb63594df18039312a910d`; 26 quoted verse lines exact | [1PET-D007](./Research/1PET/DECISIONS.md#1pet-d007--lead-полный-stage-1-1-петра-accept), commit `624dfcaa2b78a09d957c3891380b4d35d5b854be`, blob `71c9bae954eb0efffb90acbe91794f87efba28af`: **ACCEPT** |
+| 1JHN | 20 → 20 | 0 / 14 / 3 / 3 | 13 | rr-001 blob `5aead5ced2cb0a459dfce50e89672ef8af650a93`; 28 quoted verse lines exact | [1JHN-D007](./Research/1JHN/DECISIONS.md#1jhn-d007--lead-полный-stage-1-1-иоанна-accept), commit `dcf641bd5e1c31cee8f3135960022ac08c2e1d0a`, blob `0939475d88af2a76c91213ae0ce99c3a8fef7788`: **ACCEPT** |
+| HEB | 34 → 34 | 9 / 9 / 9 / 7 | 22 | rr-001 blob `e93d23d42ef5d29c9c67b7bc47d21d4b6abebe8c`; 65 quoted verse lines exact | [HEB-D007](./Research/HEB/DECISIONS.md#heb-d007--lead-полный-stage-1-евреям-accept), commit `d5052bb67bd67a5acd93a847e252e85c732cd302`, blob `5adafbd3833f45740194821275988c5973fc9d91`: **ACCEPT** |
+
+**Сводка:** **76/76 C → 76 U; 10 INCLUDE / 37 BORDERLINE / 18 CONTEXTUAL / 11 EXCLUDE; 52/52 Q OPEN / NOT VERIFIED**. Все 130 процитированных стиховых строк совпадают с pinned sources. Четыре immutable readback PASS. Corrections rr-000/source, новые loci/Q, RETURN, STOP и PARTIAL STOP отсутствуют.
+
+Принятие Stage 1 означает, что четыре Primary Observation outputs пригодны как вход для возможного Stage 2. Оно не превращает judgments в окончательные выводы и не решает субъектные, временные, референтные, цитатные, синтаксические либо типологические вопросы. Q и L-RES CTX/LANG/TEXT остаются OPEN; четыре книги NOT VERIFIED / NOT CLOSED.
+
+По D230 автоматического перехода нет. **Stage 2 не открыт. Ownership возвращён Owner** для отдельного пакетного решения: разрешить, вернуть или отложить Stage 2-wave JAS/1PET/1JHN/HEB. При разрешении Lead должен выдать новое полное назначение с четырьмя самостоятельными repetition/stable-evidence outputs и gates. Stage 3–4, Verification/MV, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не активированы.
 
