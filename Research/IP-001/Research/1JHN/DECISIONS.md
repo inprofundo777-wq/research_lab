@@ -124,3 +124,26 @@
 - STOP отсутствует; L-RES OPEN. Stage 2 не запускался.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+---
+
+## 1JHN-D007 — Lead: полный Stage 1 1 Иоанна ACCEPT
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 CLOSED.** Основание — 1JHN-D005, сдача 1JHN-D006 и пакетный handoff IP-001-D232. Research Project Lead v0.1 / Package C; самостоятельный Primary Observation Output Contract review.
+
+**Принятый immutable target:** [`rr-001_1JHN_Primary_Observations.md`](./rr-001_1JHN_Primary_Observations.md), commit `2c9eb039cf403f49096dc7d6484b8141d6f268cb`, blob `5aead5ced2cb0a459dfce50e89672ef8af650a93`.
+
+Проверено:
+
+- полная disposition **20/20 C → 20 U**; C→U table и U sections взаимно полны, namespace локален;
+- judgments: **INCLUDE 0 / BORDERLINE 14 / CONTEXTUAL 3 / EXCLUDE 3**; table и unit-level judgments совпадают;
+- каждый U имеет обратную трассу к C/Q и exact pinned RST, subject/attribution, time, speech form, action/role/relation/result, judgment, confidence, alternative и limitation;
+- 28 процитированных стиховых строк дословно совпадают с pinned source;
+- **13/13 исходных Q** сохранены **OPEN / NOT VERIFIED** с происхождением, competing variants, impact и required resource;
+- Johannine exposure не стала answer key; Отец/Сын, relation/action/result, пребывание, жизнь, свидетельство и temporal scope сохранены раздельно.
+- corrections rr-000/source, новые loci/Q, R/S/NB/NM, preliminary groups, synthesis, книжный вывод и внешняя Verification отсутствуют; immutable readback подтверждён.
+
+**Решение Lead: ACCEPT Stage 1.** RETURN, STOP и PARTIAL STOP не применяются. Judgments остаются предварительными исследовательскими dispositions; ACCEPT не разрешает открытые Q и не является CTX/LANG/TEXT Verification. L-RES остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 2 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
