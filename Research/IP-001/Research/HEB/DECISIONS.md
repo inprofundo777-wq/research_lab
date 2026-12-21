@@ -125,3 +125,26 @@
 - STOP отсутствует; L-RES OPEN. Stage 2 не запускался.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+---
+
+## HEB-D007 — Lead: полный Stage 1 Евреям ACCEPT
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 CLOSED.** Основание — HEB-D005, сдача HEB-D006 и пакетный handoff IP-001-D232. Research Project Lead v0.1 / Package C; самостоятельный Primary Observation Output Contract review.
+
+**Принятый immutable target:** [`rr-001_HEB_Primary_Observations.md`](./rr-001_HEB_Primary_Observations.md), commit `a90df7179a330dc993409d98e3b82bed52596050`, blob `e93d23d42ef5d29c9c67b7bc47d21d4b6abebe8c`.
+
+Проверено:
+
+- полная disposition **34/34 C → 34 U**; C→U table и U sections взаимно полны, namespace локален;
+- judgments: **INCLUDE 9 / BORDERLINE 9 / CONTEXTUAL 9 / EXCLUDE 7**; table и unit-level judgments совпадают;
+- каждый U имеет обратную трассу к C/Q и exact pinned RST, subject/attribution, time, speech form, action/role/relation/result, judgment, confidence, alternative и limitation;
+- 65 процитированных стиховых строк дословно совпадают с pinned source;
+- **22/22 исходных Q** сохранены **OPEN / NOT VERIFIED** с происхождением, competing variants, impact и required resource;
+- Бог/Сын/Дух/ангелы/люди/quoted speakers и once-for-all sacrifice, heavenly entry, current session/intercession/priesthood и future action сохранены раздельно; 22 Q удерживают материальные subject/time/type зависимости.
+- corrections rr-000/source, новые loci/Q, R/S/NB/NM, preliminary groups, synthesis, книжный вывод и внешняя Verification отсутствуют; immutable readback подтверждён.
+
+**Решение Lead: ACCEPT Stage 1.** RETURN, STOP и PARTIAL STOP не применяются. Judgments остаются предварительными исследовательскими dispositions; ACCEPT не разрешает открытые Q и не является CTX/LANG/TEXT Verification. L-RES остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 2 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
