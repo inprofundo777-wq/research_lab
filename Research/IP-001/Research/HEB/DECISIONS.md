@@ -82,3 +82,30 @@
 
 **Граница:** Stage 1 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
 
+---
+
+## HEB-D005 — Lead: полное назначение Researcher на Stage 1
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 AUTHORIZED / ASSIGNED / NOT SUBMITTED.** Основание — Owner [IP-001-D230](../../DECISIONS.md#ip-001-d230--owner-разрешён-stage-1-wave-jas1pet1jhnheb), единое назначение Lead [IP-001-D231](../../DECISIONS.md#ip-001-d231--lead-полное-единое-назначение-researcher-на-stage-1-wave-jas1pet1jhnheb) и местный Stage 0 ACCEPT HEB-D004. Researcher v0.1 / Package C; bounded Primary Observation. Вторичная роль не активирована.
+
+### Pinned input и target
+
+- принятый Stage 0 input: [`rr-000_HEB_Stage0_Corpus_Map.md`](./rr-000_HEB_Stage0_Corpus_Map.md), commit `c10b662f15a4de66482f7b3b7dffa162123fc5d9`, blob `4de41aeaae69a0e1746c2a3287352df998d23f72`;
+- обязательный вход: **34/34 C и 22/22 Q**;
+- target: `Research/IP-001/Research/HEB/rr-001_HEB_Primary_Observations.md`.
+
+### Primary Observation Output Contract
+
+1. До первого judgment датировать local Lock и раскрыть Stage 0 review, уже завершённые rr-001 текущей волны и всю накопленную exposure. Абсолютную слепоту не заявлять.
+2. Дать явную disposition каждого принятого C в одну или несколько самостоятельных U. Каждый U имеет локальный `HEB-U…`, обратную трассу к C/Q и точную pinned RST evidence.
+3. Для каждого U записать: русское название; locus/context/quote; subject и attribution clarity; time; speech/genre form; action/role/relation/result; мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**; confidence; competing alternative; limitation; связанные OPEN Q.
+4. Сохранить все 22 исходных Q с происхождением, competing variants, impact, required CTX/LANG/TEXT resource и статусом **OPEN / NOT VERIFIED**. Не изображать отсутствие ресурса как разрешение вопроса.
+5. Один C может породить несколько U только при доказуемом различии propositions; перекрывающиеся формулировки не являются независимыми evidence автоматически. Число U и judgments заранее не выравнивать.
+6. Сохранить раздельными Бога, Сына, Духа, ангелов, людей и quoted speakers; не смешивать once-for-all sacrifice, ascension/heavenly entry, current session/intercession/priesthood и future action. Все HEB-Q001–Q022 остаются открытыми; большой объём не сокращает Output Contract.
+7. Не создавать R/S/NB/NM, preliminary groups, книжный или межкнижный вывод. Не менять rr-000/source и не добавлять новые loci/Q молча; обнаруженный material defect → STOP/RETURN Lead.
+8. Выполнить полный self-check и immutable readback, затем записать местный **D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с C→U coverage, judgment counts, Q coverage, readback, disclosure, corrections/new loci/Q либо их отсутствием и STOP/его отсутствием.
+
+Конфликт authority/нормы, source/exposure defect, старый key, перенос соседней схемы, изменение принятого C/Q без решения, неполная disposition, смешение namespace или невозможность полного Output Contract → **STOP HEB → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+**Граница:** Stage 2–4, Verification/MV, R/S/NB/NM, groups, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
+
