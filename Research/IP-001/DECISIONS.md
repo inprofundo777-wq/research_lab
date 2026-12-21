@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** сверено 20.12.2026 по D229. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. Для JAS/1PET/1JHN/HEB readiness и Stage 0 приняты четырьмя самостоятельными решениями: 28/28 глав, 621/621 стих, 76 C, 52 OPEN Q. Stage 1 ожидает отдельного решения Owner; Stage 2–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
+**Состояние:** сверено 21.12.2026 по D231. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. Для JAS/1PET/1JHN/HEB Stage 0 принят; Owner D230 разрешил только Stage 1-wave, Lead D231 выдал полное единое назначение Researcher: 76 C и 52 OPEN Q входят в Primary Observation. Stage 2–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -5116,4 +5116,82 @@ Lead проверил каждый immutable rr-000 против pinned source, 
 Принятие Stage 0 означает, что четыре corpus maps пригодны как вход для возможного Stage 1. Оно не утверждает C как установленные действия и не решает субъектные, временные, референтные, цитатные, синтаксические либо типологические вопросы. Q остаются OPEN / NOT VERIFIED; L-RES CTX/LANG/TEXT остаётся OPEN. Четыре книги NOT VERIFIED / NOT CLOSED.
 
 По D226 автоматического перехода нет. **Stage 1 не открыт. Ownership возвращён Owner** для отдельного пакетного решения: разрешить, вернуть или отложить Stage 1-wave JAS/1PET/1JHN/HEB. При разрешении Lead должен выдать новое полное назначение с четырьмя самостоятельными outputs и gates. Stage 2–4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не активированы.
+
+---
+
+## IP-001-D230 — Owner: разрешён Stage 1-wave JAS/1PET/1JHN/HEB
+
+**21.12.2026 (Europe/Tallinn). OWNER AUTHORIZATION / STAGE 1 ×4 ONLY.** Источник — прямое решение Owner после четырёх Stage 0 ACCEPT [D229](#ip-001-d229--lead-четыре-самостоятельных-stage-0-accept-jas1pet1jhnheb-handoff-owner): «Хорошо, давай открываем статью один», контекстуально и без расширения полномочия прочитанное как **«открываем стадию один»**.
+
+Owner разрешает единый пакетный проход **Stage 1 — Primary Observation** для четырёх самостоятельных книг в порядке **JAS → 1PET → 1JHN → HEB**. Вход — четыре принятые Stage 0 maps: 76 C и 52 OPEN Q. Каждая книга сохраняет собственные U, judgment set, Q trace, output, immutable readback, сдачу и решение Lead. Соседние книги не являются evidence или шаблоном judgments.
+
+Разрешение не включает автоматический Stage 2. После четырёх самостоятельных сдач Lead выносит четыре отдельных ACCEPT / RETURN / STOP; дальнейший этап остаётся закрыт до нового решения Owner. При локальном STOP продолжение остатка возможно только через письменный PARTIAL STOP Lead с доказанной независимостью.
+
+Stage 2–4, Verification/MV, capability/P0, назначение оценщиков, R/S/NB/NM, preliminary groups, межкнижный synthesis, NT-T и формальное книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Lead для точного назначения Researcher.**
+
+
+---
+
+## IP-001-D231 — Lead: полное единое назначение Researcher на Stage 1-wave JAS/1PET/1JHN/HEB
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 ×4 AUTHORIZED / ASSIGNMENT ISSUED / NOT SUBMITTED.** Основание — Owner [D230](#ip-001-d230--owner-разрешён-stage-1-wave-jas1pet1jhnheb), четыре Stage 0 ACCEPT [D229](#ip-001-d229--lead-четыре-самостоятельных-stage-0-accept-jas1pet1jhnheb-handoff-owner), Primary Observation Contract v0.2 и WAVE-OC-4-LARGE-v0.1. Research Project Lead v0.1 / Package C; единая волна контролируемого Primary Observation. Второстепенная роль не активирована.
+
+**Адресат:** Researcher v0.1 / Package C. Выполнить один Stage 1-заход строго в порядке **JAS → 1PET → 1JHN → HEB**, с четырьмя самостоятельными rr-001, namespaces, judgment sets, immutable readbacks и handoff.
+
+### 1. Четыре полных местных назначения и targets
+
+| Книга | Полное местное назначение | Stage 0 input | Target |
+|---|---|---|---|
+| JAS | [JAS-D005](./Research/JAS/DECISIONS.md#jas-d005--lead-полное-назначение-researcher-на-stage-1), commit `31d45bece0e499cbb6e77a2788c371a3a765b5bc`, blob `99650852e11aa53490ea3de4c8a38f0781b44d86` | 8 C / 6 Q; rr-000 blob `f26ca5f1b9fb545f803e0cef5889fe31979e89b4` | `Research/IP-001/Research/JAS/rr-001_JAS_Primary_Observations.md` |
+| 1PET | [1PET-D005](./Research/1PET/DECISIONS.md#1pet-d005--lead-полное-назначение-researcher-на-stage-1), commit `20570e73de1c90de46a28580ab25a0889b3daf4c`, blob `671772ea5b5aff8d9bc9bfdbbf5b00d81253c0fc` | 14 C / 11 Q; rr-000 blob `1c7a3c0bcc5c0047d70877f03cf1ab0102af5334` | `Research/IP-001/Research/1PET/rr-001_1PET_Primary_Observations.md` |
+| 1JHN | [1JHN-D005](./Research/1JHN/DECISIONS.md#1jhn-d005--lead-полное-назначение-researcher-на-stage-1), commit `9e3c51b7e232ddd8dddd39a27ea54fa503e85525`, blob `abe8f72b758804c62c3a09cd91252f413feb289b` | 20 C / 13 Q; rr-000 blob `f2a91b6d08634860a3e88357e640f72a4d4a9c84` | `Research/IP-001/Research/1JHN/rr-001_1JHN_Primary_Observations.md` |
+| HEB | [HEB-D005](./Research/HEB/DECISIONS.md#heb-d005--lead-полное-назначение-researcher-на-stage-1), commit `e85e70b16d6e9eb19d14fecec4601e657032d231`, blob `10e198a3789b9d9cf9d187b13095a76ea8ac4559` | 34 C / 22 Q; rr-000 blob `4de41aeaae69a0e1746c2a3287352df998d23f72` | `Research/IP-001/Research/HEB/rr-001_HEB_Primary_Observations.md` |
+
+Применяются D078, общий R1/A, Methodology v0.4, Protocol v0.2 + addendum, Criteria v0.2, Registry/Researcher v0.1, Primary Observation Contract v0.2 и Stage-Wave Installation. D127 остаётся PROPOSED / NOT IN FORCE.
+
+### 2. BATCH-WAVE-S1-OC-4-LARGE
+
+Для каждой книги отдельно:
+
+1. До первого judgment датировать local Lock и раскрыть Stage 0 review, уже завершённые rr-001 текущего захода и всю накопленную exposure. Абсолютную слепоту не заявлять.
+2. Дать явную disposition каждого принятого C в одну или несколько самостоятельных U; каждый U имеет обратную трассу к C/Q и exact pinned RST.
+3. Для каждого U зафиксировать русское название, locus/context/quote, subject и attribution clarity, time, speech/genre form, action/role/relation/result, мотивированный **INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE**, confidence, competing alternative, limitation и связанные Q.
+4. Все 52 исходных Q сохраняют происхождение, competing variants, impact, required CTX/LANG/TEXT resource и **OPEN / NOT VERIFIED**, если ресурс не активирован.
+5. Один C может породить несколько U только при доказуемом различии propositions. Перекрывающиеся формулировки не являются независимыми evidence автоматически. Число U и распределение judgments не предрешать и не выравнивать.
+6. Не создавать R/S/NB/NM, preliminary groups, книжный или межкнижный вывод. Не исправлять rr-000/source и не добавлять loci/Q молча; material defect возвращается Lead.
+
+Совокупный вход — **76 C / 52 Q**, но совокупный подсчёт не создаёт общего корпуса. Каждая книга остаётся самостоятельной.
+
+### 3. Волновая изоляция и предметные границы
+
+Порядок **JAS → 1PET → 1JHN → HEB**. Перед каждой следующей книгой раскрывать возникшую exposure от предыдущего rr-001, но не переносить U, названия, judgments или Q-disposition.
+
+- JAS: не разрешать по догадке референты «Господь»/«Судия», relation/action, future event и пассивы;
+- 1PET: JAS и 2PET не являются evidence; Бог/Христос/Дух, страдания, resurrection/ascension, current role/action и future event различаются;
+- 1JHN: Gospel/2JHN/3JHN и прежние rr-001 не являются answer key; Отец/Сын, relation/action/result, пребывание, жизнь и свидетельство различаются;
+- HEB: Бог/Сын/Дух/ангелы/люди/quoted speakers, once-for-all sacrifice, heavenly entry, current session/intercession/priesthood и future action сохраняются раздельно; большой объём не сокращает Output Contract.
+
+### 4. Self-check и handoff
+
+Для каждого rr-001:
+
+- подтвердить полную C→U disposition и обратную U→C/Q/evidence трассу;
+- подсчитать U и INCLUDE / BORDERLINE / CONTEXTUAL / EXCLUDE;
+- подтвердить сохранение всех исходных Q OPEN / NOT VERIFIED;
+- полностью получить target обратно по immutable commit, подтвердить строковое равенство и передать commit/blob;
+- записать местный **D006 — Researcher: полный Stage 1 SUBMITTED / NOT ACCEPTED → Lead** с coverage, judgment counts, readback, disclosure, corrections/new loci/Q либо их отсутствием и STOP/его отсутствием.
+
+После четырёх самостоятельных D006 записать в проектный журнал следующую свободную запись:
+
+**Researcher: Stage 1-wave JAS/1PET/1JHN/HEB SUBMITTED / NOT ACCEPTED → Lead**, с четырьмя раздельными разделами. Self-check не является ACCEPT.
+
+Lead затем принимает, возвращает или останавливает каждый rr-001 отдельно. Даже после четырёх ACCEPT Stage 2 автоматически не открывается: требуется новое решение Owner.
+
+### 5. STOP и границы
+
+Конфликт authority/нормы, source/exposure defect, material old key, перенос соседней схемы, изменение принятого C/Q или rr-000 без решения, неполная C/Q disposition, смешение namespace или невозможность полного Output Contract → сохранить evidence и **STOP затронутой книги → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+Stage 2–4, Verification/MV/capability/P0, назначение оценщиков, R/S/NB/NM, preliminary groups, межкнижный синтез, NT-T, книжное закрытие и следующий корпусный пакет этим назначением не разрешены. L-RES остаётся OPEN.
+
+**Статус: STAGE 1 ×4 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 2 CLOSED. Ownership → Researcher: JAS → 1PET → 1JHN → HEB → четыре SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D231.**
 
