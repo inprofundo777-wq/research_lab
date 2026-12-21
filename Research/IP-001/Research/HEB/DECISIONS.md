@@ -148,3 +148,34 @@
 
 **Граница:** Stage 2 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
 
+---
+
+## HEB-D008 — Lead: полное назначение Researcher на Stage 2
+
+**21.12.2026 (Europe/Tallinn). STAGE 2 AUTHORIZED / ASSIGNED / NOT SUBMITTED.** Основание — Owner [IP-001-D234](../../DECISIONS.md#ip-001-d234--owner-разрешён-stage-2-wave-jas1pet1jhnheb), единое назначение Lead [IP-001-D235](../../DECISIONS.md#ip-001-d235--lead-полное-единое-назначение-researcher-на-stage-2-wave-jas1pet1jhnheb) и местный Stage 1 ACCEPT HEB-D007. Researcher v0.1 / Package C; bounded Repetition and Stable Evidence Mapping. Вторичная роль не активирована.
+
+### Pinned input и target
+
+- принятый Stage 1 input: [`rr-001_HEB_Primary_Observations.md`](./rr-001_HEB_Primary_Observations.md), commit `a90df7179a330dc993409d98e3b82bed52596050`, blob `e93d23d42ef5d29c9c67b7bc47d21d4b6abebe8c`;
+- обязательный вход: **34/34 U, 34/34 C, 22/22 Q**;
+- target: `Research/IP-001/Research/HEB/rr-002_HEB_Repetition_Stable_Evidence_Map.md`.
+
+### Stage 2 Output Contract
+
+1. До сравнения датировать local Lock и раскрыть уже завершённые rr-002 текущей волны и всю накопленную exposure. Собственный rr-001 — единственный предметный input.
+2. Сравнить U только внутри HEB, без заранее заданного набора глаголов, групп или межкнижного шаблона. Различать:
+   - **R** — доказанное существенное повторение;
+   - **S** — сильное единичное evidence;
+   - **NB** — адресное отрицательное/ограничивающее evidence;
+   - **NM** — материальное сходство, которое нельзя объединить.
+3. Каждая запись содержит локальный ID, русское название/функцию, входящие U/C/Q, loci/anchors и достаточный pinned text, аргумент связи или несведения, competing alternative и boundary/limitation.
+4. Дать полную матрицу **34 U → R/S/NB/NM/отдельная disposition → 34 C / 22 Q** с исходными Stage 1 judgments. Ни один U, C или Q не теряется.
+5. Не менять Stage 1 judgments ради повторов, не считать перекрывающиеся U независимыми occurrences автоматически и не выравнивать число records. Нулевая или малая численность R допустима; сила evidence не измеряется частотой.
+6. Длинный аргументативный блок, перекрывающиеся loci и повтор титула не считаются независимыми occurrences. Раздельно картировать once-for-all sacrifice, heavenly entry, current session/intercession/priesthood, future action, quoted speakers и subject/time/type boundaries; большой объём не сокращает матрицу.
+7. Все 22 Q сохраняются OPEN / NOT VERIFIED. Не проводить внешнюю Verification, не исправлять rr-001/rr-000/source и не добавлять loci/Q молча.
+8. Выполнить полный self-check и immutable readback, затем записать местный **D009 — Researcher: полный Stage 2 SUBMITTED / NOT ACCEPTED → Lead** с counts R/S/NB/NM, полным охватом U/C/Q, disclosure, corrections/new Q либо их отсутствием и STOP/его отсутствием.
+
+Конфликт authority/нормы, source/exposure defect, material old key, перенос соседней схемы, изменение judgments без решения, неполная U/C/Q matrix, смешение namespace или невозможность полного Output Contract → **STOP HEB → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+**Граница:** Stage 3–4, Verification/MV, preliminary groups, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
+
