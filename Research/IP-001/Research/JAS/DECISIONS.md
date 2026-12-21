@@ -124,3 +124,26 @@
 - STOP отсутствует; L-RES OPEN. Stage 2 не запускался.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+---
+
+## JAS-D007 — Lead: полный Stage 1 Иакова ACCEPT
+
+**21.12.2026 (Europe/Tallinn). STAGE 1 ACCEPT / STAGE 2 CLOSED.** Основание — JAS-D005, сдача JAS-D006 и пакетный handoff IP-001-D232. Research Project Lead v0.1 / Package C; самостоятельный Primary Observation Output Contract review.
+
+**Принятый immutable target:** [`rr-001_JAS_Primary_Observations.md`](./rr-001_JAS_Primary_Observations.md), commit `8af604d6edf611a788c6efc19bd7317bf6619950`, blob `ec080233dbec91609eaa12b871ce713e4a3a42c5`.
+
+Проверено:
+
+- полная disposition **8/8 C → 8 U**; C→U table и U sections взаимно полны, namespace локален;
+- judgments: **INCLUDE 0 / BORDERLINE 6 / CONTEXTUAL 2 / EXCLUDE 0**; table и unit-level judgments совпадают;
+- каждый U имеет обратную трассу к C/Q и exact pinned RST, subject/attribution, time, speech form, action/role/relation/result, judgment, confidence, alternative и limitation;
+- 11 процитированных стиховых строк дословно совпадают с pinned source;
+- **6/6 исходных Q** сохранены **OPEN / NOT VERIFIED** с происхождением, competing variants, impact и required resource;
+- Референты «Господь»/«Судия», action/relation, future event и пассивы не разрешены сверх evidence; шесть Q удерживают материальные зависимости.
+- corrections rr-000/source, новые loci/Q, R/S/NB/NM, preliminary groups, synthesis, книжный вывод и внешняя Verification отсутствуют; immutable readback подтверждён.
+
+**Решение Lead: ACCEPT Stage 1.** RETURN, STOP и PARTIAL STOP не применяются. Judgments остаются предварительными исследовательскими dispositions; ACCEPT не разрешает открытые Q и не является CTX/LANG/TEXT Verification. L-RES остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 2 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
