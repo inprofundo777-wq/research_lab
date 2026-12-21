@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** сверено 21.12.2026 по D231. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. Для JAS/1PET/1JHN/HEB Stage 0 принят; Owner D230 разрешил только Stage 1-wave, Lead D231 выдал полное единое назначение Researcher: 76 C и 52 OPEN Q входят в Primary Observation. Stage 2–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
+**Состояние:** сверено 21.12.2026 по D232. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. По JAS/1PET/1JHN/HEB Researcher полностью сдал Stage 1-wave: 76/76 C диспонированы в 76 U; judgments 10 INCLUDE / 37 BORDERLINE / 18 CONTEXTUAL / 11 EXCLUDE; 52/52 Q остаются OPEN / NOT VERIFIED; четыре immutable readback PASS. Четыре rr-001 SUBMITTED / NOT ACCEPTED и переданы Lead для самостоятельных review. Stage 2–4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -5194,4 +5194,31 @@ Lead затем принимает, возвращает или останавл
 Stage 2–4, Verification/MV/capability/P0, назначение оценщиков, R/S/NB/NM, preliminary groups, межкнижный синтез, NT-T, книжное закрытие и следующий корпусный пакет этим назначением не разрешены. L-RES остаётся OPEN.
 
 **Статус: STAGE 1 ×4 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 2 CLOSED. Ownership → Researcher: JAS → 1PET → 1JHN → HEB → четыре SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D231.**
+
+---
+
+## IP-001-D232 — Researcher: Stage 1-wave JAS/1PET/1JHN/HEB SUBMITTED / NOT ACCEPTED → Lead
+
+**21.12.2026 (Europe/Tallinn).** Полностью исполнено единое назначение IP-001-D231 в обязательном порядке **JAS → 1PET → 1JHN → HEB**. Для каждой книги создан самостоятельный rr-001, выполнены полная C→U disposition, обратная U→C/Q/evidence трасса, отдельный judgment set, полный immutable readback и местный D006. Self-check не является ACCEPT.
+
+| Книга | C → U | INCLUDE | BORDERLINE | CONTEXTUAL | EXCLUDE | OPEN Q | Immutable target | Местная сдача |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| JAS | 8/8 → 8 | 0 | 6 | 2 | 0 | 6/6 | [`rr-001_JAS_Primary_Observations.md`](./Research/JAS/rr-001_JAS_Primary_Observations.md), commit `8af604d6edf611a788c6efc19bd7317bf6619950`, blob `ec080233dbec91609eaa12b871ce713e4a3a42c5` | [JAS-D006](./Research/JAS/DECISIONS.md#jas-d006--researcher-полный-stage-1-submitted--not-accepted--lead) |
+| 1PET | 14/14 → 14 | 1 | 8 | 4 | 1 | 11/11 | [`rr-001_1PET_Primary_Observations.md`](./Research/1PET/rr-001_1PET_Primary_Observations.md), commit `c9ac046a3d9810b24b854c7307a36c35c3063f08`, blob `8272cf1d44233f5626cb63594df18039312a910d` | [1PET-D006](./Research/1PET/DECISIONS.md#1pet-d006--researcher-полный-stage-1-submitted--not-accepted--lead) |
+| 1JHN | 20/20 → 20 | 0 | 14 | 3 | 3 | 13/13 | [`rr-001_1JHN_Primary_Observations.md`](./Research/1JHN/rr-001_1JHN_Primary_Observations.md), commit `2c9eb039cf403f49096dc7d6484b8141d6f268cb`, blob `5aead5ced2cb0a459dfce50e89672ef8af650a93` | [1JHN-D006](./Research/1JHN/DECISIONS.md#1jhn-d006--researcher-полный-stage-1-submitted--not-accepted--lead) |
+| HEB | 34/34 → 34 | 9 | 9 | 9 | 7 | 22/22 | [`rr-001_HEB_Primary_Observations.md`](./Research/HEB/rr-001_HEB_Primary_Observations.md), commit `a90df7179a330dc993409d98e3b82bed52596050`, blob `e93d23d42ef5d29c9c67b7bc47d21d4b6abebe8c` | [HEB-D006](./Research/HEB/DECISIONS.md#heb-d006--researcher-полный-stage-1-submitted--not-accepted--lead) |
+| **Итого** | **76/76 → 76** | **10** | **37** | **18** | **11** | **52/52** | **4/4 полных immutable readback PASS** | **4/4 SUBMITTED / NOT ACCEPTED** |
+
+### Контроль границ и disclosure
+
+- Exposure раскрывалась перед каждым следующим корпусом; соседние rr-001, прежние книги и богословская знакомость не использовались как evidence, answer key или judgment-template.
+- Все 76 принятых C получили явную disposition; все U имеют обратную трассу к собственным C, Q и pinned RST.
+- Все 52 исходных Q сохранены **OPEN / NOT VERIFIED**; CTX/LANG/TEXT ресурсы не активировались.
+- Corrections rr-000/source, новые loci, новые Q и молчаливые изменения C/Q отсутствуют.
+- Не создавались R/S/NB/NM, preliminary groups, книжный или межкнижный вывод.
+- Для HEB отдельно сохранены once-for-all sacrifice, heavenly entry, current session/intercession/priesthood и future action.
+- STOP не возник. L-RES остаётся OPEN.
+- Stage 2 не запускался и автоматически не открывается.
+
+**Статус:** четыре rr-001 **SUBMITTED / NOT ACCEPTED**. **Ownership → Lead**: провести четыре самостоятельных Stage 1 review с решениями ACCEPT / RETURN / STOP. Даже после четырёх ACCEPT для Stage 2 требуется новое решение Owner.
 
