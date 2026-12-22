@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** сверено 22.12.2026 по D239. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. Для JAS/1PET/1JHN/HEB Stage 0–2 приняты; Owner D238 разрешил только Stage 3-wave, Lead D239 выдал полное единое назначение Researcher на предварительную внутрикнижную классификацию 43 records с полной трассой 76 U / 76 C / 52 OPEN Q. Stage 4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
+**Состояние:** сверено 22.12.2026 по D240. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. По JAS/1PET/1JHN/HEB Researcher полностью сдал Stage 3-wave: 43/43 Stage 2 records получили disposition в 14 preliminary groups и 29 отдельных strong/boundary/NM dispositions; 76/76 U, 76/76 C и 52/52 OPEN Q recoverable; четыре verification queues полны; четыре immutable readback PASS. Четыре rr-003 SUBMITTED / NOT ACCEPTED и переданы Lead для самостоятельных review. Stage 4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
@@ -5456,4 +5456,31 @@ Lead затем принимает, возвращает или останавл
 Stage 4, Verification/MV/capability/P0, назначение оценщиков, межкнижный synthesis, NT-T, книжное закрытие и следующий корпусный пакет этим назначением не разрешены. L-RES остаётся OPEN.
 
 **Статус: STAGE 3 ×4 ASSIGNED / RESEARCHER MAY BEGIN / STAGE 4 CLOSED. Ownership → Researcher: JAS → 1PET → 1JHN → HEB → четыре SUBMITTED / NOT ACCEPTED → Lead. Одна ссылка Researcher — настоящее D239.**
+
+---
+
+## IP-001-D240 — Researcher: Stage 3-wave JAS/1PET/1JHN/HEB SUBMITTED / NOT ACCEPTED → Lead
+
+**22.12.2026 (Europe/Tallinn).** Полностью исполнено единое назначение IP-001-D239 в обязательном порядке **JAS → 1PET → 1JHN → HEB**. Для каждой книги создан самостоятельный rr-003: все Stage 2 records получили явную disposition, созданы только внутрикнижные preliminary groups, отдельные strong/boundary/NM dispositions, полная record→U→C→loci/evidence trace и адресная future verification queue. Выполнены immutable readbacks и записаны местные D012. Self-check не является ACCEPT.
+
+| Книга | Stage 2 records | Preliminary groups | Separate dispositions | U / C / OPEN Q | Immutable target | Местная сдача |
+|---|---:|---:|---:|---:|---|---|
+| JAS | 5/5 | 2 | 3 | 8 / 8 / 6 | [`rr-003_JAS_Preliminary_Research_Groups.md`](./Research/JAS/rr-003_JAS_Preliminary_Research_Groups.md), commit `eceadd6c1896c12d35d18b71bc1886606d3a6f92`, blob `98756cf578b1dd4f8efb1dbd325cbd073d162a65` | [JAS-D012](./Research/JAS/DECISIONS.md#jas-d012--researcher-полный-stage-3-submitted--not-accepted--lead) |
+| 1PET | 7/7 | 3 | 4 | 14 / 14 / 11 | [`rr-003_1PET_Preliminary_Research_Groups.md`](./Research/1PET/rr-003_1PET_Preliminary_Research_Groups.md), commit `ee39d13caf5993a877132f2dfbc5a4e04b30f02e`, blob `1a2cbaf630091920fb03db0157faf17c40d04598` | [1PET-D012](./Research/1PET/DECISIONS.md#1pet-d012--researcher-полный-stage-3-submitted--not-accepted--lead) |
+| 1JHN | 13/13 | 5 | 8 | 20 / 20 / 13 | [`rr-003_1JHN_Preliminary_Research_Groups.md`](./Research/1JHN/rr-003_1JHN_Preliminary_Research_Groups.md), commit `8fd5ab21b54f7c06e181422abdac000055f6b63b`, blob `074e7455a4a34b554b097513c08e35c0ea2bd966` | [1JHN-D012](./Research/1JHN/DECISIONS.md#1jhn-d012--researcher-полный-stage-3-submitted--not-accepted--lead) |
+| HEB | 18/18 | 4 | 14 | 34 / 34 / 22 | [`rr-003_HEB_Preliminary_Research_Groups.md`](./Research/HEB/rr-003_HEB_Preliminary_Research_Groups.md), commit `bb5487398fb05148b7a9ffba5d9176b8e78c1182`, blob `b77e39cc11fd13522bf378fbcc2a400e34736a9a` | [HEB-D012](./Research/HEB/DECISIONS.md#heb-d012--researcher-полный-stage-3-submitted--not-accepted--lead) |
+| **Итого** | **43/43** | **14** | **29** | **76 / 76 / 52** | **4/4 полных immutable readback PASS** | **4/4 SUBMITTED / NOT ACCEPTED** |
+
+### Контроль границ и disclosure
+
+- Classification выполнена только внутри каждой книги; соседние rr-003 и прежние книги не использовались как evidence или group-template.
+- Все 43 Stage 2 records получили явную group/separate/limiting disposition; ни один record не потерян.
+- Полная recoverability records→U→C→loci/pinned evidence сохранена для 76 U и 76 C.
+- Все 52 Q включены в адресные future verification queues с priority, disputed decision, alternatives, impact, required resource и допустимым unresolved outcome; все остаются **OPEN / NOT VERIFIED**.
+- Stage 1 judgments и Stage 2 records не изменялись; дублирование не считалось новым occurrence.
+- Corrections rr-000/rr-001/rr-002/source, новые loci/Q и межкнижная classification отсутствуют.
+- Stage 4, Verification/MV, назначение оценщиков и книжное закрытие не запускались.
+- STOP не возник. L-RES остаётся OPEN.
+
+**Статус:** четыре rr-003 **SUBMITTED / NOT ACCEPTED**. **Ownership → Lead**: провести четыре самостоятельных Stage 3 review с решениями ACCEPT / RETURN / STOP. После четырёх ACCEPT Lead может создать четыре immutable Stage 0–3 snapshots/semantic passports и единый package handoff Owner по принятому Installation; это не открывает Stage 4 или Verification.
 
