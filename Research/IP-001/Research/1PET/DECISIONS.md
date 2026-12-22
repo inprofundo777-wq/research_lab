@@ -193,3 +193,25 @@
 - STOP отсутствует; L-RES OPEN. Stage 3 не запускался.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+---
+
+## 1PET-D010 — Lead: полный Stage 2 1 Петра ACCEPT
+
+**22.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 CLOSED.** Основание — 1PET-D008, сдача 1PET-D009 и пакетный handoff IP-001-D236. Research Project Lead v0.1 / Package C; самостоятельный Repetition and Stable Evidence Output Contract review.
+
+**Принятый immutable target:** [`rr-002_1PET_Repetition_Stable_Evidence_Map.md`](./rr-002_1PET_Repetition_Stable_Evidence_Map.md), commit `688f97613002513cf23cee2ef25f6fbf940bef3f`, blob `692ca141b1f6b55da0b3569d1f37d9ba72cc2324`.
+
+Проверено:
+
+- полный охват **14/14 U, 14/14 C и 11/11 Q OPEN / NOT VERIFIED** через U→record→C/Q matrix;
+- records: **R 1 / S 2 / NB 2 / NM 2**, всего 7; все records имеют U/C/Q, loci/anchors, pinned text, аргумент, competing alternative и boundary/limitation;
+- исходные Stage 1 judgments сохранены во всех matrix rows без изменений;
+- 28 процитированных стиховых строк дословно совпадают с pinned source;
+- R земных страданий не превращён в поствознесенское действие; appearance/glory, Spirit, ascent/session и current role boundaries сохранены; 2PET не использован как repeat-key.
+- соседние корпуса не стали repeat-key; corrections rr-000/rr-001/source, новые loci/Q, preliminary groups, synthesis и внешняя Verification отсутствуют; immutable readback подтверждён.
+
+**Решение Lead: ACCEPT Stage 2.** RETURN, STOP и PARTIAL STOP не применяются. Records остаются предварительной внутрикнижной evidence map; ACCEPT не разрешает Q и не является CTX/LANG/TEXT Verification. L-RES остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 3 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
