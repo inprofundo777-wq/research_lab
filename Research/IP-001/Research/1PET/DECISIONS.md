@@ -243,3 +243,19 @@
 
 **Граница:** Stage 4, Verification/MV, capability/P0, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
 
+---
+
+## 1PET-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**22.12.2026 (Europe/Tallinn).** Исполнено 1PET-D011 / IP-001-D239.  
+**Target:** [`rr-003_1PET_Preliminary_Research_Groups.md`](./rr-003_1PET_Preliminary_Research_Groups.md), commit `ee39d13caf5993a877132f2dfbc5a4e04b30f02e`, blob `1a2cbaf630091920fb03db0157faf17c40d04598`.
+
+- Stage 2 records: **7/7** получили disposition.
+- Preliminary groups: **3**; separate strong/boundary/NM dispositions: **4**.
+- Trace: **14/14 U; 14/14 C; 11/11 Q** recoverable.
+- Future verification queue: **11/11 Q OPEN / NOT VERIFIED**.
+- Immutable readback PASS; строковое равенство подтверждено.
+- JAS rr-003 exposure раскрыта; corrections, новые loci/Q и межкнижная classification отсутствуют.
+- STOP отсутствует; L-RES OPEN. Stage 4 и Verification не запускались.
+
+**Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
