@@ -245,3 +245,20 @@
 
 **Граница:** Stage 4, Verification/MV, capability/P0, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
 
+---
+
+## HEB-D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead
+
+**22.12.2026 (Europe/Tallinn).** Исполнено HEB-D011 / IP-001-D239.  
+**Target:** [`rr-003_HEB_Preliminary_Research_Groups.md`](./rr-003_HEB_Preliminary_Research_Groups.md), commit `bb5487398fb05148b7a9ffba5d9176b8e78c1182`, blob `b77e39cc11fd13522bf378fbcc2a400e34736a9a`.
+
+- Stage 2 records: **18/18** получили disposition.
+- Preliminary groups: **4**; separate strong/boundary/NM dispositions: **14**.
+- Trace: **34/34 U; 34/34 C; 22/22 Q** recoverable.
+- Future verification queue: **22/22 Q OPEN / NOT VERIFIED**.
+- Immutable readback PASS; строковое равенство подтверждено.
+- JAS/1PET/1JHN rr-003 exposure раскрыта; priestly help, heavenly ministry, once-for-all sacrifice, session, entry и future action сохранены раздельно.
+- Corrections, новые loci/Q и межкнижная classification отсутствуют.
+- STOP отсутствует; L-RES OPEN. Stage 4 и Verification не запускались.
+
+**Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
