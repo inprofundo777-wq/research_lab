@@ -215,3 +215,31 @@
 
 **Граница:** Stage 3 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
 
+---
+
+## 1JHN-D011 — Lead: полное назначение Researcher на Stage 3
+
+**22.12.2026 (Europe/Tallinn). STAGE 3 AUTHORIZED / ASSIGNED / NOT SUBMITTED.** Основание — Owner [IP-001-D238](../../DECISIONS.md#ip-001-d238--owner-разрешён-stage-3-wave-jas1pet1jhnheb), единое назначение Lead [IP-001-D239](../../DECISIONS.md#ip-001-d239--lead-полное-единое-назначение-researcher-на-stage-3-wave-jas1pet1jhnheb) и местный Stage 2 ACCEPT 1JHN-D010. Researcher v0.1 / Package C; bounded Preliminary Research Classification. Вторичная роль не активирована.
+
+### Pinned input и target
+
+- принятый Stage 2 input: [`rr-002_1JHN_Repetition_Stable_Evidence_Map.md`](./rr-002_1JHN_Repetition_Stable_Evidence_Map.md), commit `52beaf9ca68803fc24caf5e0c5d34fe480d05660`, blob `8cbf025520551fd4bedb06dcca1cff59ad253efa`;
+- обязательный вход: **13 records: R 1 / S 5 / NB 4 / NM 3; 20 U / 20 C / 13 Q**;
+- target: `Research/IP-001/Research/1JHN/rr-003_1JHN_Preliminary_Research_Groups.md`.
+
+### Stage 3 Output Contract
+
+1. До классификации датировать local Lock и раскрыть уже завершённые rr-003 текущей волны и всю накопленную exposure. Собственный rr-002 — единственный предметный input.
+2. Создать только внутрикнижные `1JHN-G001…`, каждый со статусом **PRELIMINARY / NOT VERIFIED**. Число групп не предрешать; отсутствие допустимой группы не исправлять ради симметрии.
+3. Для каждой группы дать: русское название; operational definition; inclusion/exclusion; входящие records→U→C→loci→pinned evidence; similarities/differences; subject, time, speech/genre form и action/role/relation/result; competing explanation; влияние NB/NM/Q; пределы и unknown.
+4. Дать явную disposition всех 13 Stage 2 records. Record может войти в группу, остаться отдельным strong/boundary/NM disposition или участвовать как ограничивающий evidence, но не исчезает и не дублируется как независимое occurrence без основания.
+5. Сохранить исходные Stage 1 judgments и полную recoverability **20 U / 20 C / 13 Q**. Все Q остаются OPEN / NOT VERIFIED.
+6. Создать адресную future verification queue для всех 13 Q: priority, disputed decision, competing alternatives, potential impact, required CTX/LANG/TEXT competence/resource и допустимый исход unresolved.
+7. Не объединять pronoun, abiding, anointing, life, witness, prayer и appearance без общей субъектно-временной конфигурации. R001 земного явления сохраняет EXCLUDE boundary; Gospel/2JHN/3JHN не являются classification key.
+8. Не создавать межкнижные группы, synthesis, NT-T, Stage 4 или formal book conclusion. Не исправлять rr-002/rr-001/rr-000/source и не добавлять loci/Q молча.
+9. Выполнить полный self-check и immutable readback, затем записать местный **D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с group/boundary counts, полной disposition records/U/C/Q, queue, readback, disclosure, corrections/new Q либо их отсутствием и STOP/его отсутствием.
+
+Конфликт authority/нормы, source/exposure defect, material old key, перенос соседней классификации, изменение judgments/records без решения, неполная disposition или queue, смешение namespace либо невозможность полного Output Contract → **STOP 1JHN → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+**Граница:** Stage 4, Verification/MV, capability/P0, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
+
