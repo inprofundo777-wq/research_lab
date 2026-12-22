@@ -217,3 +217,31 @@
 
 **Граница:** Stage 3 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
 
+---
+
+## HEB-D011 — Lead: полное назначение Researcher на Stage 3
+
+**22.12.2026 (Europe/Tallinn). STAGE 3 AUTHORIZED / ASSIGNED / NOT SUBMITTED.** Основание — Owner [IP-001-D238](../../DECISIONS.md#ip-001-d238--owner-разрешён-stage-3-wave-jas1pet1jhnheb), единое назначение Lead [IP-001-D239](../../DECISIONS.md#ip-001-d239--lead-полное-единое-назначение-researcher-на-stage-3-wave-jas1pet1jhnheb) и местный Stage 2 ACCEPT HEB-D010. Researcher v0.1 / Package C; bounded Preliminary Research Classification. Вторичная роль не активирована.
+
+### Pinned input и target
+
+- принятый Stage 2 input: [`rr-002_HEB_Repetition_Stable_Evidence_Map.md`](./rr-002_HEB_Repetition_Stable_Evidence_Map.md), commit `d251cc8ccae07735df625a91014eb0d2d09ce389`, blob `9bc6376b6432386b50bbe08738083d3250f2cc6f`;
+- обязательный вход: **18 records: R 4 / S 8 / NB 5 / NM 1; 34 U / 34 C / 22 Q**;
+- target: `Research/IP-001/Research/HEB/rr-003_HEB_Preliminary_Research_Groups.md`.
+
+### Stage 3 Output Contract
+
+1. До классификации датировать local Lock и раскрыть уже завершённые rr-003 текущей волны и всю накопленную exposure. Собственный rr-002 — единственный предметный input.
+2. Создать только внутрикнижные `HEB-G001…`, каждый со статусом **PRELIMINARY / NOT VERIFIED**. Число групп не предрешать; отсутствие допустимой группы не исправлять ради симметрии.
+3. Для каждой группы дать: русское название; operational definition; inclusion/exclusion; входящие records→U→C→loci→pinned evidence; similarities/differences; subject, time, speech/genre form и action/role/relation/result; competing explanation; влияние NB/NM/Q; пределы и unknown.
+4. Дать явную disposition всех 18 Stage 2 records. Record может войти в группу, остаться отдельным strong/boundary/NM disposition или участвовать как ограничивающий evidence, но не исчезает и не дублируется как независимое occurrence без основания.
+5. Сохранить исходные Stage 1 judgments и полную recoverability **34 U / 34 C / 22 Q**. Все Q остаются OPEN / NOT VERIFIED.
+6. Создать адресную future verification queue для всех 22 Q: priority, disputed decision, competing alternatives, potential impact, required CTX/LANG/TEXT competence/resource и допустимый исход unresolved.
+7. Priestly help/intercession, heavenly ministry, once-for-all sacrifice, session/expectation и future action не сливать в одну широкую priesthood group. Quoted speakers, unique loci, NB/NM и overlapping argument blocks получают самостоятельную disposition; большой объём не сокращает queue.
+8. Не создавать межкнижные группы, synthesis, NT-T, Stage 4 или formal book conclusion. Не исправлять rr-002/rr-001/rr-000/source и не добавлять loci/Q молча.
+9. Выполнить полный self-check и immutable readback, затем записать местный **D012 — Researcher: полный Stage 3 SUBMITTED / NOT ACCEPTED → Lead** с group/boundary counts, полной disposition records/U/C/Q, queue, readback, disclosure, corrections/new Q либо их отсутствием и STOP/его отсутствием.
+
+Конфликт authority/нормы, source/exposure defect, material old key, перенос соседней классификации, изменение judgments/records без решения, неполная disposition или queue, смешение namespace либо невозможность полного Output Contract → **STOP HEB → Lead**. Researcher самостоятельно PARTIAL STOP не объявляет.
+
+**Граница:** Stage 4, Verification/MV, capability/P0, назначение оценщиков, межкнижный synthesis, NT-T и книжное закрытие не разрешены. L-RES остаётся OPEN. **Ownership → Researcher → Lead.**
+
