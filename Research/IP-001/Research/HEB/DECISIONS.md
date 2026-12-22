@@ -195,3 +195,25 @@
 - STOP отсутствует; L-RES OPEN. Stage 3 не запускался.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+---
+
+## HEB-D010 — Lead: полный Stage 2 Евреям ACCEPT
+
+**22.12.2026 (Europe/Tallinn). STAGE 2 ACCEPT / STAGE 3 CLOSED.** Основание — HEB-D008, сдача HEB-D009 и пакетный handoff IP-001-D236. Research Project Lead v0.1 / Package C; самостоятельный Repetition and Stable Evidence Output Contract review.
+
+**Принятый immutable target:** [`rr-002_HEB_Repetition_Stable_Evidence_Map.md`](./rr-002_HEB_Repetition_Stable_Evidence_Map.md), commit `d251cc8ccae07735df625a91014eb0d2d09ce389`, blob `9bc6376b6432386b50bbe08738083d3250f2cc6f`.
+
+Проверено:
+
+- полный охват **34/34 U, 34/34 C и 22/22 Q OPEN / NOT VERIFIED** через U→record→C/Q matrix;
+- records: **R 4 / S 8 / NB 5 / NM 1**, всего 18; все records имеют U/C/Q, loci/anchors, pinned text, аргумент, competing alternative и boundary/limitation;
+- исходные Stage 1 judgments сохранены во всех matrix rows без изменений;
+- 72 процитированных стиховых строк дословно совпадают с pinned source;
+- Priestly help/intercession, heavenly ministry, once-for-all sacrifice и session/expectation сформированы как разные patterns; quoted speakers, temporal boundaries, unique loci и unsolved mediation/future similarities сохранены отдельно.
+- соседние корпуса не стали repeat-key; corrections rr-000/rr-001/source, новые loci/Q, preliminary groups, synthesis и внешняя Verification отсутствуют; immutable readback подтверждён.
+
+**Решение Lead: ACCEPT Stage 2.** RETURN, STOP и PARTIAL STOP не применяются. Records остаются предварительной внутрикнижной evidence map; ACCEPT не разрешает Q и не является CTX/LANG/TEXT Verification. L-RES остаётся OPEN; книга NOT VERIFIED / NOT CLOSED.
+
+**Граница:** Stage 3 настоящим решением не открыт. Ownership → project Lead для пакетной фиксации → Owner.
+
