@@ -5579,3 +5579,19 @@ Stage 4, Verification и межкнижный синтез не запускал
 **Продукт и gate:** один проверяемый brief с сравнением последствий двух маршрутов, точной рекомендацией Lead и проектом одного Owner decision. Director сверяет совместимость полномочий, при необходимости организует независимый focused re-check D127, затем передаёт Owner материальную развилку. Подготовка brief не утверждает 22-книжную поправку, не открывает MRK/другую книгу, Researcher, readiness, Stage 0–4, Verification или synthesis. Новая Installation и её аудит — только по выбранному Owner маршруту; материальная поправка нормы не наследует старый audit PASS.
 
 **Ownership → Lead для brief → Director compatibility/аудит границы при необходимости → Owner для выбора.** Одна ссылка Lead — настоящее D245.
+
+
+## IP-001-D246 — Lead: brief следующего пакета и границы корпуса передан Director
+
+**23.12.2026 (Europe/Tallinn). DECISION BRIEF COMPLETE / NO NEW RESEARCH AUTHORITY.** Во исполнение D245 прочитаны D127, действующие Protocol v0.2 и R1/A §12, D244, четыре принятых паспорта JAS/1PET/1JHN/HEB и актуальная карта. Создан [единый проверяемый brief](./Planning/IP-001-Next-Package-and-Corpus-Boundary-Decision-Brief-v0.1.md): commit `6870b8ac3dab749341b4033c040f8ffd12f19a88`, blob `9ef3713034423bdd30c61c571f725a78ebaeabf0`.
+
+Brief строго различает два маршрута:
+
+1. **Ограниченный проход 22 книг:** D127 остаётся PROPOSED / NOT IN FORCE; перед активацией требуется focused independent re-check границы, счёта 22/27, совместимости Protocol/карты/Output Contract и сохранности принятых C/U/Q. Даже после активации остаются OPEN Q, L-RES, Verification, Stage 4 и synthesis; возможная resource-readiness поздней Verification требует отдельного Owner gate.
+2. **Действующий проход 27 книг:** оставшиеся MAT/MRK/LUK/JHN/REV составляют 111 глав / 4183 стиха и не образуют допустимую прежнюю wave ×4. Резервный следующий пакет — **MRK-only Installation** (16 глав / 678 стихов), затем независимый Installation Audit и отдельные местные решения. REV отделён специальным договором голосов, видений, времени и символического языка.
+
+**Рекомендация Lead:** выбрать направление 22-книжного прохода, но сначала разрешить независимый focused re-check D127; не вводить D127 в силу без его результата и последующего точного решения Owner. Если Owner сохраняет 27 книг — подготовить MRK-only Installation Package, без автоматического запуска Researcher/readiness/Stage 0.
+
+В brief включён проект одного решения Owner. Никакая новая книга, Installation, Researcher, readiness, Stage 0–4, Verification или synthesis настоящей записью не открыты; прежний Audit PASS не перенесён на изменённую норму.
+
+**Ownership → Director** для compatibility check и, при необходимости, назначения focused independent re-check → Owner для выбора маршрута.
