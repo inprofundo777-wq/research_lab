@@ -281,3 +281,15 @@
 RETURN и STOP не требуются. **L-RES остаётся OPEN. Статус материала: PRELIMINARY / NOT VERIFIED.**
 
 Следующее действие: закрепить immutable Stage 0–3 snapshot и смысловой паспорт 1JHN.
+
+
+## 1JHN-D014 — Lead: immutable Stage 0–3 snapshot и смысловой паспорт закреплены
+
+**Дата:** 2026-12-23  
+**Основание:** 1JHN-D013 и IP-001-D241.
+
+Создан [1JHN Stage 0–3 Snapshot and Semantic Passport](./1JHN_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md): commit `28a508b2d6a14e78b7d1d6b4245c544e6f1312df`, blob `8205b1c7c8bf96126964f36fd66fca89373e5537`.
+
+Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
+
+**Ownership → Lead** для общего package handoff Owner.
