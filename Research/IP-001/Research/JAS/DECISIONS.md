@@ -259,3 +259,25 @@
 - STOP отсутствует; L-RES OPEN. Stage 4 и Verification не запускались.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+
+## JAS-D013 — Lead: Stage 3 ACCEPT
+
+**Дата:** 2026-12-23  
+**Роль:** Research Project Lead v0.1  
+**Основание:** IP-001-D240 и immutable rr-003 commit `eceadd6c1896c12d35d18b71bc1886606d3a6f92`, blob `98756cf578b1dd4f8efb1dbd325cbd073d162a65`.
+
+Проведён самостоятельный Stage 3 review JAS. Проверены полнота disposition всех Stage 2 records, внутренняя связность preliminary groups, recoverability U/C/Q, сохранение альтернатив и ограничений, полнота future verification queue и границы текущего этапа.
+
+**Решение: ACCEPT.**
+
+- Stage 2 records: **5/5** получили явную disposition.
+- Приняты как предварительные: **2 group(s)** и **3 separate disposition(s)**; всего **5**.
+- Trace: **8/8 U; 8/8 C; 6/6 Q**.
+- Future verification queue: **6/6 OPEN** — **5 HIGH, 1 MEDIUM**.
+- Readback, ограничения, competing explanations и negative evidence сохранены; неподтверждённое не повышено до VERIFIED.
+- Новые loci/Q, corrections, межкнижный синтез, Stage 4 и Verification не выполнялись.
+
+RETURN и STOP не требуются. **L-RES остаётся OPEN. Статус материала: PRELIMINARY / NOT VERIFIED.**
+
+Следующее действие: закрепить immutable Stage 0–3 snapshot и смысловой паспорт JAS.
