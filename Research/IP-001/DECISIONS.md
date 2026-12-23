@@ -5522,3 +5522,26 @@ RETURN и STOP не требуются. Все 52 Q остаются **OPEN / NO
 Все четыре readback PASS. Паспорта фиксируют принятую цепь Stage 0–3, но не превращают preliminary material в VERIFIED: **52/52 Q OPEN, L-RES OPEN, Stage 4 и Verification не активированы.**
 
 Следующее действие: оформить единый package handoff Owner.
+
+
+## IP-001-D243 — Lead: полная сдача Stage 0–3 package JAS/1PET/1JHN/HEB → Owner
+
+**Дата:** 2026-12-23  
+**Роль:** Research Project Lead v0.1  
+**Основание:** IP-001-D240–D242.
+
+Создан [единый package handoff JAS/1PET/1JHN/HEB](./Reports/IP-001-JAS-1PET-1JHN-HEB-Stage0-3-Package-Handoff-2026-12-23.md): commit `21c041e4a728b72ad2299e2b46886f56e8f81838`, blob `20d7735deb6e48bb20d78b43cdfedc5c53606726`.
+
+Итог пакета:
+
+- полный source: **28/28 глав, 621 стих**;
+- Stage 0: **76 C, 52 Q**;
+- Stage 1: **76 U**;
+- Stage 2: **43 records**;
+- Stage 3: **14 preliminary groups + 29 separate dispositions**;
+- четыре самостоятельных **ACCEPT** и четыре immutable semantic passports;
+- verification queue: **52/52 OPEN — 39 HIGH, 13 MEDIUM**.
+
+Stage 4, Verification и межкнижный синтез не запускались. L-RES остаётся OPEN. Материал сохраняет статус **PRELIMINARY / NOT VERIFIED**.
+
+**Решение:** Stage 3-wave и полный Stage 0–3 package JAS/1PET/1JHN/HEB сданы. **Ownership → Owner** для принятия пакета и определения следующего маршрута.
