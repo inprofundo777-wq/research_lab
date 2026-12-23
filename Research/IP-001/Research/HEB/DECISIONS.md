@@ -262,3 +262,25 @@
 - STOP отсутствует; L-RES OPEN. Stage 4 и Verification не запускались.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+
+## HEB-D013 — Lead: Stage 3 ACCEPT
+
+**Дата:** 2026-12-23  
+**Роль:** Research Project Lead v0.1  
+**Основание:** IP-001-D240 и immutable rr-003 commit `bb5487398fb05148b7a9ffba5d9176b8e78c1182`, blob `b77e39cc11fd13522bf378fbcc2a400e34736a9a`.
+
+Проведён самостоятельный Stage 3 review HEB. Проверены полнота disposition всех Stage 2 records, внутренняя связность preliminary groups, recoverability U/C/Q, сохранение альтернатив и ограничений, полнота future verification queue и границы текущего этапа.
+
+**Решение: ACCEPT.**
+
+- Stage 2 records: **18/18** получили явную disposition.
+- Приняты как предварительные: **4 group(s)** и **14 separate disposition(s)**; всего **18**.
+- Trace: **34/34 U; 34/34 C; 22/22 Q**.
+- Future verification queue: **22/22 OPEN** — **16 HIGH, 6 MEDIUM**.
+- Readback, ограничения, competing explanations и negative evidence сохранены; неподтверждённое не повышено до VERIFIED.
+- Новые loci/Q, corrections, межкнижный синтез, Stage 4 и Verification не выполнялись.
+
+RETURN и STOP не требуются. **L-RES остаётся OPEN. Статус материала: PRELIMINARY / NOT VERIFIED.**
+
+Следующее действие: закрепить immutable Stage 0–3 snapshot и смысловой паспорт HEB.
