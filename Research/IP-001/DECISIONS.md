@@ -5505,3 +5505,20 @@ Lead провёл четыре раздельных Stage 3 review. Для ка�
 RETURN и STOP не требуются. Все 52 Q остаются **OPEN / NOT VERIFIED**; L-RES остаётся OPEN. Stage 4, Verification и межкнижный синтез не запускались.
 
 **Решение:** Stage 3-wave JAS/1PET/1JHN/HEB принят полностью. Lead переходит к закреплению четырёх immutable Stage 0–3 snapshots и смысловых паспортов.
+
+
+## IP-001-D242 — Lead: четыре immutable Stage 0–3 snapshots и смысловых паспорта закреплены
+
+**Дата:** 2026-12-23  
+**Основание:** IP-001-D241; локальные решения JAS-D014, 1PET-D014, 1JHN-D014, HEB-D014.
+
+| Книга | Snapshot / semantic passport | Commit | Blob |
+|---|---|---|---|
+| JAS | [JAS passport](./Research/JAS/JAS_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md) | `fcae229df5fbb08a56a97f095b7a176793a3472a` | `3cb30dcccb7bc69a985e6548dae82e00e8718934` |
+| 1PET | [1PET passport](./Research/1PET/1PET_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md) | `f225cbec84f5566928f946638179ecb8508cb761` | `f7675c37f6e5972570a9f69c9a066d20b1f010b3` |
+| 1JHN | [1JHN passport](./Research/1JHN/1JHN_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md) | `28a508b2d6a14e78b7d1d6b4245c544e6f1312df` | `8205b1c7c8bf96126964f36fd66fca89373e5537` |
+| HEB | [HEB passport](./Research/HEB/HEB_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md) | `326bc9cc8261dcae5988ee0938eb7376fc0d4da3` | `44eacf670052428668628d5702078a3bb163f831` |
+
+Все четыре readback PASS. Паспорта фиксируют принятую цепь Stage 0–3, но не превращают preliminary material в VERIFIED: **52/52 Q OPEN, L-RES OPEN, Stage 4 и Verification не активированы.**
+
+Следующее действие: оформить единый package handoff Owner.
