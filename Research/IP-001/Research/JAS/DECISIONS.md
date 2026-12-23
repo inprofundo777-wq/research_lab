@@ -281,3 +281,15 @@
 RETURN и STOP не требуются. **L-RES остаётся OPEN. Статус материала: PRELIMINARY / NOT VERIFIED.**
 
 Следующее действие: закрепить immutable Stage 0–3 snapshot и смысловой паспорт JAS.
+
+
+## JAS-D014 — Lead: immutable Stage 0–3 snapshot и смысловой паспорт закреплены
+
+**Дата:** 2026-12-23  
+**Основание:** JAS-D013 и IP-001-D241.
+
+Создан [JAS Stage 0–3 Snapshot and Semantic Passport](./JAS_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md): commit `fcae229df5fbb08a56a97f095b7a176793a3472a`, blob `3cb30dcccb7bc69a985e6548dae82e00e8718934`.
+
+Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
+
+**Ownership → Lead** для общего package handoff Owner.
