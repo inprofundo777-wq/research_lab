@@ -1,7 +1,7 @@
 # IP-001 — журнал решений проекта
 
 **Исследовательский вопрос:** какие действия Новый Завет непосредственно приписывает воскресшему Иисусу Христу после Его Вознесения?  
-**Состояние:** сверено 22.12.2026 по D240. 18 книг имеют принятые предварительные Stage 0–3 и рабочие паузы. По JAS/1PET/1JHN/HEB Researcher полностью сдал Stage 3-wave: 43/43 Stage 2 records получили disposition в 14 preliminary groups и 29 отдельных strong/boundary/NM dispositions; 76/76 U, 76/76 C и 52/52 OPEN Q recoverable; четыре verification queues полны; четыре immutable readback PASS. Четыре rr-003 SUBMITTED / NOT ACCEPTED и переданы Lead для самостоятельных review. Stage 4, Verification/MV, межкнижный синтез и книжное закрытие не разрешены; L-RES OPEN; D127 PROPOSED / NOT IN FORCE. Это навигационная синхронизация, не новое исследовательское решение; все записи ниже сохранены.
+**Состояние:** сверено 23.12.2026 по D244–D245. Owner принял пакет JAS/1PET/1JHN/HEB до Stage 3 и поставил четыре книги на паузу. 22/27 книг имеют предварительные Stage 0–3 ACCEPT; ни одна не VERIFIED/CLOSED. 52/52 Q нового пакета OPEN / NOT VERIFIED; L-RES OPEN. Следующий адресат Lead по D245 для brief о D127 и следующем установочном пакете; D127 PROPOSED / NOT IN FORCE, новая книга, Stage 4, Verification/MV и synthesis не активированы. Это навигационная сводка; все решения ниже сохранены.
 **Навигация:** [паспорт проекта](./README.md) · [Деяния](./Research/ACTS/README.md) · [журнал этапов Деяний](./Research/ACTS/DECISIONS.md)
 
 ## Исторические решения до перехода
