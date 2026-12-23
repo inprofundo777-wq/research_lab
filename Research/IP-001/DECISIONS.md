@@ -5484,3 +5484,24 @@ Stage 4, Verification/MV/capability/P0, назначение оценщиков,
 
 **Статус:** четыре rr-003 **SUBMITTED / NOT ACCEPTED**. **Ownership → Lead**: провести четыре самостоятельных Stage 3 review с решениями ACCEPT / RETURN / STOP. После четырёх ACCEPT Lead может создать четыре immutable Stage 0–3 snapshots/semantic passports и единый package handoff Owner по принятому Installation; это не открывает Stage 4 или Verification.
 
+
+
+## IP-001-D241 — Lead: четыре самостоятельных Stage 3 ACCEPT
+
+**Дата:** 2026-12-23  
+**Роль:** Research Project Lead v0.1  
+**Основание:** IP-001-D240; отдельные локальные review JAS-D013, 1PET-D013, 1JHN-D013, HEB-D013.
+
+Lead провёл четыре раздельных Stage 3 review. Для каждой книги подтверждены полная disposition Stage 2 records, recoverability U/C/Q, содержательная связность предварительных групп, сохранение альтернатив, ограничений и negative evidence, полнота verification queue и отсутствие выхода за Stage 3.
+
+| Книга | Решение | Records | Preliminary groups | Separate dispositions | Trace U/C/Q | Q queue |
+|---|---|---:|---:|---:|---:|---:|
+| JAS | **ACCEPT** | 5/5 | 2 | 3 | 8/8/6 | 5 HIGH; 1 MEDIUM |
+| 1PET | **ACCEPT** | 7/7 | 3 | 4 | 14/14/11 | 9 HIGH; 2 MEDIUM |
+| 1JHN | **ACCEPT** | 13/13 | 5 | 8 | 20/20/13 | 9 HIGH; 4 MEDIUM |
+| HEB | **ACCEPT** | 18/18 | 4 | 14 | 34/34/22 | 16 HIGH; 6 MEDIUM |
+| **Итого** | **4 ACCEPT** | **43/43** | **14** | **29** | **76/76/52** | **39 HIGH; 13 MEDIUM** |
+
+RETURN и STOP не требуются. Все 52 Q остаются **OPEN / NOT VERIFIED**; L-RES остаётся OPEN. Stage 4, Verification и межкнижный синтез не запускались.
+
+**Решение:** Stage 3-wave JAS/1PET/1JHN/HEB принят полностью. Lead переходит к закреплению четырёх immutable Stage 0–3 snapshots и смысловых паспортов.
