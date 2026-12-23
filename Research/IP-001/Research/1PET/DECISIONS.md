@@ -259,3 +259,25 @@
 - STOP отсутствует; L-RES OPEN. Stage 4 и Verification не запускались.
 
 **Статус:** SUBMITTED / NOT ACCEPTED. **Ownership → Lead** для отдельного ACCEPT / RETURN / STOP.
+
+
+## 1PET-D013 — Lead: Stage 3 ACCEPT
+
+**Дата:** 2026-12-23  
+**Роль:** Research Project Lead v0.1  
+**Основание:** IP-001-D240 и immutable rr-003 commit `ee39d13caf5993a877132f2dfbc5a4e04b30f02e`, blob `1a2cbaf630091920fb03db0157faf17c40d04598`.
+
+Проведён самостоятельный Stage 3 review 1PET. Проверены полнота disposition всех Stage 2 records, внутренняя связность preliminary groups, recoverability U/C/Q, сохранение альтернатив и ограничений, полнота future verification queue и границы текущего этапа.
+
+**Решение: ACCEPT.**
+
+- Stage 2 records: **7/7** получили явную disposition.
+- Приняты как предварительные: **3 group(s)** и **4 separate disposition(s)**; всего **7**.
+- Trace: **14/14 U; 14/14 C; 11/11 Q**.
+- Future verification queue: **11/11 OPEN** — **9 HIGH, 2 MEDIUM**.
+- Readback, ограничения, competing explanations и negative evidence сохранены; неподтверждённое не повышено до VERIFIED.
+- Новые loci/Q, corrections, межкнижный синтез, Stage 4 и Verification не выполнялись.
+
+RETURN и STOP не требуются. **L-RES остаётся OPEN. Статус материала: PRELIMINARY / NOT VERIFIED.**
+
+Следующее действие: закрепить immutable Stage 0–3 snapshot и смысловой паспорт 1PET.
