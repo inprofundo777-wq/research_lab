@@ -1,12 +1,12 @@
 # IP-001 — планирование книжных циклов
 
-**Сверено:** 22.12.2026 по [D240](../DECISIONS.md#ip-001-d240--researcher-stage-3-wave-jas1pet1jhnheb-submitted--not-accepted--lead). Researcher полностью сдал Stage 3-wave JAS/1PET/1JHN/HEB: 43/43 records получили disposition в 14 preliminary groups и 29 separate strong/boundary/NM dispositions; 76/76 U, 76/76 C, 52/52 Q OPEN / NOT VERIFIED; 4/4 immutable readback PASS. Следующий адресат — Lead для четырёх самостоятельных ACCEPT / RETURN / STOP; после четырёх ACCEPT — snapshots/passports и package handoff Owner. Stage 4 и Verification закрыты; L-RES OPEN; D127 PROPOSED / NOT IN FORCE.
+**Сверено:** 23.12.2026 по [D244–D245](../DECISIONS.md#ip-001-d245--director-адресное-задание-lead-на-следующий-пакет-и-развилку-границы-корпуса). Пакет JAS/1PET/1JHN/HEB принят Owner до Stage 3 и поставлен на рабочую паузу: 22/27 по действующему плану, 52 Q этого пакета OPEN / NOT VERIFIED. Следующее действие Lead — brief по границе D127 и размеру следующего пакета MAT/MRK/LUK/JHN/REV. D127 остаётся PROPOSED / NOT IN FORCE. Новый исследовательский цикл, Stage 4 и Verification не открыты; L-RES OPEN.
 
 Пакет или план не разрешает исполнение. Фактические решения — в [журнале проекта](../DECISIONS.md); книжные состояния — в [паспорте IP-001](../README.md).
 
 | Объект | Статус / следующий шаг |
 |---|---|
-| [JAS/1PET/1JHN/HEB — Stage-Wave Installation ×4](./IP-001-JAS-1PET-1JHN-HEB-Stage-Wave-Installation-v0.1.md) | D214–D239: установка, аудит, readiness, Stage 0–2 acceptance, Owner Stage 3 gate и полное назначение; D240: четыре Stage 3 SUBMITTED / NOT ACCEPTED → Lead; следующий шаг — четыре review, затем snapshots/passports и handoff; Stage 4 CLOSED |
+| [JAS/1PET/1JHN/HEB — Stage-Wave Installation ×4](./IP-001-JAS-1PET-1JHN-HEB-Stage-Wave-Installation-v0.1.md) | D241: четыре Stage 3 ACCEPT; D242: четыре snapshots; D243: handoff; D244: Owner принял до Stage 3 и поставил на паузу; Stage 4/Verification закрыты |
 | Pre-readiness resource maps: [JAS](./JAS-Pre-Readiness-Resource-Map-v0.1.md) · [1PET](./1PET-Pre-Readiness-Resource-Map-v0.1.md) · [1JHN](./1JHN-Pre-Readiness-Resource-Map-v0.1.md) · [HEB](./HEB-Pre-Readiness-Resource-Map-v0.1.md) | A2 DOCUMENTED / DIRECTOR CHECK D221; возможные CTX/LANG/TEXT, роли оценщиков, компетенция/независимость/доступ обозначены либо UNKNOWN; L-RES OPEN; оценщики не назначены |
 | [Installation Audit JAS/1PET/1JHN/HEB](../Review/IP-001-JAS-1PET-1JHN-HEB-Installation-Audit-v0.1.md) | D218: JAS / 1PET / 1JHN / HEB — PASS WITH CONDITIONS; D221 focused check complete; D222 Owner ACCEPT WITH CONDITIONS ×4 |
 | Local cards: [JAS](./JAS-Local-Installation-Card-v0.1.md) · [1PET](./1PET-Local-Installation-Card-v0.1.md) · [1JHN](./1JHN-Local-Installation-Card-v0.1.md) · [HEB](./HEB-Local-Installation-Card-v0.1.md) | audited exact blobs unchanged; readiness C-AUTH D222; C-SRC/C-EXP/C-SEQ CLOSED по D225; Stage 0 ACCEPT D229; Stage 1 ACCEPT D233; Stage 2 ACCEPT D237; D240 Stage 3 ×4 SUBMITTED / NOT ACCEPTED; L-RES OPEN; Stage 4 NOT AUTHORIZED |
@@ -39,7 +39,7 @@
 
 **Ответственный:** Project Lead за планы/точные версии и проектную навигацию; Director за ограниченную сверку и маршрут аудита. Это навигация, не новый независимый verdict.
 
-**Следующее действие:** Lead принимает четыре самостоятельных решения по readiness D224 и отдельно диспонирует C-SRC/C-EXP/C-SEQ каждой книги. Stage 0 требует самостоятельного следующего полномочия.
+**Следующее действие:** Lead исполняет [D245](../DECISIONS.md#ip-001-d245--director-адресное-задание-lead-на-следующий-пакет-и-развилку-границы-корпуса): один brief для Director/Owner о D127 и предложенном следующем установочном пакете; Researcher и новая Installation пока не назначены.
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
