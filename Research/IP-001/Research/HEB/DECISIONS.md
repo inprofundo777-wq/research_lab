@@ -284,3 +284,15 @@
 RETURN и STOP не требуются. **L-RES остаётся OPEN. Статус материала: PRELIMINARY / NOT VERIFIED.**
 
 Следующее действие: закрепить immutable Stage 0–3 snapshot и смысловой паспорт HEB.
+
+
+## HEB-D014 — Lead: immutable Stage 0–3 snapshot и смысловой паспорт закреплены
+
+**Дата:** 2026-12-23  
+**Основание:** HEB-D013 и IP-001-D241.
+
+Создан [HEB Stage 0–3 Snapshot and Semantic Passport](./HEB_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md): commit `326bc9cc8261dcae5988ee0938eb7376fc0d4da3`, blob `44eacf670052428668628d5702078a3bb163f831`.
+
+Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
+
+**Ownership → Lead** для общего package handoff Owner.
