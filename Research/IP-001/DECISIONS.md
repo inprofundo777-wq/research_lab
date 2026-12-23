@@ -5595,3 +5595,25 @@ Brief строго различает два маршрута:
 В brief включён проект одного решения Owner. Никакая новая книга, Installation, Researcher, readiness, Stage 0–4, Verification или synthesis настоящей записью не открыты; прежний Audit PASS не перенесён на изменённую норму.
 
 **Ownership → Director** для compatibility check и, при необходимости, назначения focused independent re-check → Owner для выбора маршрута.
+
+---
+
+## IP-001-D247 — Director: compatibility check brief D246; развилка Owner
+
+**23.12.2026 (Europe/Tallinn). DECISION BRIEF CONCUR WITH ROUTE CORRECTIONS / OWNER CHOICE NEXT / NO NEW RESEARCH AUTHORITY.** Research Lab Director v0.1 / Package C / bounded route check по [D245](#ip-001-d245--director-адресное-задание-lead-на-следующий-пакет-и-развилку-границы-корпуса) и сдаче Lead [D246](#ip-001-d246--lead-brief-следующего-пакета-и-границы-корпуса-передан-director). Проверен [brief v0.1](./Planning/IP-001-Next-Package-and-Corpus-Boundary-Decision-Brief-v0.1.md), commit `6870b8ac3dab749341b4033c040f8ffd12f19a88`, blob `9ef3713034423bdd30c61c571f725a78ebaeabf0`, против действующего Protocol v0.2 §3, R1/A §12, D127, D244–D246 и Registry/Auditor v0.1. Это не независимый audit и не активация предложенной поправки.
+
+**Совместимость по существу:** brief верно сохраняет 22/27 предварительных книжных Stage 0–3, пять ещё не начатых корпусов MAT/MRK/LUK/JHN/REV, статус D127 PROPOSED / NOT IN FORCE, 52 OPEN Q последнего пакета и L-RES OPEN. Сравнение двух маршрутов пригодно Owner; MRK-only является обоснованным первым кандидатом для оценки нагрузки при сохранении 27 книг, не уже назначенным циклом. Рекомендация Lead в пользу ограниченного нынешнего прохода 22 книг остаётся рекомендацией; 22/22 Stage 0–3 не являются Verification, synthesis или закрытием исследования.
+
+**Две точные маршрутные поправки к §4.2 и §7 brief:**
+
+1. У Research Auditor v0.1 в Registry Scoped Active — **Formation Audit и Installation Audit**. Поэтому D127 нельзя назначить как неограниченный «architectural» или поздний предметный аудит. При выборе маршрута A Lead сначала формирует точный target поправки к установке/Protocol/карте/будущему Output Contract с версиями, изменениями и границами обратной совместимости. Director проверяет, можно ли поручить **focused Installation Audit этой поправки** с независимой новой веткой, exact pins, независимостью и Output Contract. Если требуемая проверка выходит за Installation envelope, вернуть Owner отдельный scope/authority gate; не расширять Registry по умолчанию. Сверка влияния на принятые C/U/Q в таком аудите является процедурной trace/compatibility проверкой по точным locus, а не новой предметной оценкой всех 22 книг.
+2. `STOP` в brief не обозначать как формальный audit verdict. По Auditor README допустимы **PASS / PASS WITH CONDITIONS / RETURN / BLOCK / ESCALATE**. При обнаружении изменения прежних judgment criteria или скрытого вынесенного locus проверяющий указывает конкретный дефект и применяет соответствующий RETURN/BLOCK/ESCALATE; исполнение затронутого перехода останавливается по действующему STOP route отдельно.
+
+Эти поправки можно закрепить в следующем адресном assignment; они не требуют переписывать исходный brief как будто он был аудирован или менять исторические D127/R1. Director принимает brief **как материал для решения Owner с указанными оговорками**, не как завершённую установку или положительный verdict её аудита.
+
+**Owner получает одну развилку:**
+
+- **A — предпочесть нынешний проход 22 книг:** разрешить подготовку точной поправки и ограниченную независимую проверку её установки в допустимом envelope. D127 остаётся PROPOSED до отдельного решения Owner после verdict. Новая нормативная редакция, Verification, Stage 4 и synthesis пока не запускаются.
+- **B — сохранить действующий проход 27 книг:** поручить Lead подготовить **MRK-only local Installation** как следующий пакет, с полной source/exposure/resource/load картой и временной границей «после Вознесения»; затем Director compatibility check, независимый Installation Audit и отдельный Owner readiness gate. Researcher и MRK Stage 0 не активируются одним выбором B.
+
+**Рекомендация Director:** A как ограниченный путь к проверке уже собранного корпуса, при условии честной маркировки 22 книг и сохранения будущего отдельного доступа к Евангелиям/REV; это не суждение об отсутствии там evidence. При выборе B не соединять пять разнородных крупных книг в одну wave. Никакой маршрут не подразумевается из молчания. **Ownership → Owner для выбора A/B.**
