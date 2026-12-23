@@ -281,3 +281,15 @@
 RETURN и STOP не требуются. **L-RES остаётся OPEN. Статус материала: PRELIMINARY / NOT VERIFIED.**
 
 Следующее действие: закрепить immutable Stage 0–3 snapshot и смысловой паспорт 1PET.
+
+
+## 1PET-D014 — Lead: immutable Stage 0–3 snapshot и смысловой паспорт закреплены
+
+**Дата:** 2026-12-23  
+**Основание:** 1PET-D013 и IP-001-D241.
+
+Создан [1PET Stage 0–3 Snapshot and Semantic Passport](./1PET_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md): commit `f225cbec84f5566928f946638179ecb8508cb761`, blob `f7675c37f6e5972570a9f69c9a066d20b1f010b3`.
+
+Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
+
+**Ownership → Lead** для общего package handoff Owner.
