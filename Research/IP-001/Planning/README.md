@@ -1,6 +1,6 @@
 # IP-001 — планирование книжных циклов
 
-**Сверено:** 23.12.2026 по [D244–D245](../DECISIONS.md#ip-001-d245--director-адресное-задание-lead-на-следующий-пакет-и-развилку-границы-корпуса). Пакет JAS/1PET/1JHN/HEB принят Owner до Stage 3 и поставлен на рабочую паузу: 22/27 по действующему плану, 52 Q этого пакета OPEN / NOT VERIFIED. Следующее действие Lead — brief по границе D127 и размеру следующего пакета MAT/MRK/LUK/JHN/REV. D127 остаётся PROPOSED / NOT IN FORCE. Новый исследовательский цикл, Stage 4 и Verification не открыты; L-RES OPEN.
+**Сверено:** 23.12.2026 по [D247](../DECISIONS.md#ip-001-d247--director-compatibility-check-brief-d246-развилка-owner). Пакет JAS/1PET/1JHN/HEB принят Owner до Stage 3 и на паузе: 22/27 preliminary, 52 Q этого пакета OPEN / NOT VERIFIED. Lead [D246](../DECISIONS.md#ip-001-d246--lead-brief-следующего-пакета-и-границы-корпуса-передан-director) подготовил [brief двух маршрутов](./IP-001-Next-Package-and-Corpus-Boundary-Decision-Brief-v0.1.md); Director D247 ограничил будущий audit действующим Installation envelope и вернул Owner выбор A/B. D127 PROPOSED / NOT IN FORCE. Новый исследовательский цикл, Stage 4 и Verification не открыты; L-RES OPEN.
 
 Пакет или план не разрешает исполнение. Фактические решения — в [журнале проекта](../DECISIONS.md); книжные состояния — в [паспорте IP-001](../README.md).
 
@@ -39,7 +39,7 @@
 
 **Ответственный:** Project Lead за планы/точные версии и проектную навигацию; Director за ограниченную сверку и маршрут аудита. Это навигация, не новый независимый verdict.
 
-**Следующее действие:** Lead исполняет [D245](../DECISIONS.md#ip-001-d245--director-адресное-задание-lead-на-следующий-пакет-и-развилку-границы-корпуса): один brief для Director/Owner о D127 и предложенном следующем установочном пакете; Researcher и новая Installation пока не назначены.
+**Следующее действие:** Owner по [D247](../DECISIONS.md#ip-001-d247--director-compatibility-check-brief-d246-развилка-owner) выбирает A — подготовить и проверить точную поправку 22-книжной границы, либо B — подготовить MRK-only Installation в действующем плане 27. Researcher и новая Installation пока не назначены.
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
