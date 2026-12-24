@@ -1,6 +1,6 @@
 # IP-001 — планирование книжных циклов
 
-**Сверено:** 24.12.2026 по [D250–D251](../DECISIONS.md#ip-001-d251--director-задание-lead-подготовить-первую-книжную-verification--stage-4-wave). Owner выбрал маршрут A по границе нынешнего прохода; D127 пока PROPOSED / NOT IN FORCE, действующий план — 27. Дополнительно Owner разрешил проектировать Stage 4 для самостоятельных книг в общей волне, но Protocol требует существенную Verification перед книжным закрытием. Lead готовит два совместимых результата: exact amendment target [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) и первый ресурсный Verification → Stage 4 wave brief [D251](../DECISIONS.md#ip-001-d251--director-задание-lead-подготовить-первую-книжную-verification--stage-4-wave). Исполнение проверки/Stage 4, новая книга и synthesis не открыты; OPEN Q и L-RES сохраняются.
+**Сверено:** 24.12.2026 по [D252](../DECISIONS.md#ip-001-d252--lead-проект-первой-волны-phm-и-3jhn-передан-director). Director получил [проект книжной волны PHM и 3JHN](./IP-001-PHM-3JHN-Verification-Stage4-Wave-Brief-v0.1.md) с раздельными договорами Verification и Stage 4. Следом идут сверка ресурсов и полномочий, затем адресное решение Owner. Lead продолжает по [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) работу над объектом поправки границы. D127 PROPOSED / NOT IN FORCE, действующий план — 27. Книжные паузы и L-RES OPEN сохраняются.
 
 Пакет или план не разрешает исполнение. Фактические решения — в [журнале проекта](../DECISIONS.md); книжные состояния — в [паспорте IP-001](../README.md).
 
@@ -39,7 +39,7 @@
 
 **Ответственный:** Project Lead за планы/точные версии и проектную навигацию; Director за ограниченную сверку и маршрут аудита. Это навигация, не новый независимый verdict.
 
-**Следующее действие:** Lead сдаёт D249 exact amendment target и D251 план первой посильной книжной Verification → Stage 4 wave с ресурсами и отдельными местными gates. Director проверит оба маршрута, затем вернёт Owner необходимые отдельные решения.
+**Следующее действие.** Director сверяет проект D252 и ресурсный маршрут. Lead передаёт объект поправки отдельно по D249.
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
