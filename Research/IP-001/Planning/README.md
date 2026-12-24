@@ -1,6 +1,6 @@
 # IP-001 — планирование книжных циклов
 
-**Сверено:** 24.12.2026 по [D252](../DECISIONS.md#ip-001-d252--lead-проект-первой-волны-phm-и-3jhn-передан-director). Director получил [проект книжной волны PHM и 3JHN](./IP-001-PHM-3JHN-Verification-Stage4-Wave-Brief-v0.1.md) с раздельными договорами Verification и Stage 4. Следом идут сверка ресурсов и полномочий, затем адресное решение Owner. Lead продолжает по [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) работу над объектом поправки границы. D127 PROPOSED / NOT IN FORCE, действующий план — 27. Книжные паузы и L-RES OPEN сохраняются.
+**Сверено:** 24.12.2026 по [D253](../DECISIONS.md#ip-001-d253--director-focused-check-d252-пилот-phm3jhn-и-ресурсный-gate-owner). Director проверил [проект книжной волны PHM и 3JHN](./IP-001-PHM-3JHN-Verification-Stage4-Wave-Brief-v0.1.md) с раздельными договорами Verification и Stage 4 и передал Owner выбор состава пилота и разрешения на адресную resource-readiness. Сейчас 0 книг готовы к Verification; исполнение Stage 4 не открыто. Lead продолжает по [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) работу над объектом поправки границы. D127 PROPOSED / NOT IN FORCE, действующий план — 27. Книжные паузы и L-RES OPEN сохраняются.
 
 Пакет или план не разрешает исполнение. Фактические решения — в [журнале проекта](../DECISIONS.md); книжные состояния — в [паспорте IP-001](../README.md).
 
@@ -39,7 +39,7 @@
 
 **Ответственный:** Project Lead за планы/точные версии и проектную навигацию; Director за ограниченную сверку и маршрут аудита. Это навигация, не новый независимый verdict.
 
-**Следующее действие.** Director сверяет проект D252 и ресурсный маршрут. Lead передаёт объект поправки отдельно по D249.
+**Следующее действие.** Owner выбирает состав PHM + 3JHN и допуск адресной проверки ресурса по D253; при согласии Lead готовит отдельное назначение resource/capability readiness. Lead передаёт объект поправки отдельно по D249.
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
