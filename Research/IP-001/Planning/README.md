@@ -1,6 +1,6 @@
 # IP-001 — планирование книжных циклов
 
-**Сверено:** 29.12.2026 по [D266](../DECISIONS.md#ip-001-d266--director-следующий-chat-first-пакет-1timjud). Owner D262 разрешил доступную evidence preparation в чате. Lead сдал две отдельные пробы [2JHN](../Research/2JHN/README.md) и [TIT](../Research/TIT/README.md), а также [реестр пяти внешних задач](../Reports/IP-001-2JHN-TIT-External-Task-Register-v0.1.md). D265 принял подготовку и навигацию; Lead получил следующий пакет 1TIM/JUD по D266. 5/5 Q 2JHN/TIT OPEN, 0/22 готовы к формальной Verification; Stage 4 не открыт. Lead продолжает по [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) работу над объектом поправки границы. D127 PROPOSED / NOT IN FORCE, действующий план — 27. Книжные паузы и L-RES OPEN сохраняются.
+**Сверено:** 29.12.2026 по [D266](../DECISIONS.md#ip-001-d266--director-следующий-chat-first-пакет-1timjud). Owner D262 разрешил доступную evidence preparation в чате. Lead сдал две отдельные пробы [2JHN](../Research/2JHN/README.md) и [TIT](../Research/TIT/README.md), а также [реестр пяти внешних задач](../Reports/IP-001-2JHN-TIT-External-Task-Register-v0.1.md). D265 принял подготовку и навигацию; Lead сдал 1TIM/JUD по [D267](../DECISIONS.md#ip-001-d267--lead-пробы-1tim-и-jud-и-реестр-внешних-задач-переданы-director), 7/7 Q OPEN. 5/5 Q 2JHN/TIT OPEN, 0/22 готовы к формальной Verification; Stage 4 не открыт. Lead продолжает по [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) работу над объектом поправки границы. D127 PROPOSED / NOT IN FORCE, действующий план — 27. Книжные паузы и L-RES OPEN сохраняются.
 
 Пакет или план не разрешает исполнение. Фактические решения — в [журнале проекта](../DECISIONS.md); книжные состояния — в [паспорте IP-001](../README.md).
 
@@ -40,7 +40,7 @@
 
 **Ответственный:** Project Lead за планы/точные версии и проектную навигацию; Director за ограниченную сверку и маршрут аудита. Это навигация, не новый независимый verdict.
 
-**Следующее действие.** Lead выполняет [D266](../DECISIONS.md#ip-001-d266--director-следующий-chat-first-пакет-1timjud): две отдельные пробы 1TIM/JUD и адресный реестр внешних задач. Формальная Verification и каждый книжный gate следуют отдельно. Объект поправки по D249 передаётся отдельно.
+**Следующее действие.** Director сверяет [D267](../DECISIONS.md#ip-001-d267--lead-пробы-1tim-и-jud-и-реестр-внешних-задач-переданы-director) и [реестр внешних задач 1TIM/JUD](../Reports/IP-001-1TIM-JUD-External-Task-Register-v0.1.md). Формальная Verification и каждый книжный допуск следуют отдельно. Объект поправки по D249 передаётся отдельно.
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
