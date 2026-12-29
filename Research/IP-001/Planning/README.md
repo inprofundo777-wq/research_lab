@@ -1,11 +1,12 @@
 # IP-001 — планирование книжных циклов
 
-**Сверено:** 24.12.2026 по [D263](../DECISIONS.md#ip-001-d263--director-первый-chat-first-пакет-2jhntit-и-реестр-внешних-задач). Owner D262 разрешил выполнять доступную evidence preparation в чате и формулировать адресные задачи на недоступные источники. Lead назначен на первый ограниченный подготовительный пакет 2JHN/TIT по [карте D260](../Reports/IP-001-Verification-Needs-Portfolio-20-Books-v0.1.md). PHM/3JHN сохраняют RETURN; 0/22 готовы к формальной Verification, Stage 4 не открыт. Lead продолжает по [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) работу над объектом поправки границы. D127 PROPOSED / NOT IN FORCE, действующий план — 27. Книжные паузы и L-RES OPEN сохраняются.
+**Сверено:** 29.12.2026 по [D264](../DECISIONS.md#ip-001-d264--lead-пробы-2jhn-и-tit-и-реестр-внешних-задач-переданы-director). Owner D262 разрешил доступную evidence preparation в чате. Lead сдал две отдельные пробы [2JHN](../Research/2JHN/README.md) и [TIT](../Research/TIT/README.md), а также [реестр пяти внешних задач](../Reports/IP-001-2JHN-TIT-External-Task-Register-v0.1.md). 5/5 Q OPEN, 0/22 готовы к формальной Verification; Stage 4 не открыт. Lead продолжает по [D249](../DECISIONS.md#ip-001-d249--director-полное-задание-lead-подготовить-точный-объект-поправки-22-книжного-прохода) работу над объектом поправки границы. D127 PROPOSED / NOT IN FORCE, действующий план — 27. Книжные паузы и L-RES OPEN сохраняются.
 
 Пакет или план не разрешает исполнение. Фактические решения — в [журнале проекта](../DECISIONS.md); книжные состояния — в [паспорте IP-001](../README.md).
 
 | Объект | Статус / следующий шаг |
 |---|---|
+| [Chat-first 2JHN/TIT](../Reports/README.md) | D264: две самостоятельные пробы и пять адресных внешних задач; Director check впереди; Q OPEN, Verification не начата |
 | [JAS/1PET/1JHN/HEB — Stage-Wave Installation ×4](./IP-001-JAS-1PET-1JHN-HEB-Stage-Wave-Installation-v0.1.md) | D241: четыре Stage 3 ACCEPT; D242: четыре snapshots; D243: handoff; D244: Owner принял до Stage 3 и поставил на паузу; Stage 4/Verification закрыты |
 | Pre-readiness resource maps: [JAS](./JAS-Pre-Readiness-Resource-Map-v0.1.md) · [1PET](./1PET-Pre-Readiness-Resource-Map-v0.1.md) · [1JHN](./1JHN-Pre-Readiness-Resource-Map-v0.1.md) · [HEB](./HEB-Pre-Readiness-Resource-Map-v0.1.md) | A2 DOCUMENTED / DIRECTOR CHECK D221; возможные CTX/LANG/TEXT, роли оценщиков, компетенция/независимость/доступ обозначены либо UNKNOWN; L-RES OPEN; оценщики не назначены |
 | [Installation Audit JAS/1PET/1JHN/HEB](../Review/IP-001-JAS-1PET-1JHN-HEB-Installation-Audit-v0.1.md) | D218: JAS / 1PET / 1JHN / HEB — PASS WITH CONDITIONS; D221 focused check complete; D222 Owner ACCEPT WITH CONDITIONS ×4 |
@@ -39,7 +40,7 @@
 
 **Ответственный:** Project Lead за планы/точные версии и проектную навигацию; Director за ограниченную сверку и маршрут аудита. Это навигация, не новый независимый verdict.
 
-**Следующее действие.** Lead выполняет D263: два самостоятельных chat-first пакета 2JHN/TIT и реестр внешних задач, затем передаёт Director. Формальная Verification и каждый книжный gate следуют отдельно. Объект поправки по D249 передаётся отдельно.
+**Следующее действие.** Director сверяет D264 и навигацию; затем назначает следующий посильный chat-first заход либо возвращает точные замечания. Формальная Verification и каждый книжный gate следуют отдельно. Объект поправки по D249 передаётся отдельно.
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
