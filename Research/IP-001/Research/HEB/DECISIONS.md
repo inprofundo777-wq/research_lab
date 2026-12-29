@@ -296,3 +296,23 @@ RETURN и STOP не требуются. **L-RES остаётся OPEN. Стат�
 Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
 
 **Ownership → Lead** для общего package handoff Owner.
+
+
+## HEB-D015 — Lead: назначение Researcher на полный ограниченный проход D278
+
+**29.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C / Scoped Active bounded textual probe, только HEB. Основание IP-001-D278, D262, Protocol v0.2 §7, R1/A §7, Role Registry и Output Contract D263. Шесть закреплённых входов доступны; readback PASS.
+
+| Вход | Commit | Blob |
+|---|---|---|
+| [source_HEB_RST_2026-12-19.md](https://github.com/inprofundo777-wq/research_lab/blob/a8242f38ec98980aefda78ff46ca67a25af5adef/Research/IP-001/Research/HEB/source_HEB_RST_2026-12-19.md) | `a8242f38ec98980aefda78ff46ca67a25af5adef` | `fb25585b2705255948d958831d00da14b3444917` |
+| [rr-000_HEB_Stage0_Corpus_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/c10b662f15a4de66482f7b3b7dffa162123fc5d9/Research/IP-001/Research/HEB/rr-000_HEB_Stage0_Corpus_Map.md) | `c10b662f15a4de66482f7b3b7dffa162123fc5d9` | `4de41aeaae69a0e1746c2a3287352df998d23f72` |
+| [rr-001_HEB_Primary_Observations.md](https://github.com/inprofundo777-wq/research_lab/blob/a90df7179a330dc993409d98e3b82bed52596050/Research/IP-001/Research/HEB/rr-001_HEB_Primary_Observations.md) | `a90df7179a330dc993409d98e3b82bed52596050` | `e93d23d42ef5d29c9c67b7bc47d21d4b6abebe8c` |
+| [rr-002_HEB_Repetition_Stable_Evidence_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/d251cc8ccae07735df625a91014eb0d2d09ce389/Research/IP-001/Research/HEB/rr-002_HEB_Repetition_Stable_Evidence_Map.md) | `d251cc8ccae07735df625a91014eb0d2d09ce389` | `9bc6376b6432386b50bbe08738083d3250f2cc6f` |
+| [rr-003_HEB_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/bb5487398fb05148b7a9ffba5d9176b8e78c1182/Research/IP-001/Research/HEB/rr-003_HEB_Preliminary_Research_Groups.md) | `bb5487398fb05148b7a9ffba5d9176b8e78c1182` | `b77e39cc11fd13522bf378fbcc2a400e34736a9a` |
+| [HEB_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md](https://github.com/inprofundo777-wq/research_lab/blob/326bc9cc8261dcae5988ee0938eb7376fc0d4da3/Research/IP-001/Research/HEB/HEB_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md) | `326bc9cc8261dcae5988ee0938eb7376fc0d4da3` | `44eacf670052428668628d5702078a3bb163f831` |
+
+**Проверка нагрузки.** Принятый source 13 глав / 303 стиха, все 13 страниц контрольного СИНОД 167 доступны, очередь rr-003 полностью доступна (22 Q, 16 HIGH и 6 MEDIUM). Полный проход реалистичен при раздельном учёте контроля и Q, с рабочими точками после сверки 303 стихов, затем Q001–010 и Q011–022 и финальным readback. Выход один. До выводов проверить доступ к основному NA28 по всем нужным главам. При дефекте, перегрузке или неполном покрытии сообщить STOP с точным объёмом, остатком и требуемым решением Lead. Полную сдачу заявлять только при 13/13, 303/303, 22/22.
+
+**Экспозиция.** Lead видел принятый пакет HEB и предыдущие пробы. Исполнителю раскрыть знакомство с назначением, принятыми выводами и соседними пробами; независимость не заявлять. Основной греческий текст, LXX и критический аппарат имеют отдельные статусы доступа. Группы, однократное принесение и соседние книги не используются как ключ ответов.
+
+**Выход.** В `HEB_Chat-Evidence-Preparation-v0.1.md` дать полную по стихам сверку с именованным контрольным Синодальным изданием, правила нормализации, все выявленные различия и границы provenance. По каждой Q — принятый след U/C → R/S/NB/NM → G при наличии, контекст, язык, голос и адресат цитаты где применимо, альтернатива, действие/роль/способность/отношение/результат, материальный временной предел и адресная дальнейшая задача. Сохранить recoverability 34 U/34 C и 22 Q и все OPEN / NOT VERIFIED. Lead оформляет отдельный реестр, диспозицию и handoff. Внешние обращения, приобретения, Verification, Stage 4 и закрытие вне назначения.
