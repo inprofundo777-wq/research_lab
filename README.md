@@ -4,6 +4,8 @@
 
 ## Быстрый вход
 
+[Общий каталог литературы](./Resources/Literature/README.md) · [реестр источников и найденных ссылок](./Resources/Literature/CATALOG.md) · [добавить находку](./Resources/Literature/Incoming/README.md).
+
 **Сверено:** 29.12.2026 по [IP-001-D266](./Research/IP-001/DECISIONS.md#ip-001-d266--director-следующий-chat-first-пакет-1timjud). Это навигация, не новое исследовательское разрешение. [Карта развития](./DEVELOPMENT.md) · [Журнал лаборатории](./DECISIONS.md) · [Правило журналов](./Processes/Documentation_and_Decision_Records.md) · [Карта зрелости документации](./Processes/Documentation_Maturity_Map.md).
 
 | Объект | Текущее состояние | Открыть |
