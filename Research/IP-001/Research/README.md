@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 29.12.2026 по [D275](../DECISIONS.md#ip-001-d275--director-отдельная-chat-first-проба-1jhn). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 29.12.2026 по [D276](../DECISIONS.md#ip-001-d276--lead-проба-1jhn-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -19,7 +19,10 @@
 
 ## Четвёртый chat-first пакет
 
-[D273](../DECISIONS.md#ip-001-d273--lead-пробы-jas-и-1pet-и-реестр-внешних-задач-переданы-director) → [D274](../DECISIONS.md#ip-001-d274--director-focused-route-check-d273-jas-и-1pet-приняты-как-подготовка): [JAS](./JAS/README.md), 6/6 Q OPEN, и [1PET](./1PET/README.md), 11/11 Q OPEN. [Реестр 17 задач](../Reports/IP-001-JAS-1PET-External-Task-Register-v0.1.md). Следующая самостоятельная проба — [1JHN по D275](../DECISIONS.md#ip-001-d275--director-отдельная-chat-first-проба-1jhn).
+[D273](../DECISIONS.md#ip-001-d273--lead-пробы-jas-и-1pet-и-реестр-внешних-задач-переданы-director) → [D274](../DECISIONS.md#ip-001-d274--director-focused-route-check-d273-jas-и-1pet-приняты-как-подготовка): [JAS](./JAS/README.md), 6/6 Q OPEN, и [1PET](./1PET/README.md), 11/11 Q OPEN. [Реестр 17 задач](../Reports/IP-001-JAS-1PET-External-Task-Register-v0.1.md).
 
 Для остальных книг начните с [главной карты корпусов](../README.md#карта-корпусов-и-текущий-gate), затем откройте закреплённый паспорт и местный журнал. `rr-*` — исследовательские входы; имя файла не доказывает приёмку. Принятую редакцию фиксируют решение Lead и паспорт. Исторические `doc-*`, `Summary.md` и `Book.md` не служат ключом ответов для свежего прохода. [Protocol v0.2](../IP-001_Protocol_v0.2.md) задаёт порядок; межкнижный анализ не активирован.
 
+## Отдельная проба 1JHN
+
+По [D276](../DECISIONS.md#ip-001-d276--lead-проба-1jhn-и-реестр-внешних-задач-переданы-director) [1JHN](./1JHN/README.md) передана Director как подготовка. 13/13 Q OPEN / NOT VERIFIED. [Реестр 13 задач](../Reports/IP-001-1JHN-External-Task-Register-v0.1.md).
