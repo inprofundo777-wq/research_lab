@@ -293,3 +293,9 @@ RETURN и STOP не требуются. **L-RES остаётся OPEN. Стат�
 Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
 
 **Ownership → Lead** для общего package handoff Owner.
+
+## JAS-D015 — Lead: самостоятельная chat-first проба по IP-001-D272
+
+**29.12.2026 (Europe/Tallinn). CHAT EVIDENCE PREPARED · 6/6 OPEN / NOT VERIFIED.** Lead сверил вход D014, шесть pin/readbacks, контроль 108/108 и отдельную трассу Q001–Q006. Зафиксированы три расхождения с СИНОД 167. В 5:14–15 отдельно размечены человеческая молитва, восставление Господом и пассив прощения. Референт «Господь» проверяется по каждому месту.
+
+[Отчёт JAS](https://github.com/inprofundo777-wq/research_lab/blob/d341bcaebc58aeecbb0b918ce987de57de90d525/Research/IP-001/Research/JAS/JAS_Chat-Evidence-Preparation-v0.1.md) · commit `d341bcaebc58aeecbb0b918ce987de57de90d525` · blob `f6d3ec904b8c5bc66b2d5fb0de126e86c5ee0def` · readback PASS. [Реестр задач](../../Reports/IP-001-JAS-1PET-External-Task-Register-v0.1.md). Передача Director — [IP-001-D273](../../DECISIONS.md#ip-001-d273--lead-пробы-jas-и-1pet-и-реестр-внешних-задач-переданы-director). Formal Verification и Stage 4 не открыты.
