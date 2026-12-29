@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 29.12.2026 по [D279](../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 29.12.2026 по [D281](../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -27,6 +27,6 @@
 
 По [D276](../DECISIONS.md#ip-001-d276--lead-проба-1jhn-и-реестр-внешних-задач-переданы-director) [1JHN](./1JHN/README.md) передана Director и принята как подготовка [D277](../DECISIONS.md#ip-001-d277--director-focused-route-check-d276-1jhn-принято-как-подготовка). 13/13 Q OPEN / NOT VERIFIED. [Реестр 13 задач](../Reports/IP-001-1JHN-External-Task-Register-v0.1.md).
 
-## Следующая отдельная проба HEB
+## Отдельная проба HEB
 
-[D278](../DECISIONS.md#ip-001-d278--director-отдельная-полная-chat-first-проба-heb) → [HEB](./HEB/README.md) → [D279](../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director). Lead передал Director полный проход, 13/13 глав, 303/303 стиха и 22/22 Q OPEN. [Реестр задач](../Reports/IP-001-HEB-External-Task-Register-v0.1.md). Director принял подготовку по девяти предыдущим книгам (54/54 OPEN Q). Вместе с HEB передано десять книжных проб (76/76 OPEN Q). Verification и Stage 4 не начались.
+[D278](../DECISIONS.md#ip-001-d278--director-отдельная-полная-chat-first-проба-heb) → [HEB](./HEB/README.md) → [D279](../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director). Lead передал Director полный проход, 13/13 глав, 303/303 стиха и 22/22 Q OPEN; [D280](../DECISIONS.md#ip-001-d280--director-focused-route-check-d279-heb-принято-как-подготовка) принял это как подготовку. [Реестр задач](../Reports/IP-001-HEB-External-Task-Register-v0.1.md). Director принял десять книжных проб как подготовку (76/76 OPEN Q). [D281](../DECISIONS.md#ip-001-d281--director-две-самостоятельные-chat-first-пробы-1th-и-2th) назначает следующие две самостоятельные пробы [1TH](./1TH/README.md) и [2TH](./2TH/README.md): 89 и 47 стихов, 12 и 13 Q. Verification и Stage 4 не начались.
