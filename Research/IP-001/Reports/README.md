@@ -1,0 +1,15 @@
+# IP-001 — отчёты и передачи
+
+[Карта проекта и текущий gate](../README.md) · [Журнал решений](../DECISIONS.md) · [Книжные исследования](../Research/README.md).
+
+## Текущая подготовка Verification
+
+| Объект | Что содержит | Статус |
+|---|---|---|
+| [Карта потребностей двадцати книг](./IP-001-Verification-Needs-Portfolio-20-Books-v0.1.md) | 222 OPEN записей по 20 книгам; с PHM/3JHN отложенный пул 22 книг и 224 записи | Принята Director по D261 как планирование; не Verification |
+| [Подготовительная проба 2JHN](../Research/2JHN/2JHN_Chat-Evidence-Preparation-v0.1.md) | Q001–Q002, доступное evidence и пределы | D264: CHAT EVIDENCE PREPARED, 2/2 OPEN |
+| [Подготовительная проба TIT](../Research/TIT/TIT_Chat-Evidence-Preparation-v0.1.md) | Q001–Q003, доступное evidence и пределы | D264: CHAT EVIDENCE PREPARED, 3/3 OPEN |
+| [Реестр внешних задач 2JHN/TIT](./IP-001-2JHN-TIT-External-Task-Register-v0.1.md) | Пять адресных задач по местным Q | D264: подготовлен, обращения не отправлены |
+| [Ресурсный dossier PHM/3JHN](./IP-001-PHM-3JHN-Resource-Capability-Readiness-v0.1.md) | Проверка ресурса двух книг | D257–D258: RETURN ×2, пауза |
+
+Точные immutable commit/blob новых результатов приведены в [IP-001-D264](../DECISIONS.md#ip-001-d264--lead-пробы-2jhn-и-tit-и-реестр-внешних-задач-переданы-director). Все Q остаются OPEN; формальная Verification и Stage 4 не запущены. Остальные исторические package handoffs находятся в этом каталоге и связаны с [картой корпусов](../README.md#карта-корпусов-и-текущий-gate).
