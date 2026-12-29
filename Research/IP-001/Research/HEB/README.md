@@ -12,7 +12,7 @@
 
 ## Текущая передача
 
-Lead передал Director по [D279](../../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director) отдельную пробу HEB. **CHAT EVIDENCE PREPARED**. Сверены 13/13 глав, 303/303 стиха и разобраны 22/22 Q. Все вопросы OPEN / NOT VERIFIED.
+Lead передал Director по [D279](../../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director) отдельную пробу HEB. Director [D280](../../DECISIONS.md#ip-001-d280--director-focused-route-check-d279-heb-принято-как-подготовка) принял результат как **CHAT EVIDENCE PREPARED**. Сверены 13/13 глав, 303/303 стиха и разобраны 22/22 Q. Все вопросы OPEN / NOT VERIFIED.
 
 - [Подготовительная проба HEB](./HEB_Chat-Evidence-Preparation-v0.1.md)
 - [Реестр 22 задач](../../Reports/IP-001-HEB-External-Task-Register-v0.1.md)
@@ -20,3 +20,5 @@ Lead передал Director по [D279](../../DECISIONS.md#ip-001-d279--lead-п
 - [Диспозиция HEB-D016](./DECISIONS.md#heb-d016--lead-полная-отдельная-chat-first-проба-по-ip-001-d278)
 
 [Карта исследования](../README.md) · [планирование](../../Planning/README.md) · [журнал IP-001](../../DECISIONS.md).
+
+**Остаток:** 90 различий между цифровыми русскими текстами сохранены для адресной проверки перед поздним выводом; основной NA28 не заменяет критический аппарат. Следующий книжный заход — [1TH/2TH по D281](../../DECISIONS.md#ip-001-d281--director-две-самостоятельные-chat-first-пробы-1th-и-2th).
