@@ -293,3 +293,10 @@ RETURN и STOP не требуются. **L-RES остаётся OPEN. Стат�
 Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
 
 **Ownership → Lead** для общего package handoff Owner.
+
+
+## 1PET-D015 — Lead: самостоятельная chat-first проба по IP-001-D272
+
+**29.12.2026 (Europe/Tallinn). CHAT EVIDENCE PREPARED · 11/11 OPEN / NOT VERIFIED.** Lead сверил вход D014, шесть pin/readbacks, полный контроль 105/105 стихов и отдельную трассу Q001–Q011. После нормализации словесных расхождений с СИНОД 167 нет. Для 3:18–22 отдельно оставлены открытыми хронология проповеди, средства спасения и агент покорения. Точные страницы Jobes по этому locus и доступ к комментарию предстоит установить.
+
+[Подготовительный отчёт](https://github.com/inprofundo777-wq/research_lab/blob/c0d5f8c1b7cf2f88946e01925c9c4c0ba1b4739a/Research/IP-001/Research/1PET/1PET_Chat-Evidence-Preparation-v0.1.md) · commit `c0d5f8c1b7cf2f88946e01925c9c4c0ba1b4739a` · blob `1e00480c36549b44c0ae27b3f084e6292afad502` · readback PASS. [Реестр задач](../../Reports/IP-001-JAS-1PET-External-Task-Register-v0.1.md). Передача Director — [IP-001-D273](../../DECISIONS.md#ip-001-d273--lead-пробы-jas-и-1pet-и-реестр-внешних-задач-переданы-director). Formal Verification и Stage 4 не открыты.
