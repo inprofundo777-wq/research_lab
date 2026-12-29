@@ -293,3 +293,21 @@ RETURN и STOP не требуются. **L-RES остаётся OPEN. Стат�
 Immutable readback подтверждает закреплённый паспорт и полную цепь source → rr-000 → rr-001 → rr-002 → rr-003. Статус материала остаётся **PRELIMINARY / NOT VERIFIED**; все Q OPEN; L-RES OPEN.
 
 **Ownership → Lead** для общего package handoff Owner.
+
+
+## 1JHN-D015 — Lead: назначение Researcher на ограниченную пробу D275
+
+**29.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C, Scoped Active bounded textual probe, 1JHN only. Основание IP-001-D275, D262, Output Contract D263. Q001–Q013 OPEN / NOT VERIFIED. Все шесть входов прочитаны по указанным версиям, совпадение blob PASS.
+
+| Вход | Commit | Blob |
+|---|---|---|
+| [source_1JHN_RST_2026-12-19.md](https://github.com/inprofundo777-wq/research_lab/blob/e3fb06e3e74020fe9f297b331d34e98cf200e192/Research/IP-001/Research/1JHN/source_1JHN_RST_2026-12-19.md) | `e3fb06e3e74020fe9f297b331d34e98cf200e192` | `752b63635fc26ddfaac7ec3b0ea007fd4909a827` |
+| [rr-000_1JHN_Stage0_Corpus_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/3a00a2480f9e7b523f2d9090eaeb1e474475b51d/Research/IP-001/Research/1JHN/rr-000_1JHN_Stage0_Corpus_Map.md) | `3a00a2480f9e7b523f2d9090eaeb1e474475b51d` | `f2a91b6d08634860a3e88357e640f72a4d4a9c84` |
+| [rr-001_1JHN_Primary_Observations.md](https://github.com/inprofundo777-wq/research_lab/blob/2c9eb039cf403f49096dc7d6484b8141d6f268cb/Research/IP-001/Research/1JHN/rr-001_1JHN_Primary_Observations.md) | `2c9eb039cf403f49096dc7d6484b8141d6f268cb` | `5aead5ced2cb0a459dfce50e89672ef8af650a93` |
+| [rr-002_1JHN_Repetition_Stable_Evidence_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/52beaf9ca68803fc24caf5e0c5d34fe480d05660/Research/IP-001/Research/1JHN/rr-002_1JHN_Repetition_Stable_Evidence_Map.md) | `52beaf9ca68803fc24caf5e0c5d34fe480d05660` | `8cbf025520551fd4bedb06dcca1cff59ad253efa` |
+| [rr-003_1JHN_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/8fd5ab21b54f7c06e181422abdac000055f6b63b/Research/IP-001/Research/1JHN/rr-003_1JHN_Preliminary_Research_Groups.md) | `8fd5ab21b54f7c06e181422abdac000055f6b63b` | `074e7455a4a34b554b097513c08e35c0ea2bd966` |
+| [1JHN_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md](https://github.com/inprofundo777-wq/research_lab/blob/28a508b2d6a14e78b7d1d6b4245c544e6f1312df/Research/IP-001/Research/1JHN/1JHN_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-23.md) | `28a508b2d6a14e78b7d1d6b4245c544e6f1312df` | `8205b1c7c8bf96126964f36fd66fca89373e5537` |
+
+**Доступ и disclosure.** Закреплённый источник полон 105/105. Lead прочёл принятые стадии и D275; выводы прежних стадий и соседние пробы доступны как экспозиция. Исполнителю раскрыть фактически просмотренное и прежнее знакомство с выводами, независимость не заявлять. Доступ СИНОД 167 и NA28 подтверждён на главе 1; до локальных суждений проверить доступ ко всем нужным главам. Каталог Brown RL-LIT-004 подтверждает библиографию; страницы и экземпляр требуют отдельного readback Lead/исполнителя.
+
+**Выход.** В `1JHN_Chat-Evidence-Preparation-v0.1.md` сверить все 105 стихов против именованного контроля, указать различия и provenance; по 13 Q из D275 и rr-003 дать U/C/G/NM, ближайший греческий контекст, референт, действие/роль/отношение/результат, время, сильнейшую альтернативу и решающее свидетельство. Отдельно отметить пределы Brown и нужду в аппарате по конкретному варианту. При существенном дефекте источника STOP с остатком → Lead. Lead оформляет реестр 13 задач, отдельную диспозицию и handoff Director. HEB, внешние обращения, приобретения, Verification, Stage 4 и закрытие вне назначения.
