@@ -1,6 +1,6 @@
 # Исследования
 
-[Research Lab — главный README](../README.md) · [IP-001 — карта проекта](./IP-001/README.md).
+[Research Lab — главный README](../README.md) · [общий каталог литературы](../Resources/Literature/README.md) · [IP-001 — карта проекта](./IP-001/README.md).
 
 ## Активная навигация IP-001
 
