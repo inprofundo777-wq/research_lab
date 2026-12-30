@@ -37,4 +37,6 @@
 
 По [D294](../DECISIONS.md#ip-001-d294--lead-проба-2cor-и-реестр-внешних-задач-переданы-director) переданы отдельный [отчёт 2COR](../Research/2-Corinthians/2COR_Chat-Evidence-Preparation-v0.1.md) и [реестр 24 задач](./IP-001-2COR-External-Task-Register-v0.1.md) с отдельным решением о существенности семи U. Сверены 13/13 глав и 257/257 стиховых сегментов; 24/24 Q OPEN.
 
-По [D295](../DECISIONS.md#ip-001-d295--director-focused-route-check-d294-2cor-принято-как-подготовка) 2COR принята только как подготовка; 17 книг / 184 Q OPEN. Следующая проба 1COR назначена [D296](../DECISIONS.md#ip-001-d296--director-отдельная-полная-chat-first-проба-1cor-с-source-gate) после source gate. Verification и Stage 4 не открыты.
+По [D295](../DECISIONS.md#ip-001-d295--director-focused-route-check-d294-2cor-принято-как-подготовка) 2COR принята только как подготовка; 17 книг / 184 Q OPEN.
+
+По [D297](../DECISIONS.md#ip-001-d297--lead-проба-1cor-и-реестр-внешних-задач-переданы-director) переданы [проба 1COR](../Research/1-Corinthians/1COR_Chat-Evidence-Preparation-v0.1.md) и [реестр 18 адресных задач](./IP-001-1COR-External-Task-Register-v0.1.md) с отдельными зависимостями TEXT. Полный закреплённый SYN охватывает 437 стихов, 8 различий с YouVersion размечены. 18/18 Q OPEN. На очереди сверка Director. Verification и Stage 4 на паузе.
