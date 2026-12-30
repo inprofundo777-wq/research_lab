@@ -550,3 +550,40 @@ Verification/MV, capability-проба, независимый предметн�
 **Ownership:** Owner определяет возвращение к проверке; Lead сохраняет диспозицию открытых вопросов; Researcher завершил назначенный этап и не продолжает. Следующий активный маршрут Lead — только подготовка местной установки 2 Коринфянам по D048, без переноса выводов/групп/вопросов 1COR как схемы новой книги.
 
 Verification/MV, capability-проба, Stage 4, историческое/межкнижное сравнение, NT-T и книжное закрытие не разрешены. Деяния и Римлянам остаются на паузе. Дополнительного handoff Researcher не требуется; факт паузы отражается в местном/проектном паспортах.
+
+---
+
+## 1COR-D019 — Lead: source gate и адресное назначение Researcher по D296
+
+**31.12.2026 (Europe/Tallinn). SOURCE GATE PASSED FOR CURRENT DIGITAL CAPTURE / BOUNDED TEXTUAL PROBE ASSIGNED.** Исходное поручение [IP-001-D296](../../DECISIONS.md#ip-001-d296--director-отдельная-полная-chat-first-проба-1cor-с-source-gate), Owner D262, Protocol v0.2 §7 / R1/A §7, Role Registry и Output Contract D263. Researcher v0.1 — Scoped Active bounded textual probe. Lead координирует сдачу Director.
+
+| Вход | Commit | Blob | Точный readback Lead |
+|---|---|---|---|
+| [Snapshot](https://github.com/inprofundo777-wq/research_lab/blob/3dc15a702ab7e50091184654549ec54be8d3fe86/Research/IP-001/Planning/1COR-Fresh-Stage-0-3-Snapshot-2026-10-17.md) | `3dc15a702ab7e50091184654549ec54be8d3fe86` | `c62ccbe92a66277a5b7653af46937a869682cda2` | PASS |
+| [rr-000](https://github.com/inprofundo777-wq/research_lab/blob/f1f369d546d7387f1623200a9b1366eaa7f9dae5/Research/IP-001/Research/1-Corinthians/rr-000_1Corinthians_Stage0_Corpus_Map.md) | `f1f369d546d7387f1623200a9b1366eaa7f9dae5` | `234be8fbe87c216046c37b46e48171f5737ac16d` | PASS |
+| [rr-001](https://github.com/inprofundo777-wq/research_lab/blob/a44bea69f70725c2655deabf6b360111753e793e/Research/IP-001/Research/1-Corinthians/rr-001_1Corinthians_Primary_Observations.md) | `a44bea69f70725c2655deabf6b360111753e793e` | `d9ef840e5481b228adc32d372e4d2dd6c2019a3a` | PASS |
+| [rr-002](https://github.com/inprofundo777-wq/research_lab/blob/f9a9ed958d882015e4268dd16377833a38a27112/Research/IP-001/Research/1-Corinthians/rr-002_1Corinthians_Repetition_Stable_Evidence_Map.md) | `f9a9ed958d882015e4268dd16377833a38a27112` | `b2f4995707796abf66eb9143b8ef240ba79e6097` | PASS |
+| [rr-003](https://github.com/inprofundo777-wq/research_lab/blob/9182ae0c97b813b892b76c36af00f1a7bb2dc971/Research/IP-001/Research/1-Corinthians/rr-003_1Corinthians_Provisional_Groups.md) | `9182ae0c97b813b892b76c36af00f1a7bb2dc971` | `97a3512d1f4d3a7d82f5894cc12836300a08398e` | PASS |
+| [readiness](https://github.com/inprofundo777-wq/research_lab/blob/35ddcd123e0ac760780e716215d6f0e64142e2eb/Research/IP-001/Research/1-Corinthians/readiness_1Corinthians_C01_C02_v0.1.md) | `35ddcd123e0ac760780e716215d6f0e64142e2eb` | `db3562087c421eba776159e5c993a06fa3d0a102` | PASS |
+| [Полный текущий SYN](https://github.com/inprofundo777-wq/research_lab/blob/8f259e0d2b04f710618823cc3fe11acb2a6e0158/Research/IP-001/Research/1-Corinthians/source_1Corinthians_bible-by-SYN_capture-2026-12-31.md) | `8f259e0d2b04f710618823cc3fe11acb2a6e0158` | `359de0c998d659c142b94b819d564104fca1dc40` | PASS, точное содержимое |
+
+В живой версии bible.by SYN проверены 16/16 глав, 437/437 пронумерованных стихов, порядок, отсутствие пропусков и дублей. Публикация содержит все стихи, 16 контрольных сумм глав совпали с живым представлением. Метка сайта — Public Domain. Покрытие по главам: 31, 16, 23, 21, 13, 20, 40, 13, 27, 33, 34, 31, 13, 40, 58, 24. Для внешней проверки использован [СИНОД / SYNOD, версия 167 на YouVersion](https://www.bible.com/bible/167/1CO.1.SYNOD), главы 1–16. Сопоставлены одинаковые адреса с включением курсивных переводческих дополнений, без номеров, заголовков, примечаний и перекрёстных ссылок. Снято ударение U+0301 после NFD, затем NFC, нижний регистр, ё→е, пунктуация/символы → пробел, схлопывание пробелов. После нормализации **429 совпадений, 8 различий**. Ниже полный список различий нормализованных фрагментов в порядке bible.by → YouVersion.
+
+| Locus | bible.by SYN | YouVersion СИНОД 167 |
+|---|---|---|
+| 2:2 | не знающим | незнающим |
+| 2:13 | святого | святаго |
+| 4:21 | прийти | придти |
+| 6:19 | святого | святаго |
+| 8:7 | признающей | признающею |
+| 9:17 | не добровольно | недобровольно |
+| 13:12 | лицом | лицем |
+| 15:45 | душою | душею |
+
+UNKNOWN — точная печатная ревизия обоих цифровых представлений, их генеалогическая независимость и пословное тождество октябрьскому чтению. Допуск ограничен закреплённой текущей выдачей того же идентификатора SYN. Русская сверка не заменяет проверку греческих вариантов.
+
+**Объём посилен для одной книги при поэтапном чтении.** Полный проход 437/437, 18/18 Q, 52 C, 87 U, 28 R/S/NB/NM, 11 G с индивидуальной обратной навигацией, распределением условных C/U по узкому выводу и порогу существенности. Соблюсти разделение Q002/Q007/Q015, проверить Q018 отдельно, опираться на реально открытый основной греческий текст с контекстом, отделить нерешённые материальные варианты в TEXT-задачи. Переоценка исторических рангов, перенос решений по другим Павловым книгам и расширение корпуса не входят в пробу. Все Q остаются OPEN / NOT VERIFIED. При проблеме доступа или нагрузки — STOP/RETURN с точным остатком.
+
+**Раскрытие Lead.** Известны материалы предыдущих Павловых проб и локальный принятый слой 1COR. Их выводы не служат evidence по этой книге. Назначаемый Researcher до разбора раскрывает прежнюю экспозицию, проверяет доступ к указанным версиям и сохраняет локальную привязку каждого наблюдения. Приёмка Lead — подготовительная. Формальная Verification, Stage 4 и подбор оценщиков остаются за отдельным решением.
+
+**Сдача:** отдельный `1COR_Chat-Evidence-Preparation-v0.1.md` с точными входами, контрольным чтением, 18 локальными разборами и следом всех единиц. Lead оформляет отдельный реестр 18 задач, диспозицию и передачу Director.
