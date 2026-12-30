@@ -21,3 +21,5 @@
 | Stage 3 | [rr-003](https://github.com/inprofundo777-wq/research_lab/blob/13ac53c986d68a57e00a95f7795471546820c62e/Research/IP-001/Research/COL/rr-003_COL_Preliminary_Research_Groups.md); 7 групп PRELIMINARY / NOT VERIFIED, все 15 Q OPEN; ACCEPT по [COL-D012](./DECISIONS.md#col-d012--lead-accept-полного-stage-3-колоссянам); Stage 4/Verification не разрешены |
 
 Экспозиция прежних GAL/EPH/PHP и видимых примечаний источника раскрыта; конкретный старый COL ключ не выявлен. 1TH/2TH прошли собственные readiness и Stage 0–3. Проект границы 22 книг ещё не действует. Другие семь книг на рабочих паузах.
+
+**Текущая подготовка:** [COL report](./COL_Chat-Evidence-Preparation-v0.1.md) по D285 принят Director как подготовка [D286](../../DECISIONS.md#ip-001-d286--director-focused-route-check-d285-php-и-col-приняты-как-подготовка); [реестр 28 задач PHP/COL](../../Reports/IP-001-PHP-COL-External-Task-Register-v0.1.md). Все 15 Q OPEN / NOT VERIFIED; Verification и Stage 4 не начались.
