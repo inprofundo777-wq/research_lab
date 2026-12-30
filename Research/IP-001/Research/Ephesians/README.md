@@ -20,4 +20,4 @@
 
 **Ограничения:** все 18 Q открыты, L-RES OPEN; предметная Verification не выполнена. GAL на паузе после Stage 0–3 по D100; PHP Stage 1 разрешён Owner D109 и назначен Lead PHP-D003. Stage 4 и Verification EPH не разрешены. [Проект](../../README.md).
 
-**Текущий ограниченный маршрут:** [D290](../../DECISIONS.md#ip-001-d290--director-отдельная-полная-chat-first-проба-eph) поручает Lead полный chat-first проход EPH по 155 стихам и 18 Q. [Принятая очередь](../../Reports/IP-001-Verification-Needs-Portfolio-20-Books-v0.1.md#eph). Ожидаются отдельный отчёт и реестр внешних задач; при неполном охвате STOP/RETURN. Это не снимает рабочую паузу с Stage 4/Verification и не закрывает Q.
+**Подготовительная проба EPH.** Lead передал Director по [D291](../../DECISIONS.md#ip-001-d291--lead-проба-eph-и-реестр-внешних-задач-переданы-director) полный проход 6/6 глав, 155/155 стихов и 18/18 Q OPEN / NOT VERIFIED. Диспозиция **CHAT EVIDENCE PREPARED**. [Отдельный отчёт](./EPH_Chat-Evidence-Preparation-v0.1.md) · [Реестр 18 задач](../../Reports/IP-001-EPH-External-Task-Register-v0.1.md) · [EPH-D014](./DECISIONS.md#eph-d014--lead-полная-подготовительная-проба-по-d290).
