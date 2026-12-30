@@ -36,3 +36,5 @@
 По [D291](../DECISIONS.md#ip-001-d291--lead-проба-eph-и-реестр-внешних-задач-переданы-director) переданы отдельный [отчёт EPH](../Research/Ephesians/EPH_Chat-Evidence-Preparation-v0.1.md) и [реестр 18 задач](./IP-001-EPH-External-Task-Register-v0.1.md). Director [D292](../DECISIONS.md#ip-001-d292--director-focused-route-check-d291-eph-принято-как-подготовка) принял EPH как подготовку: 6/6 глав, 155/155 стихов, 18/18 Q OPEN.
 
 По [D294](../DECISIONS.md#ip-001-d294--lead-проба-2cor-и-реестр-внешних-задач-переданы-director) переданы отдельный [отчёт 2COR](../Research/2-Corinthians/2COR_Chat-Evidence-Preparation-v0.1.md) и [реестр 24 задач](./IP-001-2COR-External-Task-Register-v0.1.md) с отдельным решением о существенности семи U. Сверены 13/13 глав и 257/257 стиховых сегментов; 24/24 Q OPEN.
+
+По [D295](../DECISIONS.md#ip-001-d295--director-focused-route-check-d294-2cor-принято-как-подготовка) 2COR принята только как подготовка; 17 книг / 184 Q OPEN. Следующая проба 1COR назначена [D296](../DECISIONS.md#ip-001-d296--director-отдельная-полная-chat-first-проба-1cor-с-source-gate) после source gate. Verification и Stage 4 не открыты.
