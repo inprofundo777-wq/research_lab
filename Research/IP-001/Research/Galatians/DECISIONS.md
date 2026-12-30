@@ -442,3 +442,24 @@ Stage 4, Verification/MV/capability/P0, новая партия, история/
 Галатам поставлены на **рабочую паузу** после ACCEPT GAL-D011: все 30 C / 35 U / 13 записей Stage 2 / 5 предварительных G / 13 OPEN / NOT VERIFIED Q, immutable snapshot и смысловой паспорт сохраняются. Книга формально не закрыта. Verification/MV, Stage 4 и историческое/межкнижное сравнение не активированы; возвращение требует отдельного решения о scope/ресурсе.
 
 Действующая ветка Researcher переходит только к Stage 1 Ефесянам по EPH-D003; назначения по GAL прекращены. PHP и прежние книги сохраняют паузы. Ownership GAL → Owner до отдельного решения; карты обновлены.
+
+
+---
+
+## GAL-D013 — Lead: назначение на полную подготовительную пробу D287
+
+**30.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C / Scoped Active bounded textual probe. D287 по Owner D262, Protocol v0.2 §7, R1/A §7, Role Registry и Output Contract D263. Только GAL, 6/6 глав, 149/149 стихов и 13 Q. Все семь закреплённых входов прочитаны по указанным версиям и совпали по blob (шесть основных плюс смысловой паспорт).
+
+| Вход | Commit | Blob |
+|---|---|---|
+| [rr-000_Galatians_Stage0_Corpus_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/3d126fad6c91524009d1772c8ec2135c080b4cfa/Research/IP-001/Research/Galatians/rr-000_Galatians_Stage0_Corpus_Map.md) | `3d126fad6c91524009d1772c8ec2135c080b4cfa` | `644bd50c578e9ef08f14c3297340c4bef837cc76` |
+| [rr-001_Galatians_Primary_Observations.md](https://github.com/inprofundo777-wq/research_lab/blob/ce333db85e822a1a65fc4b14335b4b26738ea66a/Research/IP-001/Research/Galatians/rr-001_Galatians_Primary_Observations.md) | `ce333db85e822a1a65fc4b14335b4b26738ea66a` | `336ff948249b4a81da0c8d77aa0866762ceeea15` |
+| [rr-002_Galatians_Repetition_Stable_Evidence_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/759d29265cc6a5c43c97f8107d297ca3778aa1dd/Research/IP-001/Research/Galatians/rr-002_Galatians_Repetition_Stable_Evidence_Map.md) | `759d29265cc6a5c43c97f8107d297ca3778aa1dd` | `25daba4c4f6ed88364393fd826520fe2431291e3` |
+| [rr-003_Galatians_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/5a7c5202befe5d0d6915e67b6b84da79223f7420/Research/IP-001/Research/Galatians/rr-003_Galatians_Preliminary_Research_Groups.md) | `5a7c5202befe5d0d6915e67b6b84da79223f7420` | `1e188adc1aad14b2dd077f0f97069da0c61569bd` |
+| [source_Galatians_RST_bible-by_2026-10-25.md](https://github.com/inprofundo777-wq/research_lab/blob/27dd2bf22518b9747abab4afaa8c9712efdabdef/Research/IP-001/Research/Galatians/source_Galatians_RST_bible-by_2026-10-25.md) | `27dd2bf22518b9747abab4afaa8c9712efdabdef` | `2b721208c4663fe0f92b747f99b1a51af80280c9` |
+| [GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) | `52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5` | `a629e5604dfefed7e4cd2fbe1b4a42798885ae7c` |
+| [GAL-Смысловой-паспорт-Stage-0-3.md](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-%D0%A1%D0%BC%D1%8B%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82-Stage-0-3.md) | `52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5` | `06497e5da4801bc531780bc491e144c38b2b9e95` |
+
+**Доступ и нагрузка.** Доступны все шесть страниц контрольного СИНОД 167, полный закреплённый источник и принятая очередь. Полный проход реалистичен. Контрольные точки: сверка 149 стихов, Q001–Q007, Q008–Q013, полный readback результата. Проверить доступ к видимому основному NA28, записать все отличия и остаточную неопределённость печатного предка bible.by. При дефекте или перегрузке дать STOP с фактическим объёмом, остатком и требуемым решением Lead. Раскрыть знакомство с пилотом, собственными принятыми стадиями и соседними Павловыми пробами; не применять их как ключ. Время призвания и откровения не импортировать из Деяний.
+
+**Выход.** В `GAL_Chat-Evidence-Preparation-v0.1.md` представить полный словесный контроль с правилами нормализации, все 13 Q с принятым следом 35 U / 30 C → R/S/NB/NM/G, локальным контекстом, греческим основным текстом, альтернативами, субъектом, временем, типом и адресной задачей. Q002/Q009/Q010/Q011 условные P2. Все Q OPEN / NOT VERIFIED. Сдача Researcher → Lead с exact commit/blob/readback. Lead оформляет реестр, диспозицию и handoff Director. EPH, внешние обращения, оплаты, Verification, Stage 4 и закрытие вне назначения.
