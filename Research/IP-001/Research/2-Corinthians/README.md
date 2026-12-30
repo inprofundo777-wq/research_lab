@@ -1,3 +1,9 @@
+# Актуальный вход 2COR (30.12.2026)
+
+[Принятый snapshot Stage 0–3](../../Planning/2COR-Fresh-Stage-0-3-Snapshot-2026-10-24.md) и [местный журнал](./DECISIONS.md) фиксируют промежуточный книжный результат, 24 Q OPEN / NOT VERIFIED. Owner ранее поставил книгу на рабочую паузу после Stage 3. [D293](../../DECISIONS.md#ip-001-d293--director-отдельная-полная-chat-first-проба-2cor) поручает Lead только отдельную chat-first подготовку по 13 главам, 257 стихам, 24 Q и scoped triage семи неранжированных Q. Ожидаются самостоятельный отчёт, реестр адресных задач и handoff Director; при неполном охвате STOP/RETURN. Verification и Stage 4 не начались. Ниже сохранена историческая карта установки и раннего маршрута; её «следующий шаг» относится к состоянию того времени.
+
+---
+
 # IP-001 — Второе послание к Коринфянам: местный паспорт v0.1
 
 **Текущая навигация — 24.10.2026:** местная установка принята D053, C01/C02 CLOSED D006; Stage 0 R1 принят D010, Stage 1 R1 — D015, Stage 2 R1 — D020, **Stage 3 принят [D024](./DECISIONS.md#2cor-d024--lead-accept-stage-3-snapshot-и-смысловой-паспорт-owner)**. 6 предварительных G, 30 записей / 87 U / 58 C / 24 OPEN / NOT VERIFIED Q. [Snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/0922df64164ac082a6dcb6be8e7bcba49b83dbb9/Research/IP-001/Planning/2COR-Fresh-Stage-0-3-Snapshot-2026-10-24.md) и [смысловой паспорт Owner](https://github.com/inprofundo777-wq/research_lab/blob/0922df64164ac082a6dcb6be8e7bcba49b83dbb9/Research/IP-001/Research/2-Corinthians/2COR-Смысловой-паспорт-Stage-0-3.md) закреплены. **Ownership → Owner** для отдельного решения о паузе/дальнейшем маршруте. Книга не закрыта; Stage 4/Verification/MV/межкнижное сравнение не активированы; ACTS/ROM/1COR сохраняют паузы.
