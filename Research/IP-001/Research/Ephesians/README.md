@@ -19,3 +19,5 @@
 **Следующий шаг:** Ownership EPH → Owner; возвращение к проверке требует отдельного решения о scope/ресурсе. Researcher перешёл только к Stage 1 PHP по PHP-D003.
 
 **Ограничения:** все 18 Q открыты, L-RES OPEN; предметная Verification не выполнена. GAL на паузе после Stage 0–3 по D100; PHP Stage 1 разрешён Owner D109 и назначен Lead PHP-D003. Stage 4 и Verification EPH не разрешены. [Проект](../../README.md).
+
+**Текущий ограниченный маршрут:** [D290](../../DECISIONS.md#ip-001-d290--director-отдельная-полная-chat-first-проба-eph) поручает Lead полный chat-first проход EPH по 155 стихам и 18 Q. [Принятая очередь](../../Reports/IP-001-Verification-Needs-Portfolio-20-Books-v0.1.md#eph). Ожидаются отдельный отчёт и реестр внешних задач; при неполном охвате STOP/RETURN. Это не снимает рабочую паузу с Stage 4/Verification и не закрывает Q.
