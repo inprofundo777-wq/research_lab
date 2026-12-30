@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 30.12.2026 по [D284](../DECISIONS.md#ip-001-d284--director-две-самостоятельные-chat-first-пробы-php-и-col). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 30.12.2026 по [D285](../DECISIONS.md#ip-001-d285--lead-пробы-php-и-col-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -33,4 +33,8 @@
 
 ## Отдельные пробы 1TH и 2TH
 
-По [D282](../DECISIONS.md#ip-001-d282--lead-пробы-1th-и-2th-и-реестр-внешних-задач-переданы-director) Lead передал Director [1TH](./1TH/README.md), 89 стихов и 12/12 Q OPEN, и [2TH](./2TH/README.md), 47 стихов и 13/13 Q OPEN. [Реестр 25 задач](../Reports/IP-001-1TH-2TH-External-Task-Register-v0.1.md). Director [D283](../DECISIONS.md#ip-001-d283--director-focused-route-check-d282-1th-и-2th-приняты-как-подготовка) принял обе как подготовку. Двенадцать книг, 101/101 Q OPEN. Следующие две самостоятельные пробы [PHP](../DECISIONS.md#ip-001-d284--director-две-самостоятельные-chat-first-пробы-php-и-col) и [COL](../DECISIONS.md#ip-001-d284--director-две-самостоятельные-chat-first-пробы-php-и-col) назначены по D284 (104 и 95 стихов, 13 и 15 Q).
+По [D282](../DECISIONS.md#ip-001-d282--lead-пробы-1th-и-2th-и-реестр-внешних-задач-переданы-director) Lead передал Director [1TH](./1TH/README.md), 89 стихов и 12/12 Q OPEN, и [2TH](./2TH/README.md), 47 стихов и 13/13 Q OPEN. [Реестр 25 задач](../Reports/IP-001-1TH-2TH-External-Task-Register-v0.1.md). Director [D283](../DECISIONS.md#ip-001-d283--director-focused-route-check-d282-1th-и-2th-приняты-как-подготовка) принял обе как подготовку. Двенадцать книг, 101/101 Q OPEN.
+
+## Отдельные пробы PHP и COL
+
+По [D285](../DECISIONS.md#ip-001-d285--lead-пробы-php-и-col-и-реестр-внешних-задач-переданы-director) Lead передал Director [Филиппийцам](./Philippians/README.md), 104 стиха и 13/13 Q OPEN, и [Колоссянам](./COL/README.md), 95 стихов и 15/15 Q OPEN. [Реестр 28 задач](../Reports/IP-001-PHP-COL-External-Task-Register-v0.1.md). Передано 14 книжных проб (129/129 Q OPEN), из них 12 приняты Director как подготовка.
