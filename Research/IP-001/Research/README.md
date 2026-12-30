@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 29.12.2026 по [D281](../DECISIONS.md#ip-001-d281--director-две-самостоятельные-chat-first-пробы-1th-и-2th). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 30.12.2026 по [D282](../DECISIONS.md#ip-001-d282--lead-пробы-1th-и-2th-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -29,4 +29,8 @@
 
 ## Отдельная проба HEB
 
-[D278](../DECISIONS.md#ip-001-d278--director-отдельная-полная-chat-first-проба-heb) → [HEB](./HEB/README.md) → [D279](../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director). Lead передал Director полный проход, 13/13 глав, 303/303 стиха и 22/22 Q OPEN; [D280](../DECISIONS.md#ip-001-d280--director-focused-route-check-d279-heb-принято-как-подготовка) принял это как подготовку. [Реестр задач](../Reports/IP-001-HEB-External-Task-Register-v0.1.md). Director принял десять книжных проб как подготовку (76/76 OPEN Q). [D281](../DECISIONS.md#ip-001-d281--director-две-самостоятельные-chat-first-пробы-1th-и-2th) назначает следующие две самостоятельные пробы [1TH](./1TH/README.md) и [2TH](./2TH/README.md): 89 и 47 стихов, 12 и 13 Q. Verification и Stage 4 не начались.
+[D278](../DECISIONS.md#ip-001-d278--director-отдельная-полная-chat-first-проба-heb) → [HEB](./HEB/README.md) → [D279](../DECISIONS.md#ip-001-d279--lead-проба-heb-и-реестр-внешних-задач-переданы-director). Lead передал Director полный проход, 13/13 глав, 303/303 стиха и 22/22 Q OPEN; [D280](../DECISIONS.md#ip-001-d280--director-focused-route-check-d279-heb-принято-как-подготовка) принял это как подготовку. [Реестр задач](../Reports/IP-001-HEB-External-Task-Register-v0.1.md). Director принял десять книжных проб как подготовку (76/76 OPEN Q). Verification и Stage 4 не начались.
+
+## Отдельные пробы 1TH и 2TH
+
+По [D282](../DECISIONS.md#ip-001-d282--lead-пробы-1th-и-2th-и-реестр-внешних-задач-переданы-director) Lead передал Director [1TH](./1TH/README.md), 89 стихов и 12/12 Q OPEN, и [2TH](./2TH/README.md), 47 стихов и 13/13 Q OPEN. [Реестр 25 задач](../Reports/IP-001-1TH-2TH-External-Task-Register-v0.1.md). Вместе передано 12 книжных проб (101/101 Q OPEN), из них 10 приняты Director как подготовка.
