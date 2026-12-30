@@ -270,3 +270,23 @@ Lead ACCEPT/RETURN всего COL-S3-OC-v0.1 с точными G/записям�
 ## COL-D013 — Lead: snapshot Stage 0–3 и смысловой паспорт закреплены
 
 **28.11.2026 (Europe/Tallinn).** После COL-D012 закреплён самостоятельный [COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md](https://github.com/inprofundo777-wq/research_lab/blob/b23a3ab690208ed19bb0dd645a65e945f26485de/Research/IP-001/Research/COL/COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md), commit `b23a3ab690208ed19bb0dd645a65e945f26485de`, blob `524fc2ab5db47adc2bd35adef68e11a37b2d78c3`. Он фиксирует immutable RST/rr-000–003, решения Stage 0–3, семь предварительных групп, все 7 отдельные NM, 15 OPEN Q с очередью 12 P1/3 условных P2, L-RES OPEN и пределы. **COL Stage 0–3 ACCEPT / SNAPSHOT PINNED; NOT VERIFIED / BOOK NOT CLOSED.** Следующий адресат в пакете D132 — Lead для местных gates 1TH/2TH, затем цельный handoff Owner; промежуточного Owner gate для COL нет. Stage 4/Verification/межкнижный синтез не разрешены.
+
+
+---
+
+## COL-D014 — Lead: отдельное назначение на подготовительную пробу D284
+
+**30.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C / Scoped Active bounded textual probe. D284 по полномочию Owner D262, Protocol v0.2 §7, R1/A §7, Role Registry и Output Contract D263. Только COL, 4/4 главы, 95/95 стихов, Q001–Q015 OPEN / NOT VERIFIED. Все 6 входов прочитаны по указанным версиям и совпали по blob.
+
+| Вход | Commit | Blob |
+|---|---|---|
+| [source_COL_RST_2026-11-27.md](https://github.com/inprofundo777-wq/research_lab/blob/45a5a6da65f912e684db6d94fe5aef537299d9b3/Research/IP-001/Research/COL/source_COL_RST_2026-11-27.md) | `45a5a6da65f912e684db6d94fe5aef537299d9b3` | `761b7e4318d6fcfd9fbfc784ebe8708112086a9b` |
+| [rr-000_COL_Stage0_Corpus_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/5b60ce0f93f6c8d7e1c56701a1e9959049f4a4c2/Research/IP-001/Research/COL/rr-000_COL_Stage0_Corpus_Map.md) | `5b60ce0f93f6c8d7e1c56701a1e9959049f4a4c2` | `60c099f72cc0bee8aa426288b9a40a21faade658` |
+| [rr-001_COL_Primary_Observations.md](https://github.com/inprofundo777-wq/research_lab/blob/cf427823c952e1edfb7dc2b9f38e5e7ecb8508c8/Research/IP-001/Research/COL/rr-001_COL_Primary_Observations.md) | `cf427823c952e1edfb7dc2b9f38e5e7ecb8508c8` | `77d814a514c8584a4dbb355c36c77b62f4ff6e60` |
+| [rr-002_COL_Repetition_Stable_Evidence_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/244aa22febdcaf247b178b78170e0fe63cf734f7/Research/IP-001/Research/COL/rr-002_COL_Repetition_Stable_Evidence_Map.md) | `244aa22febdcaf247b178b78170e0fe63cf734f7` | `06747f5670c77dfa22c333b84fe3b9fbb4644096` |
+| [rr-003_COL_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/13ac53c986d68a57e00a95f7795471546820c62e/Research/IP-001/Research/COL/rr-003_COL_Preliminary_Research_Groups.md) | `13ac53c986d68a57e00a95f7795471546820c62e` | `b7271c8b99705de9075bd8357bad1a304275f74b` |
+| [COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md](https://github.com/inprofundo777-wq/research_lab/blob/b23a3ab690208ed19bb0dd645a65e945f26485de/Research/IP-001/Research/COL/COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md) | `b23a3ab690208ed19bb0dd645a65e945f26485de` | `524fc2ab5db47adc2bd35adef68e11a37b2d78c3` |
+
+**Доступ и нагрузка.** Доступны все четыре главы СИНОД 167 и полный принятый текст с очередью. Полный проход реалистичен. Проверить доступ к основному NA28 по всем главам. При существенном дефекте или перегрузке дать локальный STOP с объёмом и остатком → Lead. Исторический печатный предок bible.by неизвестен. Раскрыть прежнюю экспозицию, в том числе прежнее знакомство с Флп 1:6 и соседними Павловыми пробами; классификацию соседней книги не переносить.
+
+**Выход.** В `COL_Chat-Evidence-Preparation-v0.1.md` представить полный пронумерованный стиховой контроль, метод нормализации, все обнаруженные расхождения и точные контекст/греческий основной текст, принятый след, приоритет, альтернативы, эффект и проверочную задачу по каждой Q. Различить субъект и время, действие/роль/отношение/результат. При материальной вариантной зависимости указать точный TEXT-запрос, не подменять аппарат основным текстом. Принятая очередь содержит 15 Q, включая Q015 4:3–4. Q001/Q007/Q015 условные P2. Сдача Researcher → Lead с exact commit/blob/readback. Внешние обращения, оплаты, Verification, Stage 4 и закрытие вне назначения.
