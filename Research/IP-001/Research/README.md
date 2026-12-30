@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 30.12.2026 по [D288](../DECISIONS.md#ip-001-d288--lead-проба-gal-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 30.12.2026 по [D290](../DECISIONS.md#ip-001-d290--director-отдельная-полная-chat-first-проба-eph). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -41,4 +41,4 @@
 
 ## Отдельная проба GAL
 
-По [D288](../DECISIONS.md#ip-001-d288--lead-проба-gal-и-реестр-внешних-задач-переданы-director) Lead передал Director [Галатам](./Galatians/README.md), 6/6 глав, 149/149 стихов и 13/13 Q OPEN. [Реестр 13 задач](../Reports/IP-001-GAL-External-Task-Register-v0.1.md). Передано 15 книжных проб (142/142 Q OPEN), из них 14 приняты Director как подготовка.
+По [D288](../DECISIONS.md#ip-001-d288--lead-проба-gal-и-реестр-внешних-задач-переданы-director) Lead передал Director [Галатам](./Galatians/README.md), 6/6 глав, 149/149 стихов и 13/13 Q OPEN. [Реестр 13 задач](../Reports/IP-001-GAL-External-Task-Register-v0.1.md). Director [D289](../DECISIONS.md#ip-001-d289--director-focused-route-check-d288-gal-принято-как-подготовка) принял GAL как подготовку. Пятнадцать книг, 142/142 Q OPEN. Следующий полный отдельный проход — [EPH](./Ephesians/README.md) по [D290](../DECISIONS.md#ip-001-d290--director-отдельная-полная-chat-first-проба-eph), 155 стихов и 18 Q.
