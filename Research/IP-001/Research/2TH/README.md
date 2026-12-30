@@ -6,7 +6,7 @@
 
 **READINESS и Stage 0–3 ACCEPT; SNAPSHOT PINNED; WORKING PAUSE** по [2TH-D013](./DECISIONS.md#2th-d013--lead-accept-полного-stage-3-2-фессалоникийцам), [2TH-D014](./DECISIONS.md#2th-d014--lead-snapshot-stage-03-и-смысловой-паспорт-закреплены) и [IP-001-D167](../../DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут). [Закреплённый snapshot и смысловой паспорт](./2TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-04.md). 13 Q остаются OPEN / NOT VERIFIED; Verification, Stage 4 и книжное закрытие не выполнены.
 
-**CHAT EVIDENCE PREPARED** по D281. Сверены 47/47 стихов, рассмотрены 13/13 вопросов. Lead передал результат Director по [D282](../../DECISIONS.md#ip-001-d282--lead-пробы-1th-и-2th-и-реестр-внешних-задач-переданы-director). Все Q OPEN / NOT VERIFIED.
+**CHAT EVIDENCE PREPARED** по D281. Сверены 47/47 стихов, рассмотрены 13/13 вопросов. Lead передал результат Director по [D282](../../DECISIONS.md#ip-001-d282--lead-пробы-1th-и-2th-и-реестр-внешних-задач-переданы-director); Director [D283](../../DECISIONS.md#ip-001-d283--director-focused-route-check-d282-1th-и-2th-приняты-как-подготовка) принял его как подготовку. Все Q OPEN / NOT VERIFIED.
 
 ## Действующие файлы
 
