@@ -1,5 +1,11 @@
 # Колоссянам — книжный цикл IP-001
 
+**CHAT EVIDENCE PREPARED** по D284. Сверены 95/95 стихов, рассмотрены 15/15 вопросов. Lead передал результат Director по [D285](../../DECISIONS.md#ip-001-d285--lead-пробы-php-и-col-и-реестр-внешних-задач-переданы-director). Все Q OPEN / NOT VERIFIED.
+
+- [Подготовительная проба COL](./COL_Chat-Evidence-Preparation-v0.1.md)
+- [Реестр 28 внешних задач](../../Reports/IP-001-PHP-COL-External-Task-Register-v0.1.md)
+- [Местная диспозиция COL-D015](./DECISIONS.md#col-d015--lead-отдельная-подготовительная-проба-по-d284)
+
 **Сверено 28.11.2026:** [COL-D001](./DECISIONS.md#col-d001--lead-readiness-принята-допуск-к-stage-0-до-отбора) / [IP-001-D129](../../DECISIONS.md#ip-001-d129--lead-readiness-col-принята-полный-stage-0-допущен). C-AUTH/C-SRC/C-EXP/C-SEQ COL закрыты до отбора. **Stage 0 ACCEPT по [COL-D003](./DECISIONS.md#col-d003--lead-accept-stage-0-колоссянам-следующий-gate-owner).**
 
 [Полная rr-000](https://github.com/inprofundo777-wq/research_lab/blob/5b60ce0f93f6c8d7e1c56701a1e9959049f4a4c2/Research/IP-001/Research/COL/rr-000_COL_Stage0_Corpus_Map.md): 4/4, 95 стихов, 20 C / 15 OPEN Q. Stage 0–3 приняты; [закреплённый snapshot и смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/b23a3ab690208ed19bb0dd645a65e945f26485de/Research/IP-001/Research/COL/COL_Stage0-3_Snapshot_and_Semantic_Passport_2026-11-28.md). Пакетный [handoff трёх книг](../../Reports/IP-001-COL-1TH-2TH-Stage0-3-Package-Handoff-2026-12-04.md) принят Owner для рабочей паузы [D167](../../DECISIONS.md#ip-001-d167--owner-пакет-col1th2th-принят-до-stage-3-следующая-тройка-и-волновой-маршрут); 15 Q OPEN / NOT VERIFIED, Verification и книжное закрытие впереди.
