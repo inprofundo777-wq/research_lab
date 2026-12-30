@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 30.12.2026 по [D293](../DECISIONS.md#ip-001-d293--director-отдельная-полная-chat-first-проба-2cor). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 30.12.2026 по [D294](../DECISIONS.md#ip-001-d294--lead-проба-2cor-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -45,4 +45,8 @@
 
 ## Отдельная проба EPH
 
-По [D291](../DECISIONS.md#ip-001-d291--lead-проба-eph-и-реестр-внешних-задач-переданы-director) Lead передал Director [Ефесянам](./Ephesians/README.md), 6/6 глав, 155/155 стихов и 18/18 Q OPEN. [Реестр 18 задач](../Reports/IP-001-EPH-External-Task-Register-v0.1.md). Director [D292](../DECISIONS.md#ip-001-d292--director-focused-route-check-d291-eph-принято-как-подготовка) принял EPH как подготовку. Шестнадцать книг, 160/160 Q OPEN. Следующий полный отдельный проход — [2COR](./2-Corinthians/README.md) по [D293](../DECISIONS.md#ip-001-d293--director-отдельная-полная-chat-first-проба-2cor), 257 стихов, 24 Q и scoped triage семи U.
+По [D291](../DECISIONS.md#ip-001-d291--lead-проба-eph-и-реестр-внешних-задач-переданы-director) Lead передал Director [Ефесянам](./Ephesians/README.md), 6/6 глав, 155/155 стихов и 18/18 Q OPEN. [Реестр 18 задач](../Reports/IP-001-EPH-External-Task-Register-v0.1.md). Director [D292](../DECISIONS.md#ip-001-d292--director-focused-route-check-d291-eph-принято-как-подготовка) принял EPH как подготовку. Шестнадцать книг, 160/160 Q OPEN.
+
+## Отдельная проба 2COR
+
+По [D294](../DECISIONS.md#ip-001-d294--lead-проба-2cor-и-реестр-внешних-задач-переданы-director) Lead передал Director [2 Коринфянам](./2-Corinthians/README.md), 13/13 глав, 257/257 стиховых сегментов и 24/24 Q OPEN. [Реестр 24 задач и триаж семи U](../Reports/IP-001-2COR-External-Task-Register-v0.1.md). Всего передано 17 книжных проб (184/184 Q OPEN), из них 16 приняты Director как подготовка.
