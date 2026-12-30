@@ -21,3 +21,5 @@
 
 
 **Принятый срез GAL:** [snapshot Stage 0–3](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Planning/GAL-Fresh-Stage-0-3-Snapshot-2026-11-20.md) · [смысловой паспорт](https://github.com/inprofundo777-wq/research_lab/blob/52f8ce11b3d5359c76a0f6b043f5970e8a0f20d5/Research/IP-001/Research/Galatians/GAL-Смысловой-паспорт-Stage-0-3.md). GAL-D011 / IP-001-D099. Рабочая пауза GAL подтверждена Owner D100; EPH/PHP и прежние книги сохраняют свои паузы.
+
+**Текущий ограниченный маршрут:** [D287](../../DECISIONS.md#ip-001-d287--director-отдельная-полная-chat-first-проба-gal) поручает Lead полный chat-first проход GAL по 149 стихам и 13 Q. [Принятая очередь](../../Reports/IP-001-Verification-Needs-Portfolio-20-Books-v0.1.md#gal). Ожидаются отдельный отчёт и реестр внешних задач; при неполном охвате STOP/RETURN. Это не снимает рабочую паузу с Stage 4/Verification и не закрывает Q.
