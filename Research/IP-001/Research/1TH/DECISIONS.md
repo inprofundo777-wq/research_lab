@@ -319,3 +319,23 @@ Stage 4, Verification/MV, назначение оценщиков, межкни�
 
 1TH Researcher остановлен. Следующий адресат по пакету D132 — Lead для собственного readiness/source/disclosure gate 2TH, затем её Stage 0–3 и цельный handoff Owner. 2TH не наследует pins, evidence или приёмки COL/1TH. Stage 4, Verification/MV, назначение оценщиков, межкнижный синтез, NT-T и книжное закрытие не разрешены.
 
+
+
+---
+
+## 1TH-D015 — Lead: отдельное назначение на подготовительную пробу D281
+
+**30.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C / Scoped Active bounded textual probe. Основание IP-001-D281, D262, Protocol v0.2 §7, R1/A §7, Role Registry и Output Contract D263. Только 1TH, 5/5 глав, 89/89 стихов, Q001–Q012 OPEN / NOT VERIFIED. Все шесть входов прочитаны по указанным версиям и совпали по blob.
+
+| Вход | Commit | Blob |
+|---|---|---|
+| [source_1TH_RST_2026-11-28.md](https://github.com/inprofundo777-wq/research_lab/blob/18ba831006c491d8538cb48da986570c528d7fa3/Research/IP-001/Research/1TH/source_1TH_RST_2026-11-28.md) | `18ba831006c491d8538cb48da986570c528d7fa3` | `16fc8b2896eb1ba43dcee0fcf45e5bebfcbf30c6` |
+| [rr-000_1TH_Stage0_Corpus_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/56e734ee4f04545ab9d27b64c49e9594bd611de8/Research/IP-001/Research/1TH/rr-000_1TH_Stage0_Corpus_Map.md) | `56e734ee4f04545ab9d27b64c49e9594bd611de8` | `2192e45ccbc57048f693aa6eba2f670bbae011f7` |
+| [rr-001_1TH_Primary_Observations.md](https://github.com/inprofundo777-wq/research_lab/blob/2c81f50dd1f626cc0ed5ee26990e094d0255721b/Research/IP-001/Research/1TH/rr-001_1TH_Primary_Observations.md) | `2c81f50dd1f626cc0ed5ee26990e094d0255721b` | `f4ccb51b6669672bd5951a4ce35e889cf66429fc` |
+| [rr-002_1TH_Repetition_Stable_Evidence_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/19258beca581a13bc21bc57dcbfedb01a355a80b/Research/IP-001/Research/1TH/rr-002_1TH_Repetition_Stable_Evidence_Map.md) | `19258beca581a13bc21bc57dcbfedb01a355a80b` | `f766873c1b7505488c0d45027a8ef4c2cff08b26` |
+| [rr-003_1TH_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/f76dc0cc45072d0475e1285a09ff5ade118c752e/Research/IP-001/Research/1TH/rr-003_1TH_Preliminary_Research_Groups.md) | `f76dc0cc45072d0475e1285a09ff5ade118c752e` | `fb14684f65f4bc6b9fd2f249bb9c8784220a9ab3` |
+| [1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md](https://github.com/inprofundo777-wq/research_lab/blob/be69f9b73e5552600f2c4975d426ba400245b7c8/Research/IP-001/Research/1TH/1TH_Stage0-3_Snapshot_and_Semantic_Passport_2026-12-02.md) | `be69f9b73e5552600f2c4975d426ba400245b7c8` | `7e69911a3f6be5c454a09b441503118c67d06669` |
+
+**Доступ и нагрузка.** Все 5 глав СИНОД 167 доступны для контроля, исходный файл и полная принятая Q-очередь доступны. Полный проход реалистичен. До вывода подтвердить доступ к основному NA28 по всем нужным главам. При неполноте, материальном дефекте или перегрузке дать локальный STOP с точным остатком → Lead. Различить точную редакцию контроля и неизвестный печатный предок bible.by. Исполнитель раскрывает знакомство с прежними стадиями, поручением и соседними пробами. Вывод соседней книги о референте Господа не переносится.
+
+**Выход.** Отдельный `1TH_Chat-Evidence-Preparation-v0.1.md`: полный контроль 89 стихов с нормализацией и всеми остаточными различиями, точный принятый след каждой Q и её приоритет, ближайший греческий контекст, референт, действие/роль/отношение/результат, время, сильнейшая альтернатива и решающее свидетельство. Отдельно удержать Божье действие, посредничество, молитвенную модальность и пассивы. Q002/Q012 условные P2 при сохранении узкой границы будущего вывода. Сдача Researcher → Lead с точным commit/blob/readback. Lead оформляет отдельную диспозицию, реестр и передачу Director. Внешние обращения, оплаты, Verification, Stage 4 и закрытие вне назначения.
