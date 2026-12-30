@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 31.12.2026 по [D295](../DECISIONS.md#ip-001-d295--director-focused-route-check-d294-2cor-принято-как-подготовка) и [D296](../DECISIONS.md#ip-001-d296--director-отдельная-полная-chat-first-проба-1cor-с-source-gate). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 31.12.2026 по [D295](../DECISIONS.md#ip-001-d295--director-focused-route-check-d294-2cor-принято-как-подготовка) и [D297](../DECISIONS.md#ip-001-d297--lead-проба-1cor-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -49,4 +49,8 @@
 
 ## Отдельная проба 2COR
 
-По [D294](../DECISIONS.md#ip-001-d294--lead-проба-2cor-и-реестр-внешних-задач-переданы-director) Lead передал Director [2 Коринфянам](./2-Corinthians/README.md), 13/13 глав, 257/257 стиховых сегментов и 24/24 Q OPEN. [Реестр 24 задач и триаж семи U](../Reports/IP-001-2COR-External-Task-Register-v0.1.md). Все 17 книжных проб (184/184 Q OPEN) приняты Director как подготовка. Далее — 1COR по D296 с предварительным source gate; формальная Verification не начата.
+По [D294](../DECISIONS.md#ip-001-d294--lead-проба-2cor-и-реестр-внешних-задач-переданы-director) Lead передал Director [2 Коринфянам](./2-Corinthians/README.md), 13/13 глав, 257/257 стиховых сегментов и 24/24 Q OPEN. [Реестр 24 задач и триаж семи U](../Reports/IP-001-2COR-External-Task-Register-v0.1.md). Все 17 книжных проб (184/184 Q OPEN) приняты Director как подготовка. Формальная Verification не начата.
+
+## Отдельная проба 1COR
+
+По [D297](../DECISIONS.md#ip-001-d297--lead-проба-1cor-и-реестр-внешних-задач-переданы-director) Lead передал Director [1 Коринфянам](./1-Corinthians/README.md), 16/16 глав, 437/437 стихов русского SYN и основного NA28, 18/18 Q OPEN. [Отчёт](./1-Corinthians/1COR_Chat-Evidence-Preparation-v0.1.md) и [реестр 18 задач](../Reports/IP-001-1COR-External-Task-Register-v0.1.md). Всего передано 18 проб / 202 Q OPEN. Дальше — сверка Director.
