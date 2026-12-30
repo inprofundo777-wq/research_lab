@@ -378,3 +378,24 @@ Lead принимает либо возвращает весь PHP-S3-OC-v0.1 с
 **Дата:** 24.11.2026 (Europe/Tallinn). **Полномочие:** прямое решение Owner, записанное как [IP-001-D121](../../DECISIONS.md#ip-001-d121--owner-филиппийцам-на-рабочей-паузе-после-stage-3). После ACCEPT PHP-D011 и закрепления snapshot/паспорта PHP-D012 книжный цикл **Stage 0–3 ACCEPTED / WORKING PAUSE**.
 
 Закреплённые результаты остаются предварительными: 6 групп, 15 записей, 33 U / 21 C / 13 OPEN / NOT VERIFIED Q; L-RES OPEN. Ownership — Owner. Ожидается подготовка следующего задания Director; никакой новый этап этим ожиданием не активирован. Возобновление требует отдельного точного решения Owner. Researcher остановлен, Lead не назначает продолжение самостоятельно. Stage 4/Verification/MV/capability/P0, новая партия, историческое/межкнижное сравнение/NT-T и книжное закрытие не разрешены. Другие книги на прежних паузах.
+
+
+---
+
+## PHP-D014 — Lead: отдельное назначение на подготовительную пробу D284
+
+**30.12.2026 (Europe/Tallinn).** Researcher v0.1 / Package C / Scoped Active bounded textual probe. D284 по полномочию Owner D262, Protocol v0.2 §7, R1/A §7, Role Registry и Output Contract D263. Только PHP, 4/4 главы, 104/104 стихов, Q001–Q013 OPEN / NOT VERIFIED. Все 7 входов прочитаны по указанным версиям и совпали по blob.
+
+| Вход | Commit | Blob |
+|---|---|---|
+| [rr-000_Philippians_Stage0_Corpus_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/4aeb4be811646a3aaf4f5be7be8572c5b36a00b6/Research/IP-001/Research/Philippians/rr-000_Philippians_Stage0_Corpus_Map.md) | `4aeb4be811646a3aaf4f5be7be8572c5b36a00b6` | `cffd5f8d047e043e45fc6b8169d2ebe66e475a50` |
+| [rr-001_Philippians_Primary_Observations.md](https://github.com/inprofundo777-wq/research_lab/blob/fc10a2dd211bf67f4419f33850c606e2b7a97d64/Research/IP-001/Research/Philippians/rr-001_Philippians_Primary_Observations.md) | `fc10a2dd211bf67f4419f33850c606e2b7a97d64` | `ef62bf83c79f031ee1a7825591269754a5472255` |
+| [rr-002_Philippians_Repetition_Stable_Evidence_Map.md](https://github.com/inprofundo777-wq/research_lab/blob/f2c0391b47df2f093e438378981e51ce80c115ef/Research/IP-001/Research/Philippians/rr-002_Philippians_Repetition_Stable_Evidence_Map.md) | `f2c0391b47df2f093e438378981e51ce80c115ef` | `4dad142897f14cea493f782cef0d4ab9bed5e597` |
+| [rr-003_Philippians_Preliminary_Research_Groups.md](https://github.com/inprofundo777-wq/research_lab/blob/d284c419073d2380a03c7c60434ba277764bcc82/Research/IP-001/Research/Philippians/rr-003_Philippians_Preliminary_Research_Groups.md) | `d284c419073d2380a03c7c60434ba277764bcc82` | `7a83cbcbd9b3ae44899f137acfb8226d0e3cb88d` |
+| [source_Philippians_RST_bible-by_2026-11-16.md](https://github.com/inprofundo777-wq/research_lab/blob/d8c76191f8e704ca7db5145b509d9e24df8e41d7/Research/IP-001/Research/Philippians/source_Philippians_RST_bible-by_2026-11-16.md) | `d8c76191f8e704ca7db5145b509d9e24df8e41d7` | `9b335e54d94e715275c42d2b66be0897b26b0643` |
+| [PHP-Fresh-Stage-0-3-Snapshot-2026-11-24.md](https://github.com/inprofundo777-wq/research_lab/blob/4d3112a3df0b6695de75678af222e6c29d258329/Research/IP-001/Planning/PHP-Fresh-Stage-0-3-Snapshot-2026-11-24.md) | `4d3112a3df0b6695de75678af222e6c29d258329` | `bbd0d55f386f9c5b09059c668a55647fb9a6f7ee` |
+| [PHP-Смысловой-паспорт-Stage-0-3.md](https://github.com/inprofundo777-wq/research_lab/blob/032f87178ed74341637cfa531979badee4b4c92d/Research/IP-001/Research/Philippians/PHP-%D0%A1%D0%BC%D1%8B%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82-Stage-0-3.md) | `032f87178ed74341637cfa531979badee4b4c92d` | `6454bea9de037f343967b4dd9829cc9bdcd506cf` |
+
+**Доступ и нагрузка.** Доступны все четыре главы СИНОД 167 и полный принятый текст с очередью. Полный проход реалистичен. Проверить доступ к основному NA28 по всем главам. При существенном дефекте или перегрузке дать локальный STOP с объёмом и остатком → Lead. Исторический печатный предок bible.by неизвестен. Раскрыть прежнюю экспозицию, в том числе прежнее знакомство с Флп 1:6 и соседними Павловыми пробами; классификацию соседней книги не переносить.
+
+**Выход.** В `PHP_Chat-Evidence-Preparation-v0.1.md` представить полный пронумерованный стиховой контроль, метод нормализации, все обнаруженные расхождения и точные контекст/греческий основной текст, принятый след, приоритет, альтернативы, эффект и проверочную задачу по каждой Q. Различить субъект и время, действие/роль/отношение/результат. При материальной вариантной зависимости указать точный TEXT-запрос, не подменять аппарат основным текстом. Точное место Флп 1:6 не решается по памяти. Молитвенная и будущая модальность сохраняются; условные P2 по принятой очереди. Сдача Researcher → Lead с exact commit/blob/readback. Внешние обращения, оплаты, Verification, Stage 4 и закрытие вне назначения.
