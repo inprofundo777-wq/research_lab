@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 31.12.2026 по [D298](../DECISIONS.md#ip-001-d298--director-focused-route-check-d297-1cor-принято-как-подготовка) / [D300](../DECISIONS.md#ip-001-d300--lead-проба-rom-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 31.12.2026 по [D301](../DECISIONS.md#ip-001-d301--director-focused-route-check-d300-rom-принято-как-подготовка) / [D302](../DECISIONS.md#ip-001-d302--director-отдельная-полная-chat-first-проба-acts). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -57,4 +57,4 @@
 
 ## Отдельная проба ROM
 
-По [D300](../DECISIONS.md#ip-001-d300--lead-проба-rom-и-реестр-внешних-задач-переданы-director) Lead передал Director [Римлянам](./Romans/README.md), 16 глав, 433 стиха SYN, девять Q OPEN. [Отчёт](./Romans/ROM_Chat-Evidence-Preparation-v0.1.md) · [Реестр и четыре диспозиции существенности](../Reports/IP-001-ROM-External-Task-Register-v0.1.md). Всего передано 19 проб / 211 Q OPEN. Дальше — сверка Director.
+По [D300](../DECISIONS.md#ip-001-d300--lead-проба-rom-и-реестр-внешних-задач-переданы-director) Lead передал Director [Римлянам](./Romans/README.md), 16 глав, 433 стиха SYN, девять Q OPEN. [Отчёт](./Romans/ROM_Chat-Evidence-Preparation-v0.1.md) · [Реестр и четыре диспозиции существенности](../Reports/IP-001-ROM-External-Task-Register-v0.1.md). Все 19 проб / 211 Q OPEN приняты Director как подготовка по D301. Далее ACTS по D302: 28 глав, 11 поводов, полный source/load gate.
