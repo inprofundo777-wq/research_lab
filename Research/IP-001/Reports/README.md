@@ -45,4 +45,6 @@
 
 По [D300](../DECISIONS.md#ip-001-d300--lead-проба-rom-и-реестр-внешних-задач-переданы-director) переданы [отчёт ROM](../Research/Romans/ROM_Chat-Evidence-Preparation-v0.1.md) и [реестр девяти задач](./IP-001-ROM-External-Task-Register-v0.1.md) с четырьмя диспозициями существенности. Полный закреплённый SYN охватывает 433 стиха, зарегистрированы 16 различий с YouVersion. Девять Q OPEN. Следующий шаг — сверка Director. Verification и Stage 4 на паузе.
 
-По [D301](../DECISIONS.md#ip-001-d301--director-focused-route-check-d300-rom-принято-как-подготовка) ROM принята только как подготовка; 19 книг / 211 Q OPEN. Следующая ACTS-проба назначена [D302](../DECISIONS.md#ip-001-d302--director-отдельная-полная-chat-first-проба-acts) с полным source/load gate. C0/MV, Verification и Stage 4 не открыты.
+По [D301](../DECISIONS.md#ip-001-d301--director-focused-route-check-d300-rom-принято-как-подготовка) ROM принята только как подготовка; 19 книг / 211 Q OPEN.
+
+По [D303](../DECISIONS.md#ip-001-d303--lead-проба-acts-и-реестр-внешних-задач-переданы-director) переданы [отчёт ACTS](../Research/ACTS/ACTS_Chat-Evidence-Preparation-v0.1.md) и [реестр 11 задач](./IP-001-ACTS-External-Task-Register-v0.1.md) с отдельными TEXT-зависимостями. Полный закреплённый SYN охватывает 1 006 стихов, зарегистрировано 61 различие с YouVersion. Все 11 поводов OPEN. Следующий шаг — сверка Director. C0/MV, Verification и Stage 4 на паузе.
