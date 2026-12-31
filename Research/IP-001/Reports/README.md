@@ -41,4 +41,6 @@
 
 По [D297](../DECISIONS.md#ip-001-d297--lead-проба-1cor-и-реестр-внешних-задач-переданы-director) переданы [проба 1COR](../Research/1-Corinthians/1COR_Chat-Evidence-Preparation-v0.1.md) и [реестр 18 адресных задач](./IP-001-1COR-External-Task-Register-v0.1.md) с отдельными зависимостями TEXT. Полный закреплённый SYN охватывает 437 стихов, 8 различий с YouVersion размечены. 18/18 Q OPEN. На очереди сверка Director. Verification и Stage 4 на паузе.
 
-По [D298](../DECISIONS.md#ip-001-d298--director-focused-route-check-d297-1cor-принято-как-подготовка) 1COR принята только как подготовка; 18 книг / 202 Q OPEN. Следующая ROM-проба назначена [D299](../DECISIONS.md#ip-001-d299--director-rom-chat-first-проба-с-source-gate-и-scoped-triage) после source gate. Verification и Stage 4 не открыты.
+По [D298](../DECISIONS.md#ip-001-d298--director-focused-route-check-d297-1cor-принято-как-подготовка) 1COR принята только как подготовка; 18 книг / 202 Q OPEN.
+
+По [D300](../DECISIONS.md#ip-001-d300--lead-проба-rom-и-реестр-внешних-задач-переданы-director) переданы [отчёт ROM](../Research/Romans/ROM_Chat-Evidence-Preparation-v0.1.md) и [реестр девяти задач](./IP-001-ROM-External-Task-Register-v0.1.md) с четырьмя диспозициями существенности. Полный закреплённый SYN охватывает 433 стиха, зарегистрированы 16 различий с YouVersion. Девять Q OPEN. Следующий шаг — сверка Director. Verification и Stage 4 на паузе.
