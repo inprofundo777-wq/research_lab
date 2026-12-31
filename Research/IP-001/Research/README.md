@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 31.12.2026 по [D301](../DECISIONS.md#ip-001-d301--director-focused-route-check-d300-rom-принято-как-подготовка) / [D303](../DECISIONS.md#ip-001-d303--lead-проба-acts-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 31.12.2026 по [D301](../DECISIONS.md#ip-001-d301--director-focused-route-check-d300-rom-принято-как-подготовка) / [D304](../DECISIONS.md#ip-001-d304--director-focused-route-check-d303-acts-принято-как-подготовка). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -61,4 +61,4 @@
 
 ## Отдельная проба ACTS
 
-По [D303](../DECISIONS.md#ip-001-d303--lead-проба-acts-и-реестр-внешних-задач-переданы-director) Lead передал Director [Деяния](./ACTS/README.md), 28 глав, 1 006 стихов SYN, 11 поводов OPEN. [Отчёт](./ACTS/ACTS_Chat-Evidence-Preparation-v0.1.md) · [Реестр 11 задач](../Reports/IP-001-ACTS-External-Task-Register-v0.1.md). Всего передано 20 проб / 222 открытых повода. Дальше — сверка Director.
+По [D303](../DECISIONS.md#ip-001-d303--lead-проба-acts-и-реестр-внешних-задач-переданы-director) Lead передал Director [Деяния](./ACTS/README.md), 28 глав, 1 006 стихов SYN, 11 поводов OPEN. [Отчёт](./ACTS/ACTS_Chat-Evidence-Preparation-v0.1.md) · [Реестр 11 задач](../Reports/IP-001-ACTS-External-Task-Register-v0.1.md). Director принял ACTS как подготовку по [D304](../DECISIONS.md#ip-001-d304--director-focused-route-check-d303-acts-принято-как-подготовка). Все 20 подготовительных проб приняты Director, 222 вопроса и повода остаются OPEN. Следующий предметный допуск требует отдельного решения Owner.
