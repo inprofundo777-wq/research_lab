@@ -1,6 +1,6 @@
 # IP-001 — книжные исследования
 
-**Сверено:** 31.12.2026 по [D298](../DECISIONS.md#ip-001-d298--director-focused-route-check-d297-1cor-принято-как-подготовка) / [D299](../DECISIONS.md#ip-001-d299--director-rom-chat-first-проба-с-source-gate-и-scoped-triage). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
+**Сверено:** 31.12.2026 по [D298](../DECISIONS.md#ip-001-d298--director-focused-route-check-d297-1cor-принято-как-подготовка) / [D300](../DECISIONS.md#ip-001-d300--lead-проба-rom-и-реестр-внешних-задач-переданы-director). Полный перечень 22 принятых книг, текущие паузы и точные книжные входы — в [карте IP-001](../README.md#карта-корпусов-и-текущий-gate). Принятые Stage 0–3 остаются PRELIMINARY / NOT VERIFIED; новые подготовительные пробы не закрывают Q.
 
 ## Первый chat-first пакет
 
@@ -53,4 +53,8 @@
 
 ## Отдельная проба 1COR
 
-По [D297](../DECISIONS.md#ip-001-d297--lead-проба-1cor-и-реестр-внешних-задач-переданы-director) Lead передал Director [1 Коринфянам](./1-Corinthians/README.md), 16/16 глав, 437/437 стихов русского SYN и основного NA28, 18/18 Q OPEN. [Отчёт](./1-Corinthians/1COR_Chat-Evidence-Preparation-v0.1.md) и [реестр 18 задач](../Reports/IP-001-1COR-External-Task-Register-v0.1.md). Все 18 проб / 202 Q OPEN приняты Director как подготовка по D298. Далее ROM по D299 с source gate и scoped triage.
+По [D297](../DECISIONS.md#ip-001-d297--lead-проба-1cor-и-реестр-внешних-задач-переданы-director) Lead передал Director [1 Коринфянам](./1-Corinthians/README.md), 16/16 глав, 437/437 стихов русского SYN и основного NA28, 18/18 Q OPEN. [Отчёт](./1-Corinthians/1COR_Chat-Evidence-Preparation-v0.1.md) и [реестр 18 задач](../Reports/IP-001-1COR-External-Task-Register-v0.1.md). Все 18 проб / 202 Q OPEN приняты Director как подготовка по D298.
+
+## Отдельная проба ROM
+
+По [D300](../DECISIONS.md#ip-001-d300--lead-проба-rom-и-реестр-внешних-задач-переданы-director) Lead передал Director [Римлянам](./Romans/README.md), 16 глав, 433 стиха SYN, девять Q OPEN. [Отчёт](./Romans/ROM_Chat-Evidence-Preparation-v0.1.md) · [Реестр и четыре диспозиции существенности](../Reports/IP-001-ROM-External-Task-Register-v0.1.md). Всего передано 19 проб / 211 Q OPEN. Дальше — сверка Director.
